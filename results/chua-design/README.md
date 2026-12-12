@@ -15,7 +15,7 @@ Choose how many peaks you want, which knot to look for and how accurately you ca
 ### What can I set in practice?
 
 - **Joint tolerance** allows independent changes of α, β, m₀ and m₁ by at most the displayed amount, keeping γ zero. It is an absolute error in dimensionless parameters. Component tolerances must first be [converted to these coordinates](../../docs/chua-faq.md#circuit-parameters).
-- **β alone** holds the other settings exact. With a certified window, the search rounds the distance to the nearer enclosed edge down with a safety factor of 0.9999. It uses the larger of this bound and any separate [parameter certificate](../chua-robust/README.md). The two tests apply separately.
+- **β alone** holds the other settings exact. For the peak-search witnesses and P75 a window proof also checks the peak and return counts. The search rounds the distance to the nearer enclosed edge down with a safety factor of 0.9999, then takes the larger of this bound and any separate [parameter certificate](../chua-robust/README.md). The other rows retain their independently certified tolerances. The joint and β-only tests apply separately.
 - **Width** measures the whole interval between stability boundaries. A marker can sit close to one edge. The search ranks by the [interior estimate](../chua-width/README.md) when requested and displays a verified enclosure when available. Digits in the summary are rounded.
 - **Decimal places** assume rounding to nearest, without extra error. At $d$ places the rounding error is at most $0.5\times10^{-d}$. A printed decimal, the floating-point number used by a program and a measured physical ratio can all differ.
 - **Initial state** gives a numerical starting guess on $x=1$ or $x=-1$ at an outward switch. Reconstruct the orbit with the [solver](../../research/chua_layer_atlas/README.md). Local stability alone does not guarantee capture from a rounded state, a power-on state or any other prescribed initial condition.
@@ -27,6 +27,10 @@ Decrease β through the lower edge of P75 and a pair of attracting asymmetric cy
 ## What is in the index?
 
 The 538 entries are **source records**. A card, a critical word and a peak-search witness may describe the same cycle, sometimes with a different phase or the opposite member selected. They are kept separate for replay. A shared β alone cannot identify a cycle.
+
+**250 records have a certified width.** For 135 of them the index also gives both open-interval endpoints as `beta_lower` and `beta_upper`. These rows cover [129 global layers with a single β window](../chua-join/WIDTHS.md) and six [aliases](../chua-global/ALIASES.md). Use `window_chart` for the layer ID in the calculator. For example, the S03 and S05 cards use S08_CRLLR and S08_CRLRR respectively. Their verified classical widths are approximately 0.00000756925 and 0.0000487240.
+
+These widths describe attraction of the continued orbit. A peak or return count can in principle change inside a window. Use the independent tolerances above for a design that requires all the listed properties.
 
 | Source | Records | How to extend it |
 |---|---:|---|

@@ -48,6 +48,55 @@ def places(s):
     return d + int(D("5e-" + str(d + 1)) > D(s))
 
 
+def layer_windows():
+    """Verified classical slices. The underlying proofs use three free controls."""
+    windows = {}
+    for folder in ("chua-join", "chua-symmetric"):
+        ids = {x["id"] for x in read(folder + "/barriers.json")}
+        rows = read(folder + "/classical.json")
+        if (
+            len(rows) != len(ids)
+            or {x["id"] for x in rows} != ids
+            or ids & windows.keys()
+        ):
+            raise ValueError("inconsistent chart list in " + folder)
+        for row in rows:
+            if (row["alpha"], row["h0"], row["h1"]) != ("9", "-9/7", "18/7"):
+                raise ValueError("expected classical controls for " + row["id"])
+            windows[row["id"]] = row
+    for alias in read("chua-global/aliases.json"):
+        if alias["word"] in windows:
+            windows[alias["card"]] = windows[alias["word"]]
+    return windows
+
+
+def attach_window(record, row):
+    """Check that the marker is strictly inside and that both width proofs agree."""
+    with localcontext() as c:
+        c.prec = 400
+        l, L = enclosure(row["beta_lower"])
+        h, H = enclosure(row["beta_upper"])
+        w, W = enclosure(row["width"])
+        if not (
+            record["symmetric"]
+            and L < D(record["beta"]) < h
+            and 0 < w <= W
+            and w <= H - l
+            and W >= h - L
+        ):
+            raise ValueError("inconsistent layer window " + record["id"])
+        if record["window"]:
+            a, z = enclosure(record["window"])
+            if z < w or W < a:
+                raise ValueError("disjoint width proofs for " + record["id"])
+        record.update(
+            window=row["width"],
+            window_chart=row["id"],
+            beta_lower=row["beta_lower"],
+            beta_upper=row["beta_upper"],
+        )
+
+
 def build():
     boxes = read("chua-robust/boxes.json")
     more = read("chua-robust/more.json")
@@ -58,6 +107,7 @@ def build():
     }
     proved = read("chua-width/verified.json")
     proved["P75"] = read("chua-contrast/contrast.json")["P75"]
+    layers = layer_windows()
     fox = read("chua-contrast/fox75.json")
     if (
         fox["id"] != "K75"
@@ -125,6 +175,8 @@ def build():
             margin = clearance(d["beta"], cert)
             if D(margin) > D(d["beta_radius"]):
                 d["beta_radius"] = margin
+        if key in layers:
+            attach_window(d, layers.pop(key))
         if D(d["beta_radius"]) <= 0 or D(d["estimate"]) <= 0:
             raise ValueError(key)
         d.update(joint_places=places(d["radius"]), beta_places=places(d["beta_radius"]))
@@ -168,19 +220,24 @@ def build():
         p = json.loads(line)
         k = str(p["K"])
         y, z = p["yz"]
-        r = dict(
-            peaks=p["K"],
-            returns=counts[k],
-            symmetric=p["inv"] == -1,
-            period=periods[k],
-            beta=p["beta"],
-            x=1 if p["sides"][0] == "+" else -1,
-            y=y,
-            z=z,
-            beta_radius="1e-155",
-        )
+        r = {
+            "peaks": p["K"],
+            "returns": counts[k],
+            "symmetric": p["inv"] == -1,
+            "period": periods[k],
+            "beta": p["beta"],
+            "x": 1 if p["sides"][0] == "+" else -1,
+            "y": y,
+            "z": z,
+            "beta_radius": "1e-155",
+        }
         add("K" + k, "peak", r, widths["K" + k])
-    if words or len(result) != 538 or len({d["id"] for d in result}) != len(result):
+    if (
+        layers
+        or words
+        or len(result) != 538
+        or len({d["id"] for d in result}) != len(result)
+    ):
         raise ValueError("incomplete or duplicate records")
     return result
 
@@ -282,4 +339,6 @@ if __name__ == "__main__":
             p.error("limit must be positive")
         args["symmetry"] = {None: None, "yes": True, "no": False}[args["symmetry"]]
         matches = search(json.loads(INDEX.read_text()), **args)
-        print(json.dumps(dict(matches=len(matches), records=matches[:limit]), indent=2))
+        print(
+            json.dumps({"matches": len(matches), "records": matches[:limit]}, indent=2)
+        )

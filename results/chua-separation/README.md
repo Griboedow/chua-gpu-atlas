@@ -2,6 +2,8 @@
 
 **All 115 published peak witnesses belong to different global components of strictly attracting cycles**, even if centrally inverted partners are identified. The proof allows the number of peaks and diode crossings to change along a continuation. Across all 538 design records the checks distinguish at least **193 components up to inversion**, or **283** when a cycle and its partner are tracked separately. These counts refer to components represented by these witnesses and their partners. The [infinite family](../chua-infinite-components/README.md) provides a separate result on the whole space.
 
+The counts on this page refer to the original invariant set. The [complete sample classification](../chua-global/README.md) uses [additional Jones certificates](../chua-extended-knots/README.md), [opposite partners](../chua-partner/README.md), [symmetric sheets](../chua-symmetric/README.md) and [positive paths](../chua-join/README.md).
+
 [Computed words](words.json) · [Design records](../chua-design/index.json) · [Verification code](../../research/chua_separation/words.py) · [Replay](#replay)
 
 ## What is being compared?

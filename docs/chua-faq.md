@@ -90,7 +90,7 @@ Find the shortest time $T>0$ after which the entire nonconstant state repeats. L
 
 ### What is the smallest possible peak count?
 
-Three for a stable cycle on the classical line over 14 ≤ β ≤ 14.7. [The proof](../results/chua-census/README.md) excludes every one- and two-peak cycle from stability. At the other extreme, [two 75-peak cycles](../results/chua-contrast/README.md) have widths differing by nearly 50 orders of magnitude.
+Three in the entire [four-parameter box](../results/chua-stopping/README.md). A periodic sink needs at least three outward passages through the outer equilibrium levels and at least four actual diode switches. At the other extreme, [two 75-peak cycles](../results/chua-contrast/README.md) have widths differing by nearly 50 orders of magnitude.
 
 ### Why can one period contain several peaks and returns?
 
@@ -110,11 +110,11 @@ A **window** is an interval of periodic attraction along a line in parameter spa
 
 ### How do I tell whether two cycles are on the same layer?
 
-Count outward crossings of the levels $x=\pm(1-h_0/h_1)$ in the [atlas box](../results/chua-global/README.md). Different counts or different cyclic order rule out a connection through strictly attracting cycles. The [linking word can be read directly from one voltage trace](../results/chua-infinite-components/WORD.md) over a full least period. Matching counts and order leave more to check. [Compare two orbit IDs](../results/chua-global/README.md) or inspect a [certified connecting path](../results/chua-global-width/README.md).
+Count outward crossings of the levels $x=\pm(1-h_0/h_1)$ in the [atlas box](../results/chua-global/README.md). Different counts or different cyclic order rule out a connection through strictly attracting cycles. The [linking word can be read directly from one voltage trace](../results/chua-infinite-components/WORD.md) over a full least period. Matching counts and order leave more to check. The [partner crossing test](../results/chua-partner/README.md) and [isolating charts](../results/chua-symmetric/README.md) settle every remaining pair in the published sample, together with the identity and path certificates. [Compare two orbit IDs](../results/chua-global/README.md) or inspect a [certified connecting path](../results/chua-global-width/README.md).
 
 ### Is the width determined by peak count?
 
-No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency.
+No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency. [Choose a peak count](../results/chua-finite-width/README.md#select-a-peak-count-and-compare-widths) to predict one or two such windows.
 
 ## Knots and links
 

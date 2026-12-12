@@ -41,6 +41,8 @@ Let $e=1-h_0/h_1$. Count the times in one least period at which $x=e$ with $\dot
 - $J\ge1$.
 - $T<64J$.
 
+The [stronger subsequent estimates](../chua-stopping/README.md) give $J\ge3$, $T<59J$ and $2K<63J$. We keep the original looser cutoff $64j$ in the construction. The [word test](ITINERARY.md) can also exclude grazing on a whole component.
+
 In particular $J$ and the cyclic order of the sides are locally constant, even at a diode contact. The two planes move with the parameters and differ from the diode thresholds. A path cannot go through higher and higher periods to connect two roots with the same $J$.
 
 **Finite classification.** For each positive integer $j$ perform the following construction.
@@ -57,7 +59,7 @@ One immediate consequence is **finite complexity throughout each layer**. On a f
 
 **Stabilization.** For each fixed $j$ there exists $d_j>0$ such that for every $0<t<d_j$, restriction to $s\ge t$ preserves the entire component classification. Indeed choose a point in every cell and a witness in the meeting cell for every incidence. Take $d_j$ smaller than all their scores, or 1 for the empty set. Cutting a cylindrical cell in the **first** coordinate by $s\ge t$ leaves it connected when nonempty, by the recursive graph or interval description of a cell. Every incidence persists because the witness has score strictly greater than $t$. This proves stabilization simultaneously for all components at this $j$.
 
-This construction uses exact restricted analytic sets. Cell decomposition is a mathematical finite representation. We have no general interval test that decides every exact incidence or supplies $d_j$. The following second construction does not call an exact analytic decision oracle.
+This construction uses exact restricted analytic sets. Cell decomposition is a mathematical finite representation. The [neutral boundary test](../chua-stopping/DECISION.md) supplies a stopping threshold under a checkable rank hypothesis. The exact decision route there has a conditional termination guarantee. There is no unconditional general termination proof here. The following second construction does not call an exact analytic decision oracle.
 
 ## 3. Finite interval graphs at specified precision
 

@@ -8,9 +8,11 @@ Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit 
 
 ## How many layers are there?
 
-**Countably infinitely many**, even after pairing cycles related by central inversion. [The proof](results/chua-infinite-components/README.md) applies to strictly attracting periodic orbits in the [four-parameter box](results/chua-global/README.md). To follow a layer, count outward crossings of the two outer equilibrium levels. This integer $J$ survives diode grazing. [The order of the crossings gives a topological invariant from voltage alone](results/chua-infinite-components/WORD.md). At fixed $J$ the entire problem fits into a [finite graph](results/chua-global/CLASSIFICATION.md) because the least period satisfies $T<64J$. The interval procedure eventually recovers this partition, with no known general test for the last refinement.
+**Countably infinitely many**, even after pairing cycles related by central inversion. [The proof](results/chua-infinite-components/README.md) applies to strictly attracting periodic orbits in the [four-parameter box](results/chua-global/README.md). To follow a layer, count outward crossings of the two outer equilibrium levels. This integer $J$ survives diode grazing. [The order of the crossings gives a topological invariant from voltage alone](results/chua-infinite-components/WORD.md). At fixed $J$ the entire problem fits into a [finite graph](results/chua-global/CLASSIFICATION.md) because the least period satisfies $T<59J$. [A sign test](results/chua-global/ITINERARY.md) can rule out a proposed cycle or even force its entire switching sequence. [Stopping tests](results/chua-stopping/DECISION.md) explain what can be certified at a given count.
 
-[Compare two records](results/chua-global/README.md) to see why all 115 peak-search examples are globally distinct. Or [follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence the [width in β](results/chua-infinite-components/SCALING.md) scales as the square of the distance from a homoclinic tangency.
+[All 144,453 pairs](results/chua-global/README.md#what-did-the-comparison-prove) in the published sample are decided. Its 538 entries represent **514 global layers up to inversion**. See why a single [crossing with an opposite orbit](results/chua-partner/README.md) distinguishes two asymmetric cycles, or why two [symmetric cycles](results/chua-symmetric/README.md) cannot be joined even when their knots agree.
+
+For [129 layers](results/chua-join/WIDTHS.md) the two stability boundaries determine a single β window for every setting of the other three controls. [Follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence you can [predict width in β](results/chua-finite-width/README.md) with relative error below **0.03%** from signed period 54 onward. At 275 peaks the two predicted widths differ by a factor of about $7\times10^{23}$.
 
 ## Which 75-peak cycle could you build?
 
@@ -27,7 +29,7 @@ Both cycles below attract on the classical parameter line. The first is an [unkn
 
 | What do you have? | What you can do |
 |---|---|
-| A desired orbit | [Filter by peaks, returns, knot, symmetry and tolerances](results/chua-design/README.md). [Why is the minimum three peaks?](results/chua-census/README.md) |
+| A desired orbit | [Filter by peaks, returns, knot, symmetry and tolerances](results/chua-design/README.md). [Why is the minimum three peaks?](results/chua-stopping/README.md) |
 | One voltage trace | [Infer circuit parameters](results/chua-signal/README.md), [compare families](results/chua-genealogy/README.md) or [test a published experiment](results/chua-lab/README.md). |
 | Circuit parameters and an initial state | [Plot a trajectory, inspect equilibria and estimate a period](docs/chua-simulator.md). Try three starts at the same settings. |
 | A periodic orbit or a trial crossing | [Recover the orbit](research/chua_layer_atlas/README.md#one-forecast-from-scratch), check its stability and identify its knot. |

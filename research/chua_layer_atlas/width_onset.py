@@ -151,7 +151,7 @@ def system(y, m):
     return G, R, J, H, D
 
 
-def onset(m, a0, t0):
+def onset(m, a0, t0, *, witness=None):
     ch = FlightChart(b(a0))
     x = ch.refine(SEED, b("3.04"))[0]
     x, _, _, C = ch.refine(x, b(t0))
@@ -237,6 +237,8 @@ def onset(m, a0, t0):
                 "relative_error": abs(pred / actual - 1).str(10),
             }
         )
+    if witness is not None:
+        witness.extend(Y[: N + 1])
     return {
         "a_ref": a_ref,
         "checks": checks,

@@ -12,10 +12,10 @@
 
 | Start with | Use |
 |---|---|
-| Two orbit records | [Compare layers](chua-global/README.md) · [Global classification](chua-global/CLASSIFICATION.md) · [Proof of infinity](chua-infinite-components/README.md) |
-| One family on a parameter scan | [Window widths and overlaps](chua-global-width/README.md) · [Asymptotic prediction](chua-infinite-components/SCALING.md) |
+| Two orbit records | [Compare layers](chua-global/README.md) · [Global classification](chua-global/CLASSIFICATION.md) · [Asymmetric partners](chua-partner/README.md) · [Symmetric sheets](chua-symmetric/README.md) · [Proof of infinity](chua-infinite-components/README.md) |
+| One family on a parameter scan | [Window widths and overlaps](chua-global-width/README.md) · [Finite width formula](chua-finite-width/README.md) · [Asymptotic prediction](chua-infinite-components/SCALING.md) |
 | An orbit you want | [Inverse design](chua-design/README.md) · [Parameter tolerances](chua-robust/README.md) |
-| A stability question | [Width from one marker](chua-width/README.md) · [Two 75-peak windows](chua-contrast/README.md) · [Minimum peak count](chua-census/README.md) |
+| A stability question | [Width from one marker](chua-width/README.md) · [Two 75-peak windows](chua-contrast/README.md) · [Minimum peak count](chua-stopping/README.md) |
 | A voltage trace | [Estimate the parameters](chua-signal/README.md) · [Compare families](chua-genealogy/README.md) · [Test experimental plots](chua-lab/README.md) |
 
 ## Orbit prediction

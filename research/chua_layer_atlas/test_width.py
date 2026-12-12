@@ -3,7 +3,7 @@ import math
 import unittest
 from decimal import Decimal as D
 
-from design import INDEX, RESULTS, build, invert, read, search, tolerance
+from design import INDEX, RESULTS, attach_window, build, invert, read, search, tolerance
 from width import prediction, score
 from width_summary import inside64
 
@@ -42,7 +42,7 @@ class TestWidth(unittest.TestCase):
                     d = row[name]
                     self.assertLessEqual(D("0.5").scaleb(-d), D(row[tol]))
                     if d:
-                        self.assertGreater(D("5").scaleb(-d), D(row[tol]))
+                        self.assertGreater(D(5).scaleb(-d), D(row[tol]))
 
     def test_index(self):
         rows = build()
@@ -73,6 +73,24 @@ class TestWidth(unittest.TestCase):
         self.assertEqual(search(rows, peaks=75, order="width")[0]["id"], "P75")
         self.assertFalse(search(rows, record="K75", beta_only=D("1e-50")))
         self.assertTrue(search(rows, record="K75", beta_only=D("1e-60")))
+
+    def test_layer_windows(self):
+        rows = {r["id"]: r for r in build()}
+        self.assertEqual(sum(r["window"] is not None for r in rows.values()), 250)
+        selected = [r for r in rows.values() if "window_chart" in r]
+        self.assertEqual(len(selected), 135)
+        self.assertEqual(len({r["window_chart"] for r in selected}), 129)
+        for r in selected:
+            anchor = rows[r["window_chart"]]
+            for key in ("beta_lower", "beta_upper", "window"):
+                self.assertEqual(r[key], anchor[key])
+        self.assertEqual(rows["S03"]["window_chart"], "S08_CRLLR")
+        self.assertEqual(rows["S05"]["window_chart"], "S08_CRLRR")
+        class_slice = read("chua-join/classical.json")[0]
+        bad = dict(rows[class_slice["id"]], beta="14")
+        self.assertRaises(ValueError, attach_window, bad, class_slice)
+        bad = dict(rows[class_slice["id"]], window="[0.1 +/- 1e-30]")
+        self.assertRaises(ValueError, attach_window, bad, class_slice)
 
 
 if __name__ == "__main__":

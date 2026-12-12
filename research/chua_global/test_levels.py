@@ -1,13 +1,15 @@
 import json
 import unittest
-from itertools import islice
+from collections import Counter
+from itertools import combinations, islice
 
-from catalog import compare, data, invert, mismatch, summary
+from catalog import compare, data, index, invert, mismatch, summary
 from flint import arb as b
 from flint import arb_mat, ctx
 from flow import Q, adaptive, exact_euler
 from levels import attempt, cells, labels, norm
 from tile_demo import example
+from word import bounds
 
 
 class GraphChecks(unittest.TestCase):
@@ -69,11 +71,70 @@ class GraphChecks(unittest.TestCase):
                 self.assertTrue(total.contains(1) and abs(total - 1) < b("1e-14"))
 
     def test_witnesses(self):
-        rows = data("chua-separation/words.json")
+        payload = index()
+        self.assertEqual(payload, data("chua-global/index.json"))
+        rows = payload["words"]
         self.assertEqual(mismatch(rows["K25"], rows["K29"]), "word")
         self.assertEqual(mismatch(rows["A01"], rows["A04"]), "Jones")
-        self.assertEqual(compare(rows, "E09", "E12"), "undecided")
+        self.assertEqual(compare(rows, "E09", "E12"), "separate")
         for entry in data("chua-global/aliases.json"):
             x, y = rows[entry["card"]], rows[entry["word"]]
             self.assertIsNone(mismatch(x, y if entry["sign"] == 1 else invert(y)))
         self.assertEqual(summary(rows), data("chua-global/comparison.json"))
+
+    def test_connections_and_no_knot_assumption(self):
+        rows = index()["words"]
+        for a, second, reason in [
+            ("E09", "E12", "barrier"),
+            ("S03", "S05", "barrier"),
+            ("S08_CRLLLLLLL", "S08_CRLLLLRRL", "ratio"),
+            ("A01", "S08_CRLLLLLLLL", "mixed"),
+        ]:
+            self.assertEqual(mismatch(rows[a], rows[second]), reason)
+            self.assertEqual(compare(rows, second, a), "separate")
+        for r in data("chua-join/paths.json"):
+            a, second = r["a"], r["second"]
+            positive = r["sign"] == 1
+            self.assertEqual(
+                compare(rows, a, second),
+                "connected" if positive else "connected after inversion",
+            )
+            self.assertEqual(
+                compare(rows, second, a, False), "connected" if positive else "separate"
+            )
+        # A second classification using only words, symmetry, certified
+        # partner crossings and isolating charts, with no knot inputs.
+        for r in rows.values():
+            r["coefficients"] = None
+            r.pop("ratio", None)
+        sym = {k: r for k, r in rows.items() if r["symmetric"]}
+        pairs = Counter(compare(sym, a, second) for a, second in combinations(sym, 2))
+        self.assertEqual(pairs, {"same cycle": 13, "connected": 2, "separate": 20085})
+        result = summary(rows)
+        self.assertEqual(result["unresolved_blocks"], [])
+        for field, n in (
+            ("up_to_inversion", 514),
+            ("selected_members", 517),
+            ("with_all_partners", 842),
+        ):
+            self.assertEqual(
+                (result[field]["min_components"], result[field]["max_components"]),
+                (n, n),
+            )
+
+    def test_cyclic_words(self):
+        for w in ("L", "LL", "LR", "LRL", "LLRRLRR"):
+            self.assertIn("excluded", bounds(w))
+        self.assertEqual(bounds("RLLR"), bounds("ll rr"))
+        for n in (1, 2, 7, 27, 125):
+            answer = bounds("LLRR" * n)
+            self.assertEqual(
+                (answer["switches_min"], answer["switches_max"]), (8 * n, 8 * n)
+            )
+            self.assertTrue(answer["grazing_excluded"])
+        for row in index()["words"].values():
+            w = bounds(row["word"])
+            self.assertNotIn("excluded", w)
+            self.assertTrue(w["symmetry_compatible"] or not row["symmetric"])
+        with self.assertRaises(ValueError):
+            bounds("LxR")

@@ -45,7 +45,7 @@ $$
 \frac{W_N}{W_{2N}}\sim\Lambda^N.
 $$
 
-Within either parity the limiting quotient $W_{p+2}/W_p$ is $\Lambda^{-2}$, between 0.1358195179 and 0.1358195180. These statements concern a specified single-excursion family. The proof gives no first valid index, no uniform error at a prescribed finite period, and no assertion that a particular archived orbit belongs to the asymptotic sequence. A whole parameter interval can contain other attracting cycles.
+Within either parity the limiting quotient $W_{p+2}/W_p$ is $\Lambda^{-2}$, between 0.1358195179 and 0.1358195180. These statements concern a specified single-excursion family. The [finite proof](../chua-finite-width/README.md) supplies a sufficient first index $p=54$, uniform error bounds and a constructive interior interval. The asymptotic argument alone does not identify a particular archived orbit. A whole parameter interval can contain other attracting cycles.
 
 ### Comparison with finite data
 

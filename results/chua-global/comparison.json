@@ -12,16 +12,34 @@
   },
   "selected_members": {
     "pairs": 144453,
-    "separated": 138819,
+    "separated": 144432,
     "same": 17,
     "inverse": 0,
-    "undecided": 5617
+    "connected": 4,
+    "connected_inverse": 0,
+    "undecided": 0,
+    "min_components": 517,
+    "max_components": 517
   },
   "up_to_inversion": {
     "pairs": 144453,
-    "separated": 138811,
+    "separated": 144429,
     "same": 17,
     "inverse": 2,
-    "undecided": 5623
-  }
+    "connected": 4,
+    "connected_inverse": 1,
+    "undecided": 0,
+    "min_components": 514,
+    "max_components": 514
+  },
+  "asymmetric": {
+    "entries": 337,
+    "up_to_inversion": 328,
+    "both_partners": 656
+  },
+  "with_all_partners": {
+    "min_components": 842,
+    "max_components": 842
+  },
+  "unresolved_blocks": []
 }

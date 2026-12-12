@@ -2,6 +2,8 @@
 
 **Which width should I use?** For a specific attracting cycle, follow that cycle along the scan and take its stability interval. To measure how much of the scan admits *at least one* cycle of the family, take the union of the intervals. To count the available choices at each setting, add their lengths. These three quantities can differ even within one connected component of primitive sinks.
 
+For a [prediction by signed period or peak count](../chua-finite-width/README.md) the first calculator uses a certified family near a homoclinic tangency. It also shows exact decimal settings for selected periods. The window lookup gives the [two neutral boundaries](../chua-join/WIDTHS.md) for each of 129 complete layers on the classical scan. The final plot treats a different family, E09.
+
 For example, set $\gamma=0$, $\alpha=9+0.015a$, $m_0=-8/7+0.0015a$, $m_1=-5/7$ and vary $\beta$. At $a=0.724$ our continuation of **E09** gives both intervals below. The endpoints shown here are rounded. Full interval enclosures are in [arcs.json](arcs.json).
 
 | Window | Lower β | Upper β | Width | Signed half-return endpoints in increasing β |
@@ -111,7 +113,7 @@ In particular, start at window 1 at $a=0.724$, $\beta=14.4425596$. Follow its st
 
 ## Predicting the opening of an overlap or gap
 
-The [earlier numerical continuation](../chua-layer-forecast/split.json) suggested two changes in the number of windows. Here we verify the local singularities directly in the same flight chart. They predict **different exponents** for the opening widths.
+The [earlier numerical continuation](../chua-layer-forecast/split.json) suggested two changes in the number of windows. Here we verify the local singularities directly in the same flight chart. They predict **different exponents** for the opening widths. [Two verified paths up to the neutral limits](../chua-join/README.md#which-component-opens-the-overlap-and-the-gap) identify both events with the same E09 component.
 
 Let $X(T,a)$ solve the regular chart equations and $M(T,a)=M_m(X(T,a),a)$ be one critical Schur margin. Suppose the other margins are strictly positive. At the critical point assume
 

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "E12",
+    "direction_plus": -1,
+    "direction_minus": 1,
+    "band": [
+      "-0.1170000",
+      "0.04500000"
+    ],
+    "n_controls": 24,
+    "lower": "0.00000691616648",
+    "upper": "0.00093252034963"
+  },
+  {
+    "id": "E01",
+    "direction_plus": -1,
+    "direction_minus": 1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 24,
+    "lower": "0.00000087326823",
+    "upper": "0.00002977568831"
+  },
+  {
+    "id": "E08",
+    "direction_plus": -1,
+    "direction_minus": -1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 24,
+    "lower": "0.00000256389676",
+    "upper": "0.00007612424602"
+  },
+  {
+    "id": "E11",
+    "direction_plus": -1,
+    "direction_minus": 1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 3,
+    "lower": "0.00000061474228",
+    "upper": "0.00006925014330"
+  },
+  {
+    "id": "E13",
+    "direction_plus": -1,
+    "direction_minus": 1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 24,
+    "lower": "0.00001043484026",
+    "upper": "0.00038299674222"
+  },
+  {
+    "id": "K11",
+    "direction_plus": -1,
+    "direction_minus": -1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 3,
+    "lower": "0.00000030546039",
+    "upper": "0.00004233910209"
+  },
+  {
+    "id": "S01",
+    "direction_plus": -1,
+    "direction_minus": -1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 3,
+    "lower": "0.00000635877292",
+    "upper": "0.00038147850689"
+  },
+  {
+    "id": "S02",
+    "direction_plus": -1,
+    "direction_minus": -1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 24,
+    "lower": "0.00000127566962",
+    "upper": "0.00004034483276"
+  },
+  {
+    "id": "E10",
+    "direction_plus": -1,
+    "direction_minus": -1,
+    "band": [
+      "0",
+      "0.04500000"
+    ],
+    "n_controls": 3,
+    "lower": "0.00002535566511",
+    "upper": "0.00122031770850"
+  }
+]

@@ -20,12 +20,65 @@ ALIASES = {
 }
 
 
+JOINS = {frozenset((r["a"], r["b"])): r["sign"] for r in data("chua-join/paths.json")}
+
+
+def index():
+    rows = data("chua-separation/words.json")
+    for name, r in data("chua-extended-knots/jones.json").items():
+        v = rows[name]
+        if v["coefficients"] and v["coefficients"] != r["coefficients"]:
+            raise ValueError(f"inconsistent Jones data for {name}")
+        v["coefficients"] = r["coefficients"]
+    for name, r in data("chua-partner/partner.json").items():
+        assert not rows[name]["symmetric"]
+        rows[name]["mixed"] = r["signs"]
+    for name, v in data("chua-self/ratios.json").items():
+        assert rows[name]["symmetric"]
+        rows[name]["ratio"] = v
+    for row in rows.values():
+        assert row["outward"] == row["word"] and row["J"] == len(row["word"]) >= 3
+    # An exclusion holds for every exact alias of a symmetric marker.
+    # This includes the card pair S03 and S05, via their critical words.
+    equivalent = {k: {k} for k, r in rows.items() if r["symmetric"]}
+    for pair, sign in ALIASES.items():
+        a, b = pair
+        if a in equivalent:
+            assert b in equivalent and sign == 1
+            members = equivalent[a] | equivalent[b]
+            for k in members:
+                equivalent[k] = members
+    for entry in data("chua-join/barriers.json") + data("chua-symmetric/barriers.json"):
+        a = entry["id"]
+        assert rows[a]["symmetric"]
+        for b in entry["separate"]:
+            assert a != b and rows[b]["symmetric"]
+            assert equivalent[a].isdisjoint(equivalent[b])
+            for i in equivalent[a]:
+                for j in equivalent[b]:
+                    rows[i].setdefault("excludes", []).append(j)
+                    rows[j].setdefault("excludes", []).append(i)
+    for k, row in rows.items():
+        row["id"] = k
+        if "excludes" in row:
+            row["excludes"] = sorted(set(row["excludes"]))
+    return {
+        "words": rows,
+        "aliases": data("chua-global/aliases.json"),
+        "paths": [
+            {k: r[k] for k in ("a", "b", "sign")} for r in data("chua-join/paths.json")
+        ],
+    }
+
+
 def rotate(w):
     return min((w[i:] + w[:i] for i in range(len(w))), default="")
 
 
 def invert(r):
     w = r["word"].translate(str.maketrans("LRlr", "RLrl"))
+    if "mixed" in r:
+        r = dict(r, mixed=r["mixed"][::-1])
     if "outward" in r:
         r = dict(r, outward=rotate(r["outward"].translate(str.maketrans("LR", "RL"))))
     return dict(
@@ -55,21 +108,28 @@ def mismatch(a, b):
         and a["coefficients"] != b["coefficients"]
     ):
         return "Jones"
+    for key in ("mixed", "ratio"):
+        if key in a and key in b and a[key] != b[key]:
+            return key
+    if b.get("id") in a.get("excludes", []) or a.get("id") in b.get("excludes", []):
+        return "barrier"
     return None
 
 
 def compare(rows, a, b, quotient=True):
     if a == b:
         return "identical record"
-    results = [mismatch(rows[a], rows[b])]
-    if quotient:
-        results.append(mismatch(rows[a], invert(rows[b])))
-    sign = ALIASES.get(frozenset((a, b)))
+    direct = mismatch(rows[a], rows[b])
+    inverted = mismatch(rows[a], invert(rows[b])) if quotient and direct else None
+    pair = frozenset((a, b))
+    sign = ALIASES.get(pair) or JOINS.get(pair)
     if sign == 1 or (sign == -1 and quotient):
-        if all(results):
-            raise ValueError(f"alias conflicts with invariant for {a} {b}")
+        if mismatch(rows[a], rows[b] if sign == 1 else invert(rows[b])):
+            raise ValueError(f"connection conflicts with invariant for {a} {b}")
+        if pair in JOINS:
+            return "connected" if sign == 1 else "connected after inversion"
         return "same cycle" if sign == 1 else "same up to inversion"
-    return "separate" if all(results) else "undecided"
+    return "separate" if direct and (not quotient or inverted) else "undecided"
 
 
 def ball(s):
@@ -110,18 +170,83 @@ def window_table():
     }
 
 
+def partition(rows, quotient):
+    """Audit the unresolved blocks. Never infer a connection by agreement."""
+    counts = Counter()
+    groups = {}
+    unions = {}
+    for a in rows:
+        groups[a] = unions[a] = frozenset([a])
+
+    def join(d, a, b):
+        g = d[a] | d[b]
+        for k in g:
+            d[k] = g
+
+    for a, b in combinations(rows, 2):
+        result = compare(rows, a, b, quotient)
+        counts[result] += 1
+        if result != "separate":
+            join(groups, a, b)
+            if result != "undecided":
+                join(unions, a, b)
+    # With incomplete data this equality need not hold. Verify it before
+    # reporting the class bounds or treating a block as pairwise unresolved.
+    blocks = sorted(sorted(g) for g in set(groups.values()))
+    unresolved = []
+    for group in blocks:
+        assert all(
+            compare(rows, a, b, quotient) != "separate"
+            for a, b in combinations(group, 2)
+        )
+        parts = sorted(sorted(g) for g in {unions[k] for k in group})
+        if len(parts) > 1:
+            assert all(rows[k]["symmetric"] for k in group)
+            unresolved.append(parts)
+    assert (
+        sum(len(a) * len(b) for block in unresolved for a, b in combinations(block, 2))
+        == counts["undecided"]
+    )
+    return {
+        "pairs": sum(counts.values()),
+        "separated": counts["separate"],
+        "same": counts["same cycle"],
+        "inverse": counts["same up to inversion"],
+        "connected": counts["connected"],
+        "connected_inverse": counts["connected after inversion"],
+        "undecided": counts["undecided"],
+        "min_components": len(blocks),
+        "max_components": len(set(unions.values())),
+    }, unresolved
+
+
 def summary(rows):
     assert len(rows) == 538 and all(invert(invert(v)) == v for v in rows.values())
     out = {"beta_slice": window_table()}
-    for name, q in [("selected_members", False), ("up_to_inversion", True)]:
-        counts = Counter(compare(rows, a, b, q) for a, b in combinations(rows, 2))
-        out[name] = {
-            "pairs": sum(counts.values()),
-            "separated": counts["separate"],
-            "same": counts["same cycle"],
-            "inverse": counts["same up to inversion"],
-            "undecided": counts["undecided"],
-        }
+    direct, u = partition(rows, False)
+    quotient, v = partition(rows, True)
+    assert u == v
+    out.update(selected_members=direct, up_to_inversion=quotient)
+    # All unresolved groups are symmetric. On asymmetric entries both
+    # orientations are distinguished, including a record's own partner.
+    asym = {k: r for k, r in rows.items() if not r["symmetric"]}
+    assert all(mismatch(r, invert(r)) for r in asym.values())
+    assert all(
+        mismatch(a, b) or mismatch(a, invert(b))
+        for a, b in combinations(asym.values(), 2)
+    )
+    asym_classes = partition(asym, True)[0]
+    assert asym_classes["undecided"] == 0
+    count = asym_classes["min_components"]
+    out["asymmetric"] = {
+        "entries": len(asym),
+        "up_to_inversion": count,
+        "both_partners": 2 * count,
+    }
+    out["with_all_partners"] = {
+        k: quotient[k] + count for k in ("min_components", "max_components")
+    }
+    out["unresolved_blocks"] = v
     ks = [k for k in rows if k.startswith("K")]
     assert len(ks) == 115 and all(
         compare(rows, a, b) == "separate" for a, b in combinations(ks, 2)
@@ -137,8 +262,14 @@ if __name__ == "__main__":
         action="store_true",
         help="compare selected members without mirroring",
     )
+    p.add_argument(
+        "--write", action="store_true", help="refresh comparison.json and the web index"
+    )
     args = p.parse_args()
-    words = data("chua-separation/words.json")
+    if args.ids and args.write:
+        p.error("use --write without IDs")
+    payload = index()
+    words = payload["words"]
     if args.ids:
         if len(args.ids) != 2 or not all(i in words for i in args.ids):
             p.error("supply two valid IDs or none")
@@ -152,4 +283,11 @@ if __name__ == "__main__":
         }
     else:
         output = summary(words)
-    print(json.dumps(output, indent=2))
+    if args.write:
+        folder = ROOT / "chua-global"
+        (folder / "comparison.json").write_text(json.dumps(output, indent=2) + "\n")
+        (folder / "index.json").write_text(
+            json.dumps(payload, separators=(",", ":")) + "\n"
+        )
+    else:
+        print(json.dumps(output, indent=2))

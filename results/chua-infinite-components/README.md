@@ -13,6 +13,8 @@ For the first assertion we construct explicit families on the classical transect
 
 A projection to parameter space can hide these distinctions. The theorem counts components of **solutions**. It does not enumerate every component or give a sufficient test for equality from matching invariants.
 
+The [finite-index theorem](../chua-finite-width/README.md) realizes the asymmetric pair for every $N\ge27$ and the symmetric branch for every odd $N\ge55$.
+
 ## 1. Which space is counted?
 
 A point is a choice of parameters and a nonconstant periodic solution up to phase with its least period $T$. Both transverse Floquet multipliers must have modulus strictly less than one. Use the topology of parameters, period and the oriented $C^1$ loop $t\mapsto X(Tt)$ on the unit circle, modulo translations of $t$. Peak count and the order of diode contacts can change inside this space.
