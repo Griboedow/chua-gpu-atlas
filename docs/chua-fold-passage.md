@@ -1,6 +1,6 @@
 # Long transients just outside three Chua periodic windows
 
-How long can motion look periodic after a stable cycle has disappeared? We initialized a trajectory at the entrance to each of three saddle-node bottlenecks. At a distance of $10^{-4}$ window widths beyond each fold, passage took **1,522 to 3,599 model time units**. The original atlas survey discarded 300 units and measured four consecutive 200-unit windows. A single local passage can therefore outlast the entire survey run. [Original scan settings and starts](../results/original/classic_scan.json) · [GPU integration schedule](../chua_gpu.py) · [Fold continuation](chua-layer-bifurcations.md)
+How long can motion look periodic after a stable cycle has disappeared? We initialized a trajectory at the entrance to each of three saddle-node bottlenecks. At a distance of $10^{-4}$ window widths beyond each fold, passage took **1,522 to 3,599 model time units**. The original atlas survey discarded 300 units and measured four consecutive 200-unit windows. A single local passage can therefore outlast the entire survey run. [Original scan settings and starts](../results/original/classic_scan.json) · [GPU integration schedule](../survey/chua_gpu.py) · [Fold continuation](chua-layer-bifurcations.md)
 
 ![Passage times across three folds compared with the 1,100-unit survey horizon, and convergence of the inside-multiplier test](../results/chua-fold-passage/passage-time.png)
 
@@ -24,7 +24,7 @@ N_g\simeq\frac{2}{\sqrt{ab\delta}}\arctan\!\frac{g}{\sqrt{ab\delta}}.
 
 Across the table and twelve additional passages at $\delta/W=10^{-2},10^{-3},10^{-4},10^{-5}$, this predicts the count to within one half-return. Here $W$ is the fold-to-symmetry-breaking width of the symmetric branch. A second check uses the attracting half-return multiplier $\lambda$ at the matching parameter $\beta_f-\delta$. Since $1-\lambda\sim2\sqrt{ab\delta}$, the product $N_g(1-\lambda)$ should approach $2\pi$. At $\delta/W=10^{-5}$ it is 6.215–6.219 across the three families. The return counts at that offset are 904–983.
 
-An unsplit DOP853 integration agreed on the exit counts for all three families at $\delta/W=10^{-3}$. The records also give the derivative step checks, an independent 48-digit calculation of $ab$, and passages with narrower and wider gates. [Data](../results/chua-fold-passage/passages.json) · [Reproduction script](../research/chua_fold_passage.py)
+An unsplit DOP853 integration agreed on the exit counts for all three families at $\delta/W=10^{-3}$. The records also give the derivative step checks, an independent 48-digit calculation of $ab$, and passages with narrower and wider gates. [Data](../results/chua-fold-passage/passages.json) · [Reproduction script](../research/chua_circuits/chua_fold_passage.py)
 
 ## Do ordinary survey starts reach the bottleneck?
 
@@ -32,4 +32,4 @@ We also launched the three archived survey starts at each off-grid setting $\del
 
 The inverse-square-root delay at a saddle-node and experimental intermittency in Chua’s circuit are established. This calculation gives the coefficients and finite observation times for the three atlas folds. The long-time frequency of reinjection into these neighborhoods remains open. [Pomeau and Manneville](https://doi.org/10.1007/BF01197757) · [Chua and Lin](https://doi.org/10.1109/31.76487)
 
-From the repository root, run `python research/chua_fold_passage.py` with the [CPU dependencies](../requirements-certificate.txt). The script writes to `outputs/chua-fold-passage/`.
+From the repository root, run `python -m research.chua_circuits.chua_fold_passage` with the [CPU dependencies](../research/requirements/certificate.txt). The script writes to `outputs/chua-fold-passage/`.

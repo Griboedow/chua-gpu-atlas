@@ -92,15 +92,15 @@ The [audit](../results/chua-layers/audit.json) contains executable pass/fail gat
 
 ## Reproduction and evidence
 
-From the repository root, with the dependencies in `requirements.txt`:
+From the repository root, with the dependencies in `survey/requirements.txt`:
 
 ```powershell
-python research/trace_chua_window.py --initialize-only
-python research/chua_layer_bifurcations.py
-python research/extend_chua_layer.py
-python research/chua_layer_cascade.py
-python research/audit_chua_layers.py
-python research/plot_chua_layers.py
+python -m research.chua_flights.trace_chua_window --initialize-only
+python -m research.chua_meshes.chua_layer_bifurcations
+python -m research.chua_meshes.extend_chua_layer
+python -m research.chua_meshes.chua_layer_cascade
+python -m research.chua_meshes.audit_chua_layers
+python -m research.chua_meshes.plot_chua_layers
 ```
 
 The default destination is `results/chua-layers`. Every command also accepts `--output` for a separate reproduction directory. The plotting command accepts `--assets` for a separate figure destination. The initial full-field survey mode of `trace_chua_window.py` is exploratory; the reported boundaries come from the subsequent affine-flight continuation.

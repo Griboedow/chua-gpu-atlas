@@ -46,9 +46,9 @@ The finite-frequency formula agreed within $4.5\times10^{-10}$ in relative compl
 
 Samoilenko and Chua derived scalar component equations with impulses at diode crossings. Fourier expansions for signals with derivative jumps are classical, and Elgar and Chandran measured higher-order voltage spectra in a physical Chua oscillator. Here the crossing speeds predict complex harmonics and a limiting band power for individual atlas orbits. [Component equations](https://doi.org/10.2991/jnmp.1994.1.1.2) · [Piecewise-smooth Fourier data](https://arxiv.org/abs/1211.0680) · [Experimental Chua spectra](https://doi.org/10.1109/81.246144)
 
-From the repository root, run the following [CPU programs](../research/check_chua_diode_spectrum.py). The commands write to `outputs/chua-diode-spectrum/`.
+From the repository root, run the following [CPU programs](../research/chua_circuits/check_chua_diode_spectrum.py). The commands write to `outputs/chua-diode-spectrum/`.
 
 ```bash
-python research/predict_chua_diode_spectrum.py
-python research/check_chua_diode_spectrum.py --forecast outputs/chua-diode-spectrum/forecast.json
+python -m research.chua_circuits.predict_chua_diode_spectrum
+python -m research.chua_circuits.check_chua_diode_spectrum --forecast outputs/chua-diode-spectrum/forecast.json
 ```

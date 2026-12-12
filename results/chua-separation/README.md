@@ -146,7 +146,7 @@ Six additional records inherit a polynomial by [certified identity of shooting r
 From the repository root with Python 3.12 and assertions enabled, use fresh temporary directories. The [obstacle verification](../chua-infinite-components/README.md) supplies the common box estimates used above.
 
 ```bash
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 g++ -std=c++17 -O3 -fPIC -shared research/chua_peak_search/count.cpp -o research/chua_peak_search/count.so
 python research/chua_layer_atlas/seeds.py >/tmp/chua-roots.json

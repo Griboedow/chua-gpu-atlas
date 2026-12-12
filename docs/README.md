@@ -1,25 +1,32 @@
 # Chua’s circuit studies
 
-[Atlas](../README.md) · [Simulator](chua-simulator.md) · [FAQ](chua-faq.md) · [Programs](../research/README.md) · [Data](../results/README.md)
+[Atlas](../README.md) · [FAQ](chua-faq.md) · [Equations](chua-faq.md#circuit-parameters) · [Programs](../research/README.md) · [Data](../results/README.md) · [How to check a claim](research-guide.md)
 
-Start with [the equations](chua-faq.md#circuit-parameters) or [a four-peak orbit](../research/chua_layer_atlas/README.md#one-forecast-from-scratch). The program and data indexes follow the same six topics. The [verification guide](research-guide.md) distinguishes simulations, interval certificates and mathematical deductions.
+## The general results
 
-[Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
+A changing circuit can preserve an attracting cycle even as its projection changes shape. Start with the properties that survive such changes. Then ask what a trace, a knot or a parameter value can determine.
+
+| Question | Start here | Go deeper |
+|---|---|---|
+| When are two orbits in one layer? | [Connected components and the finite graph](../results/chua-global/CLASSIFICATION.md) | [Crossing word](../results/chua-infinite-components/WORD.md) · [Grazing](../results/chua-contact/README.md) · [Sign test](../results/chua-global/ITINERARY.md) |
+| How many layers are possible? | [Exponential growth with a margin](../results/chua-growth/EXPONENTIAL.md) | [Covering argument](../results/chua-effective/README.md) · [Unrestricted upper bounds](../results/chua-growth/UPPER.md) · [Stopping tests](../results/chua-stopping/DECISION.md) |
+| How many knots can share a crossing word? | [Recover a message from linking numbers](../results/chua-growth/CODES.md) | [Companion torus](../results/chua-growth/README.md#uniqueness-of-the-companion-torus) · [Linking proof](../results/chua-growth/LIFTS.md) · [Count distinct messages](../results/chua-growth/CAPACITY.md) |
+| How wide is an attracting window? | [Width on any regular chart](../results/chua-global-width/README.md#a-width-formula-for-any-regular-chart) | [Width from the fold](../results/chua-growth/FOLD.md) · [Separation](../results/chua-growth/GAPS.md) · [Accumulation in β](../results/chua-growth/LIMITS.md) · [Finite width law for another sequence](../results/chua-finite-width/README.md) |
+| Which knots can be designed? | [Two infinite series](../results/chua-torus/README.md) | [Width from genus](../results/chua-torus-width/README.md) · [Restrictions at a given peak count](../results/chua-knot-range/README.md) |
+| Can infinitely many knots attract together? | [Coexistence on the classical line](../results/chua-torus-coexistence/README.md) | [Common companion](../results/chua-torus-coexistence/SATELLITES.md) · [Computable construction](../results/chua-computable/README.md) |
 
 ## Find a circuit or identify one
 
 | Start with | Use |
 |---|---|
-| One word, many knots | [Exponential growth](../results/chua-growth/EXPONENTIAL.md) · [Decode the strands](../results/chua-growth/MARKER.md) · [Accumulation in β](../results/chua-growth/LIMITS.md) |
-| The scope of prediction | [Knot restrictions](../results/chua-knot-range/README.md) · [Counting with a margin](../results/chua-effective/README.md) · [Unrestricted bounds](../results/chua-growth/UPPER.md) · [Computable coexistence](../results/chua-computable/README.md) |
-| A torus knot or genus | [Choose a knot](../results/chua-torus/README.md) · [Stability width](../results/chua-torus-width/README.md) · [Initial states](../results/chua-torus-windows/README.md) · [Infinitely many at one setting](../results/chua-torus-coexistence/README.md) |
-| A knot diagram | [Finite census](../results/chua-peak-knots/README.md) · [Predict the child from the parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
-| Two orbit records | [Compare layers](../results/chua-global/README.md) · [Global classification](../results/chua-global/CLASSIFICATION.md) · [Asymmetric partners](../results/chua-partner/README.md) · [Symmetric sheets](../results/chua-symmetric/README.md) · [Proof of infinity](../results/chua-infinite-components/README.md) |
-| A value of β | [Which cycles attract?](../results/chua-global/SCAN.md) · [Four cycles together](../results/chua-quartet/README.md) · [Period doubling](../results/chua-doubled/README.md) |
-| One family on a parameter scan | [Window widths and overlaps](../results/chua-global-width/README.md) · [Finite width formula](../results/chua-finite-width/README.md) · [Asymptotic prediction](../results/chua-infinite-components/SCALING.md) |
-| An orbit you want | [Inverse design](../results/chua-design/README.md) · [Parameter tolerances](../results/chua-robust/README.md) |
-| A stability question | [Width from one marker](../results/chua-width/README.md) · [Two 75-peak windows](../results/chua-contrast/README.md) · [Minimum peak count](../results/chua-stopping/README.md) |
-| A voltage trace | [Estimate the parameters](../results/chua-signal/README.md) · [Compare families](../results/chua-genealogy/README.md) · [Test experimental plots](../results/chua-lab/README.md) |
+| A desired orbit | [Find settings](../results/chua-design/README.md) · [Choose tolerances](../results/chua-robust/README.md) · [Pick a torus knot and starting state](../results/chua-torus-windows/README.md) |
+| One voltage trace | [Infer parameters](../results/chua-signal/README.md) · [Compare families](../results/chua-genealogy/README.md) · [Test experimental plots](../results/chua-lab/README.md) |
+| A value of β | [Simulate a trajectory](chua-simulator.md) · [Query the verified windows](../results/chua-global-width/README.md) · [Four cycles together](../results/chua-quartet/README.md) |
+| Two orbit records | [Compare layers](../results/chua-global/README.md) · [Compare knots](../results/chua-peak-knots/README.md) · [Predict the child from its parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
+| One branch | [Estimate width from a marker](../results/chua-width/README.md) · [Change three controls](../results/chua-global/SCAN.md) · [Compare two 75-peak windows](../results/chua-contrast/README.md) |
+
+[Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
+
 
 ## Orbit prediction
 

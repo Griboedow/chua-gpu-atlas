@@ -67,7 +67,7 @@ The parent period in each row is evaluated at the later child's β. Twice the or
 
 ## 4. Forecasts fixed before searching
 
-The [protocol](../results/chua-nested-returns/protocol.md) was published in [bd7429b](https://github.com/Griboedow/chua-gpu-atlas/commit/bd7429b). The calibration, six numerical forecasts and search programs were then published in [eaa2eca](https://github.com/Griboedow/chua-gpu-atlas/commit/eaa2eca), before any child search. The [record checker](../research/review_chua_nested_returns.py) compares the frozen files with that commit and checks their source digests.
+The [protocol](../results/chua-nested-returns/protocol.md) was published in [bd7429b](https://github.com/Griboedow/chua-gpu-atlas/commit/bd7429b). The calibration, six numerical forecasts and search programs were then published in [eaa2eca](https://github.com/Griboedow/chua-gpu-atlas/commit/eaa2eca), before any child search. The [record checker](../research/chua_returns/review_chua_nested_returns.py) compares the frozen files with that commit and checks their source digests.
 
 The forecast uses the quadratic map and a parameter scale determined only from the old parent's fold and symmetry-breaking endpoints:
 

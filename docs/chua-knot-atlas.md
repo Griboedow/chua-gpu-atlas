@@ -14,7 +14,7 @@ The [linked-pair study](chua-link-search.md) subsequently tests how different at
 
 Download the HTML and open it locally to rotate the actual orbit beside a standard embedding. It contains its data and plotting library. Nothing rotates automatically.
 
-The [combined layer cards](chua-layer-cards.md) place every reference orbit and knot beside its parameter layer, group, full-period waveform and basic characteristics. The README plays these cards at eight seconds per frame; individual static cards are available for direct comparison.
+The [combined layer cards](chua-layer-cards.md) place every reference orbit and knot beside its parameter layer, group, full-period waveform and basic characteristics. Use the [video](chua-layer-cards.md#video) to see each card for eight seconds or select a static card for direct comparison.
 
 ## 1. What is being classified?
 
@@ -74,7 +74,7 @@ For each polygon the program records the generic projection, every crossing, ove
 
 The Alexander polynomial is computed in two ways: the determinant of tV − Vᵀ for a Seifert matrix V, and a minor of the Alexander matrix obtained directly from oriented Wirtinger relations. Both use exact integer polynomial arithmetic after the diagram has been fixed. Their agreement checks the algebra and crossing conventions through different constructions. It does not independently validate the geometric extraction of the diagram.
 
-The [review program](../research/review_chua_knots.py) replays the summand identifications, compares resolutions and projection directions, checks file hashes, closure, symmetry, refinement agreement and numerical attraction. Its optional `--replay-diagrams` mode repeats every reduction from the unsimplified planar-diagram code. Twenty-two controls use independently parameterized standard knots, reversed traversal and different projections, including a figure-eight knot outside the recognized torus list.
+The [review program](../research/chua_links/review_chua_knots.py) replays the summand identifications, compares resolutions and projection directions, checks file hashes, closure, symmetry, refinement agreement and numerical attraction. Its optional `--replay-diagrams` mode repeats every reduction from the unsimplified planar-diagram code. Twenty-two controls use independently parameterized standard knots, reversed traversal and different projections, including a figure-eight knot outside the recognized torus list.
 
 ## 5. A sampling error that changes the knot
 
@@ -94,7 +94,7 @@ The [review table](../results/chua-knot-atlas/review.json) supplies every entry'
 
 ## 7. Evidence limits and relation to earlier work
 
-This report identifies **numerical knot types of selected attracting representatives**. It does not give an interval enclosure proving that each polygon is ambient-isotopic to the exact ODE orbit. Agreement of two or three sample densities, higher precision and multiple projections is evidence of convergence, not such a proof. A rigorous extension would enclose the orbit in separated tubes, control the tangent direction and certify an isotopy to the polygon. The float64 crossing predicates also need an error enclosure for a complete computer-assisted topological certificate.
+The original study classified sampled polygons. Changing the density, precision and projection tested convergence. A separate [interval isotopy proof](../research/chua_layer_atlas/ISOTOPY.md) connects all 34 reconstructed orbits to integer polygons. The [exact diagram comparisons](../results/chua-extended-knots/README.md#all-423-card-and-critical-word-knots) use those polygons. The floating-point extraction here remains useful for checking the effects of sampling.
 
 The exact polynomial calculations and explicit final diagram matches are conditional on the extracted diagrams. Spherogram's general reduction is rerunnable software, not a formally checked move certificate. The historical Lean results elsewhere in this repository do not cover this knot calculation. The study also does not classify every orbit on every continued layer or every unstable periodic orbit in the surrounding dynamics.
 
@@ -106,10 +106,10 @@ Knotted periodic orbits in Chua's circuit are an established subject. Kocarev, T
 
 ## 8. Questions made precise by this extension
 
-The first unresolved question is whether the entire measured period-adding sequence remains unknotted. A proof would need an embedded return construction that controls the global excursion as well as each extra return near the saddle. The existing scalar scaling law does not contain that spatial information.
+**Does adding peaks force knot complexity to grow?** All eight measured symmetric cycles from S04 through P85 are unknots. That finite observation leaves the knot types of the entire symmetric sequence undetermined. The [width law](../results/chua-finite-width/README.md) controls the size of windows along a return sequence, while a knot calculation must also track the spatial order of its strands.
 
-The second is whether additional attracting families realize an unbounded sequence of distinct knot types. A search can now distinguish that question from an unbounded peak count. It can also test whether the observed connected sums arise from a common geometric construction and whether that construction persists when both diode slopes vary.
+**Are there infinitely many attracting knot types?** Yes. A different return gives [two infinite series of torus knots](../results/chua-torus/README.md). Even among cycles with the same outward word, the [satellite construction](../results/chua-growth/EXPONENTIAL.md) gives exponentially many types as the word length grows. Whether every knot type can occur as an attracting orbit in this box remains open.
 
-Finally, at parameters supporting several attractors, the individual knots can be studied jointly as a link. Two individually unknotted cycles can still be linked. That requires reconstructing distinct cycles at the **same** parameters; combining the different-β reference portraits would not answer it.
+**Which orbits are linked?** Compare cycles at *one common setting*. The [four-cycle experiment](chua-linked-attractors.md) gave numerical unlinks at three reconstruction levels. At other settings the [S02/S08 certificate](chua-link-certificate.md) and [two daughter calculations](../research/chua_layer_atlas/LINKS.md) prove non-split links despite zero pairwise linking numbers.
 
-The subsequent [joint-link experiment](chua-linked-attractors.md) performs this test for four certified coexisting cycles. Their six pairs, four triples and full configuration are numerically unlinked at three reconstruction levels. The positive Borromean control detects collective linking despite unlinked pairs. This first negative configuration leaves other coexisting branch combinations open.
+The [coexistence construction](../results/chua-torus-coexistence/README.md) goes further. There are individual settings with infinitely many attracting knots of distinct genera and nonzero linking between each pair.

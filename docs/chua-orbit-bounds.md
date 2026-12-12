@@ -1,5 +1,7 @@
 # Bounding the Chua search from the number of voltage peaks
 
+For a search use the [sharper period bound](../results/chua-knot-range/README.md#predictive-bounds) $P<10K$ in the same box. It also covers tangential contacts. The direct calculation below gives the state bounds and explains the conservative $23K$ time budget used in the [original search](chua-layer-forecast.md#coverage-theorem-and-its-limits).
+
 ## Statement
 
 Let $K$ count the strict local maxima of the voltage $x$ over a **full least period** $P$. Write $X=(x,y,z)^T$ and $h_j=\alpha(1+m_j)$. Use the parameter box

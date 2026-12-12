@@ -7,7 +7,7 @@ in the validated shooting boxes. It requires no assumption about a symbolic
 braid formula.
 
 Run from this directory with assertions enabled and dependencies from
-`../chua_word_prediction/requirements.txt` installed.
+`../../requirements.txt` installed.
 
 ```sh
 python check_isotopy.py /tmp/roots.json --id S08 --id E10 --id E06 --output /tmp/short.json

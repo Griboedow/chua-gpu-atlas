@@ -24,7 +24,7 @@ The model has ẋ = α[y − x − h(x)], ẏ = x − y + z and ż = −βy − 
 
 For each of 490 contiguous closed β cells of radius 0.000025, a parameter-uniform Krawczyk inclusion encloses a root of the matching equations. Its preconditioned derivative has weighted maximum norm below one. Interval covers of every flight, including its endpoints, check the region itinerary. The right-lobe cycle stays in x > 0 and crosses x = 1 upward exactly once per period. Its image under (x,y,z) ↦ (−x,−y,−z) lies in x < 0. The outer orbit also crosses x = 1 upward once, and visits x < −1. Applying inversion and shifting the outer shooting solution by three of its six flights brings the entire transformed solution enclosure into the same uniqueness box. Hence inversion preserves this outer orbit. These checks give three distinct cycles and two classes under inversion.
 
-For a closed orbit, the determinant of the section derivative equals the exponential of the integrated divergence. The velocity factors from successive section crossings cancel. The trace is enclosed using the derivatives of the individual transverse events. All three Schur margins 1 − trace + determinant, 1 + trace + determinant and 1 − determinant are positive on each cell, establishing attraction. [Cycle proof program](../research/explicit_hidden_cycles.py) · [490-cell record](../results/chua-explicit-hidden/beta-cover.json) · [Detailed central cell at 70 digits](../results/chua-explicit-hidden/certificate-70.json) · [90-digit repeat](../results/chua-explicit-hidden/certificate-90.json)
+For a closed orbit, the determinant of the section derivative equals the exponential of the integrated divergence. The velocity factors from successive section crossings cancel. The trace is enclosed using the derivatives of the individual transverse events. All three Schur margins 1 − trace + determinant, 1 + trace + determinant and 1 − determinant are positive on each cell, establishing attraction. [Cycle proof program](../research/chua_circuits/explicit_hidden_cycles.py) · [490-cell record](../results/chua-explicit-hidden/beta-cover.json) · [Detailed central cell at 70 digits](../results/chua-explicit-hidden/certificate-70.json) · [90-digit repeat](../results/chua-explicit-hidden/certificate-90.json)
 
 ## Why all three orbits are hidden
 
@@ -36,7 +36,7 @@ At x = 1, the first coordinate of the real unstable eigenvector and of the real 
 
 At β = 12.23 a local box around each section fixed point contracts in a fixed linear coordinate system. Its radius is 10⁻⁷ in those coordinates. The programs enclose the derivative on the whole box, bound the residual at its center and check strict inclusion. A fresh nominal shooting enclosure lies inside both the earlier uniform shooting box and the contracting return box. This identifies the captured attractor.
 
-The full voltage rectangle advances to the section through interval-enclosed transverse flights. Centered derivative estimates transport its enclosure through subsequent returns. The right-lobe rectangle enters the trapping box after the initial section crossing and seven further returns. The outer rectangle enters after the initial crossing and 153 further returns. These counts bound entry into deliberately small verification boxes. Observational settling depends on instrument resolution. The third launch follows by exact inversion. [Capture program](../research/explicit_hidden_starts.py) · [70-digit starts](../results/chua-explicit-hidden/starts-70.json) · [90-digit starts](../results/chua-explicit-hidden/starts-90.json)
+The full voltage rectangle advances to the section through interval-enclosed transverse flights. Centered derivative estimates transport its enclosure through subsequent returns. The right-lobe rectangle enters the trapping box after the initial section crossing and seven further returns. The outer rectangle enters after the initial crossing and 153 further returns. These counts bound entry into deliberately small verification boxes. Observational settling depends on instrument resolution. The third launch follows by exact inversion. [Capture program](../research/chua_circuits/explicit_hidden_starts.py) · [70-digit starts](../results/chua-explicit-hidden/starts-70.json) · [90-digit starts](../results/chua-explicit-hidden/starts-90.json)
 
 The check program verifies cell adjacency, period separation and stability margins from the exported records. Full-field DOP853 and Radau integrations independently locate one positive section return per nominal period on each orbit. The largest time discrepancy among the four integrations is below 1.2 × 10⁻¹¹ model time units. A deliberately displaced shooting box fails the interval inclusion. The proof establishes a lower bound of three attracting periodic orbits and leaves the rest of phase space unclassified. [Independent checks](../results/chua-explicit-hidden/independent-check.json)
 
@@ -45,11 +45,11 @@ The check program verifies cell adjacency, period separation and stability margi
 Run from the repository root with NumPy, SciPy and python-flint. The figure additionally requires Matplotlib. The four-worker cover can also run serially. The central-cell proof and capture were repeated at two working precisions.
 
 ```sh
-python research/explicit_hidden_cycles.py --digits 70
-python research/explicit_hidden_cycles.py --digits 90
-python research/explicit_hidden_cycles.py --cover --digits 70 --workers 4
-python research/explicit_hidden_starts.py --digits 70
-python research/explicit_hidden_starts.py --digits 90
-python research/explicit_hidden_check.py
-python research/explicit_hidden_figure.py
+python -m research.chua_circuits.explicit_hidden_cycles --digits 70
+python -m research.chua_circuits.explicit_hidden_cycles --digits 90
+python -m research.chua_circuits.explicit_hidden_cycles --cover --digits 70 --workers 4
+python -m research.chua_circuits.explicit_hidden_starts --digits 70
+python -m research.chua_circuits.explicit_hidden_starts --digits 90
+python -m research.chua_circuits.explicit_hidden_check
+python -m research.chua_circuits.explicit_hidden_figure
 ```

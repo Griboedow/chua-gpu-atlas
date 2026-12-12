@@ -26,34 +26,34 @@ The `ball` representation of an Arb enclosure includes decimal serialization err
 
 ## Reproduction
 
-Run locally from the repository root using `requirements-certificate.txt`. The commands below require no GPU, hosted workflow or new dependency beyond that environment. On the research workstation, use the repository on D: and its existing Python environment.
+Run locally from the repository root using `research/requirements/certificate.txt`. The commands below require no GPU, hosted workflow or new dependency beyond that environment. On the research workstation, use the repository on D: and its existing Python environment.
 
 The stored numerical seeds suffice for the certificates:
 
 ```bash
-python research/certify_chua_coexisting_cycles.py --digits 80
-python research/certify_chua_coexisting_cycles.py --digits 100
-python research/certify_chua_hidden_cycle.py --digits 80
-python research/certify_chua_hidden_cycle.py --digits 100
-python research/study_chua_stability.py --digits 80
-python research/study_chua_stability.py --digits 100
-python research/check_chua_accessibility.py
+python -m research.chua_basins.certify_chua_coexisting_cycles --digits 80
+python -m research.chua_basins.certify_chua_coexisting_cycles --digits 100
+python -m research.chua_basins.certify_chua_hidden_cycle --digits 80
+python -m research.chua_basins.certify_chua_hidden_cycle --digits 100
+python -m research.chua_basins.study_chua_stability --digits 80
+python -m research.chua_basins.study_chua_stability --digits 100
+python -m research.chua_basins.check_chua_accessibility
 ```
 
 To reconstruct exploratory seeds before repeating those checks:
 
 ```bash
-python research/prepare_chua_accessibility.py
+python -m research.chua_basins.prepare_chua_accessibility
 ```
 
 For the numerical prediction and physical-model experiments:
 
 ```bash
-python research/study_chua_stability.py --basins
-python research/check_chua_stability_prediction.py
-python research/probe_chua_accessibility.py
-python research/study_chua_circuit_constraints.py
-python research/plot_chua_accessibility.py
+python -m research.chua_basins.study_chua_stability --basins
+python -m research.chua_basins.check_chua_stability_prediction
+python -m research.chua_basins.probe_chua_accessibility
+python -m research.chua_basins.study_chua_circuit_constraints
+python -m research.chua_basins.plot_chua_accessibility
 python research/manifest_refined_chua_atlas.py --check
 ```
 

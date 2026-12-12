@@ -7,15 +7,15 @@ from pathlib import Path
 from flint import arb as b
 from flint import arb_mat as mat
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from certify_chua_saddle import (
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from research.chua_flights.certify_chua_saddle import (
     enclose_saddle,
     local_coordinates,
     saddle_center,
     submatrix,
 )
-from chua_interval_connection import connect
-from chua_interval_map import IntervalHalfMap, col, midpoint
+from research.chua_flights.chua_interval_connection import connect
+from research.chua_flights.chua_interval_map import IntervalHalfMap, col, midpoint
 from predict import BETA, DISTANCE, EXCURSION, LAMBDA, MIN_PERIOD, WIDTH
 
 BASE = Path(__file__).resolve().parents[2] / "results/chua-layer-infinity"

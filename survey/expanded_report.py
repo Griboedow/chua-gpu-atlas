@@ -7,9 +7,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
-from report import style
+from .report import style
 from .explore_expanded import ROOT,OUT
-from run import save_json
+from .run import save_json
 
 def candidates(data):
     return data['parameters'][(data['classes']==4).any(axis=1)]

@@ -144,7 +144,7 @@ The [verifier](../../research/chua_partner/mixed.py) revalidates the full-period
 From the repository root with assertions enabled, generate the same seeds as in the [word calculation](../chua-separation/README.md#replay).
 
 ```bash
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 g++ -std=c++17 -O3 -fPIC -shared research/chua_peak_search/count.cpp -o research/chua_peak_search/count.so
 python research/chua_layer_atlas/seeds.py >/tmp/chua-roots.json

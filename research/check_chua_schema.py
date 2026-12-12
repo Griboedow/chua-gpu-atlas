@@ -26,10 +26,19 @@ def published_path(name):
         'explore_expanded.py', 'explore_extent.py', 'extent_report.py',
         'package_results.py', 'render_animations.py', 'validate_adaptive.py',
         'validate_details.py', 'validate_expanded.py', 'validate_extent.py',
-        'window_zoom.json',
+        'window_zoom.json', 'centers.json', 'chua_gpu.py', 'detail_analysis.py',
+        'independent_reference.py', 'report.py', 'run.py', 'validate.py',
     }:
         return root / 'survey' / relative
-    return root / relative
+    if relative == 'docs/assets/animations.json':
+        return root / 'data/illustrations/animations.json'
+    # Each flat study script kept its original filename in its subject folder.
+    path = root / relative
+    if path.parent == root / 'research' and not path.is_file():
+        relocated = list(path.parent.glob("chua_*/" + path.name))
+        assert len(relocated) == 1, (name, relocated)
+        return relocated[0]
+    return path
 
 
 position=0;counts={'json':0,'arrays':0,'python':0,'math_blocks':0};paths=[]

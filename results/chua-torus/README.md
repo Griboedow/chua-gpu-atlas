@@ -77,7 +77,7 @@ The argument combines analytic deductions with interval computations for the exa
 
 ## Reproduce a prediction
 
-Use Python 3.12 with assertions enabled and the [CPU dependencies](../../requirements-certificate.txt). From the repository root run
+Use Python 3.12 with assertions enabled and the [CPU dependencies](../../research/requirements/certificate.txt). From the repository root run
 
 ~~~sh
 python research/chua_torus_width/design.py 17 35

@@ -36,8 +36,8 @@ Raising the assumed $\beta$ by 1% at 32 samples per peak increased the larger co
 This example starts with 45 samples of the five-peak S11 voltage. The input is one dimensionless $x$ column, with no header or repeated endpoint. The output contains $t,x,y,z$ at the same sample times. Use the full period in dimensionless model time.
 
 ```bash
-python research/chua_voltage_reconstruction.py trace results/chua-voltage-reconstruction/S11-x.csv outputs/S11-states.csv --period 14.495247978979704 --beta 14.359245458104963
-python research/chua_voltage_reconstruction.py atlas
+python -m research.chua_circuits.chua_voltage_reconstruction trace results/chua-voltage-reconstruction/S11-x.csv outputs/S11-states.csv --period 14.495247978979704 --beta 14.359245458104963
+python -m research.chua_circuits.chua_voltage_reconstruction atlas
 ```
 
-The second command replays the benchmark from both archived orbit resolutions and writes to `outputs/chua-voltage-reconstruction/`. The script uses NumPy, SciPy and Matplotlib. [Source](../research/chua_voltage_reconstruction.py)
+The second command replays the benchmark from both archived orbit resolutions and writes to `outputs/chua-voltage-reconstruction/`. The script uses NumPy, SciPy and Matplotlib. [Source](../research/chua_circuits/chua_voltage_reconstruction.py)

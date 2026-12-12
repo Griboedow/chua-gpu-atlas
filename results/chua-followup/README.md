@@ -17,8 +17,8 @@ The [review guide](../../docs/chua-review-guide.md) maps claims to these files a
 The corrected predictor passes 48/48 midpoint tests. The maximum corrected fold error is 0.022103 measured widths; the maximum width error is 6.6803%. These are local numerical validations, not interval certificates for the entire interpolated surfaces.
 
 ```bash
-python research/predict_chua_slope_sheets.py search
-python research/check_chua_followup.py sheets
+python -m research.chua_hidden.predict_chua_slope_sheets search
+python -m research.chua_hidden.check_chua_followup sheets
 ```
 
 The `init`, `calibrate`, `central` and `freeze` phases reconstruct the prediction stage. Run them in a separate checkout/output copy if preserving the published files. Re-fitting after inspecting targets would not constitute a fresh prospective test.
@@ -34,12 +34,12 @@ The `init`, `calibrate`, `central` and `freeze` phases reconstruct the predictio
 - `local-certificate-80-four-returns-rejected.json`: the insufficient preliminary enclosure, preserved as a rejection.
 
 ```bash
-python research/study_chua_trigger.py --phase thresholds
-python research/study_chua_trigger.py --phase delay
-python research/certify_chua_trigger.py local --digits 80
-python research/certify_chua_trigger.py local --digits 100
-python research/certify_chua_trigger.py below --digits 80
-python research/check_chua_followup.py trigger
+python -m research.chua_hidden.study_chua_trigger --phase thresholds
+python -m research.chua_hidden.study_chua_trigger --phase delay
+python -m research.chua_hidden.certify_chua_trigger local --digits 80
+python -m research.chua_hidden.certify_chua_trigger local --digits 100
+python -m research.chua_hidden.certify_chua_trigger below --digits 80
+python -m research.chua_hidden.check_chua_followup trigger
 ```
 
 The all-below calculation passes with 662 adjoining intervals after the central segment [0,0.299]. It is slower than the local certificate because intervals meeting a diode contact require continuous-flow enclosures and subdivision. It was divided into independent local CPU processes after original bands 0–30. `finalize_chua_trigger.py` joins those retained chunks only after checking their completion and every shared endpoint. A fresh sequential `below` run covers the same domain without this merging step. The full lower-amplitude proof was run at 80 digits; the seven local crossing proofs were repeated at both precisions.
@@ -58,15 +58,15 @@ The all-below calculation passes with 662 adjoining intervals after the central 
 - [`independent-tangency-checks.json`](hidden-search/independent-tangency-checks.json): separate 90-digit mpmath flights, two finite-difference scales, direct ODE controls and two rejected shifted β boxes. `classical-regression-80.json` checks the old classical certificate after shared implementation changes.
 
 ```bash
-python research/refine_chua_hidden_connection.py --digits 140
-python research/certify_chua_hidden_tangency.py --digits 140
-python research/certify_chua_hidden_tangency.py --digits 160
-python research/certify_chua_hidden_neighborhoods.py --uniform --digits 80
-python research/certify_chua_hidden_neighborhoods.py --uniform --digits 100
-python research/check_chua_hidden_tangency.py
+python -m research.chua_hidden.refine_chua_hidden_connection --digits 140
+python -m research.chua_hidden.certify_chua_hidden_tangency --digits 140
+python -m research.chua_hidden.certify_chua_hidden_tangency --digits 160
+python -m research.chua_hidden.certify_chua_hidden_neighborhoods --uniform --digits 80
+python -m research.chua_hidden.certify_chua_hidden_neighborhoods --uniform --digits 100
+python -m research.chua_hidden.check_chua_hidden_tangency
 ```
 
-Exploratory scans can be rerun with `search_chua_hidden_tangencies.py` phases `continuation`, `screen`, `broad`, `outer`, followed by `check_chua_hidden_candidates.py`. They require the local OpenCL environment. The interval and mpmath checks run on the CPU. Numerical seed reconstruction may produce different last digits while the stored center remains inside the certified box; it is a separate operation from replaying the published certificate.
+Exploratory scans can be rerun with `python -m research.chua_hidden.search_chua_hidden_tangencies` phases `continuation`, `screen`, `broad`, `outer`, followed by `python -m research.chua_hidden.check_chua_hidden_candidates`. They require the local OpenCL environment. The interval and mpmath checks run on the CPU. Numerical seed reconstruction may produce different last digits while the stored center remains inside the certified box; it is a separate operation from replaying the published certificate.
 
 ## Figures and integrity
 
@@ -77,9 +77,9 @@ The [browser check](browser-check.json) records inspection of the rendered GitHu
 - [Hidden-connection certificate](../../docs/assets/chua-followup-hidden.png)
 
 ```bash
-python research/analyze_chua_followup.py
-python research/audit_chua_followup.py
-python research/plot_chua_followup.py
+python -m research.chua_hidden.analyze_chua_followup
+python -m research.chua_hidden.audit_chua_followup
+python -m research.chua_hidden.plot_chua_followup
 python research/manifest_refined_chua_atlas.py --check
 ```
 

@@ -12,28 +12,28 @@ The extension forecasts were published in [0c39117](https://github.com/Griboedow
 
 ## Reproduction
 
-Run from the repository root, using the existing environment on drive D. Numba accelerates only the nonrigorous basin/pulse scan. The interval proof uses python-flint/Arb, as specified in `requirements-certificate.txt`.
+Run from the repository root, using the existing environment on drive D. Numba accelerates only the nonrigorous basin/pulse scan. The interval proof uses python-flint/Arb, as specified in `research/requirements/certificate.txt`.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -m pip install -r requirements-excitation.txt
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_excitation_plane.py plane
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_excitation_plane.py pulses
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_excitation_plane.py check
-.\.venv\Scripts\python.exe -X utf8 research/derive_chua_pulse_limit.py
-.\.venv\Scripts\python.exe -X utf8 research/certify_chua_coexistence_box.py --digits 100 --radius 1e-8 --state-radius auto --output replay-100.json
-.\.venv\Scripts\python.exe -X utf8 research/check_chua_coexistence_box.py
-.\.venv\Scripts\python.exe -X utf8 research/check_chua_extended_predictions.py
-.\.venv\Scripts\python.exe -X utf8 research/review_chua_extended_studies.py
-.\.venv\Scripts\python.exe -X utf8 research/plot_chua_extended_studies.py
+.\.venv\Scripts\python.exe -X utf8 -m pip install -r research/requirements/excitation.txt
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.study_chua_excitation_plane plane
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.study_chua_excitation_plane pulses
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.study_chua_excitation_plane check
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.derive_chua_pulse_limit
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.certify_chua_coexistence_box --digits 100 --radius 1e-8 --state-radius auto --output replay-100.json
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.check_chua_coexistence_box
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.check_chua_extended_predictions
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.review_chua_extended_studies
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_excitation.plot_chua_extended_studies
 ```
 
 The basin and pulse commands replace their numerical output files; use a separate checkout to compare against the publication. The certificate command above writes a new file and preserves `certificate.json`. The independent prediction checker resumes retained checks, verifies the frozen forecast against Git and recomputes all scores; remove its output in a disposable checkout to replay every selected integration.
 
-The slope/component numerical screen can be repeated with `research/study_chua_coexistence_tolerances.py`. Its failed solves are retained as unresolved. The physical component image is an interval calculation, not a random tolerance sample.
+The slope/component numerical screen can be repeated with `python -m research.chua_excitation.study_chua_coexistence_tolerances`. Its failed solves are retained as unresolved. The physical component image is an interval calculation, not a random tolerance sample.
 
 The slope grid stores section points as well as continuation status. Counts merge attracting returns within 10⁻⁶: continuation references are not themselves distinct attractors. There are 124 nodes with four distinct attracting returns and 332 nodes where at least two reference continuations converge to the same return. These are numerical counts; the uniform certificate separately proves distinctness by interval separation.
 
-To reproduce the prospective experiment from scratch in a separate checkout, run the `init`, `calibrate`, `freeze`, then `search` phases of `research/extend_chua_slope_predictions.py`. The existing frozen file is deliberately protected against overwrite. Do not run `search` before publishing the new frozen forecast when proposing another out-of-sample test.
+To reproduce the prospective experiment from scratch in a separate checkout, run the `init`, `calibrate`, `freeze`, then `search` phases of `python -m research.chua_excitation.extend_chua_slope_predictions`. The existing frozen file is deliberately protected against overwrite. Do not run `search` before publishing the new frozen forecast when proposing another out-of-sample test.
 
 ## Meaning of the checks
 

@@ -261,7 +261,7 @@ The last row uses the separate [torus construction](../chua-torus-diagrams/READM
 From the repository root with Python 3.12 and assertions enabled, run
 
 ~~~sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 D=research/chua_knot_range
 R=results/chua-knot-range
 python "$D/test_mode_diagrams.py"

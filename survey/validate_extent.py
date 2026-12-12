@@ -6,8 +6,8 @@ JSON files are preserved; new results use a distinct full_field_checks name.
 """
 import numpy as np
 from .explore_extent import OUT
-from run import save_json
-from independent_reference import reference_lle
+from .run import save_json
+from .independent_reference import reference_lle
 
 if __name__=='__main__':
     data=np.load(OUT/'verified.npz')

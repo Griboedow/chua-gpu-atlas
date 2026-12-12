@@ -24,16 +24,16 @@ The basin arrays have flat node order `(z, y)` with y fastest, followed by the t
 Run from the repository root with the existing Python dependencies. Only the capture-map stages require an FP64 OpenCL GPU.
 
 ```powershell
-python research/continue_chua_slope_families.py --output D:/tmp/chua-slope-families --stage anchors
-python research/continue_chua_slope_families.py --output D:/tmp/chua-slope-families --stage sheets
-python research/check_chua_slope_families.py --output D:/tmp/chua-slope-families --stage overlaps
-python research/check_chua_slope_families.py --output D:/tmp/chua-slope-families --stage boundaries
-python research/check_chua_slope_families.py --output D:/tmp/chua-slope-families --stage sampled
-python research/check_chua_slope_families.py --output D:/tmp/chua-slope-families --stage itinerary
-python research/map_chua_slope_coexistence.py --output D:/tmp/chua-slope-families
-python research/map_chua_slope_coexistence.py --output D:/tmp/chua-slope-families --stage time-control
-python research/check_chua_slope_families.py --output D:/tmp/chua-slope-families --stage audit
-python research/plot_chua_slope_families.py --source D:/tmp/chua-slope-families --assets D:/tmp/chua-slope-family-figures
+python -m research.chua_slopes.continue_chua_slope_families --output D:/tmp/chua-slope-families --stage anchors
+python -m research.chua_slopes.continue_chua_slope_families --output D:/tmp/chua-slope-families --stage sheets
+python -m research.chua_slopes.check_chua_slope_families --output D:/tmp/chua-slope-families --stage overlaps
+python -m research.chua_slopes.check_chua_slope_families --output D:/tmp/chua-slope-families --stage boundaries
+python -m research.chua_slopes.check_chua_slope_families --output D:/tmp/chua-slope-families --stage sampled
+python -m research.chua_slopes.check_chua_slope_families --output D:/tmp/chua-slope-families --stage itinerary
+python -m research.chua_slopes.map_chua_slope_coexistence --output D:/tmp/chua-slope-families
+python -m research.chua_slopes.map_chua_slope_coexistence --output D:/tmp/chua-slope-families --stage time-control
+python -m research.chua_slopes.check_chua_slope_families --output D:/tmp/chua-slope-families --stage audit
+python -m research.chua_slopes.plot_chua_slope_families --source D:/tmp/chua-slope-families --assets D:/tmp/chua-slope-family-figures
 ```
 
 The default sheet meshes contain 21 values per axis. `--nodes` changes that experimental mesh; the published audit and highlighted witness use the default indices. Successful complete sheets are skipped on a repeat; incomplete sheets are recalculated. Plotting accepts `--stage static` or `--stage animation`. The GIF has a 24-second cycle, a 40-degree horizontal sweep, fixed 24-degree elevation and zero roll.

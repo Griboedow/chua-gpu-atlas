@@ -18,7 +18,9 @@ The [lossless WebP animation](../../docs/assets/chua-layer-cards.webp) and [34 s
 
 Both animated formats show a twelve-second introduction, then 34 fixed-camera family cards at eight seconds each: A04 and A01 first, followed by the remaining entries in identifier order. WebP is **58.8% smaller than the GIF**, without changing the PNG pixels, dimensions or timing. It also avoids the GIF's palette quantization. An animated WebP has no native playback timeline; use the MP4 or select individual static cards to navigate directly. The video opens on a separate page and is not loaded by the main README image.
 
-The published player uses a GitHub video attachment of the repository MP4. After changing the video, upload the new MP4 and replace both attachment URLs in `research/render_chua_layer_cards.py`, then regenerate the guide. Publish a file containing the attachment URL through GitHub's web editor and check access without authentication: in this publication, a Git push alone left the draft attachment accessible to its owner but returned 404 to an anonymous reader. The web-editor commit made the same URL publicly accessible. The offline HTML viewer continues to use the MP4 in the local checkout. See the [publication check](video-publication.json).
+The published player uses a GitHub video attachment of the repository MP4. After changing the video, upload the new MP4 and replace both attachment URLs in `research/chua_cards/render_chua_layer_cards.py`, then regenerate the guide. Publish a file containing the attachment URL through GitHub's web editor and check access without authentication: in this publication, a Git push alone left the draft attachment accessible to its owner but returned 404 to an anonymous reader. The web-editor commit made the same URL publicly accessible. The offline HTML viewer continues to use the MP4 in the local checkout. See the [publication check](video-publication.json).
+
+The original introduction predates the [global comparison](../chua-global/README.md). Its caption about unresolved connections is historical. All 34 representatives are now separated even up to inversion.
 
 The introductory frame and the banner on every family card distinguish the finite catalogue from the [proved infinite cascade of attracting windows](../../docs/chua-infinity-certificate.md). The statement concerns the fixed transect α = 9, m₀ = −8/7, m₁ = −5/7, γ = 0 and the certified β* interval. It uses an interval certificate and the classical sink-cascade theorem; it does not count globally disconnected layer surfaces. This presentation reuses the established proof and does not introduce a new certificate. The family selector opens individual cards directly; the WebP and video begin with the introduction.
 
@@ -33,8 +35,8 @@ The [extended registry](../chua-layer-prediction/extended-family-registry.json) 
 Use the repository environment with the dependencies documented in the [knot reproduction guide](../chua-knot-atlas/README.md#reproduction). Run locally; the script puts its Matplotlib cache under the repository's ignored `.publication` directory.
 
 ```bash
-python research/render_chua_layer_cards.py
-python research/encode_chua_layer_media.py --video
+python -m research.chua_cards.render_chua_layer_cards
+python -m research.chua_cards.encode_chua_layer_media --video
 ```
 
 The renderer creates PNG cards, the GIF fallback and the lossless WebP. The media encoder also creates the MP4 when `--video` is supplied. It requires an FFmpeg build with libx264, discovered on PATH or passed with `--ffmpeg PATH`. No additional Python dependency is needed. If a matching lossless WebP already exists, its decoded pixels and timing are verified and reused; pass `--force` to repeat its compression. Reproduction uses existing numerical records. To convert already-rendered cards, run only the second command.
@@ -44,7 +46,7 @@ The WebP uses lossless encoding with `quality=80`, `method=4` and `minimize_size
 For a layout check of selected cards without replacing animations, metadata or the gallery:
 
 ```bash
-python research/render_chua_layer_cards.py --preview overview A04 E06 S01 P85
+python -m research.chua_cards.render_chua_layer_cards --preview overview A04 E06 S01 P85
 ```
 
 This writes only the selected PNGs. Run both reproduction commands to synchronize all media after a layout change. The original mesh data, trajectories and knot diagrams are unchanged.

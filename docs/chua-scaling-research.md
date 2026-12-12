@@ -93,17 +93,17 @@ Scout, first refinement and only-failed-row resumption took approximately 181.7,
 Run from the repository root with the project dependencies installed. The historical sequence, including its preserved clock failures, is:
 
 ```bash
-python research/chua_scaling_gpu.py controls
-python research/chua_scaling_gpu.py survey --clock-mode legacy
-python research/chua_scaling_gpu.py refine --clock-mode legacy
-python research/chua_scaling_gpu.py resume_clock
-python research/audit_chua_scaling.py
-python research/probe_chua_fiber.py
-python research/check_chua_scaling.py 504 --duration 100 --transient 20 --wall 300 --state-only-warm
-python research/check_chua_scaling.py 2198 --duration 30 --transient 5 --step 0.075 --rtol 5e-12 --wall 600 --label cpu-2198-aligned
-python research/match_chua_scaling.py
-python research/analyze_chua_scaling.py
-python research/plot_chua_scaling.py
+python -m research.chua_scaling.chua_scaling_gpu controls
+python -m research.chua_scaling.chua_scaling_gpu survey --clock-mode legacy
+python -m research.chua_scaling.chua_scaling_gpu refine --clock-mode legacy
+python -m research.chua_scaling.chua_scaling_gpu resume_clock
+python -m research.chua_scaling.audit_chua_scaling
+python -m research.chua_scaling.probe_chua_fiber
+python -m research.chua_scaling.check_chua_scaling 504 --duration 100 --transient 20 --wall 300 --state-only-warm
+python -m research.chua_scaling.check_chua_scaling 2198 --duration 30 --transient 5 --step 0.075 --rtol 5e-12 --wall 600 --label cpu-2198-aligned
+python -m research.chua_scaling.match_chua_scaling
+python -m research.chua_scaling.analyze_chua_scaling
+python -m research.chua_scaling.plot_chua_scaling
 ```
 
 The legacy option exists to reproduce the numerical failure history. Fresh investigations should use the default compensated clock. Wall limits are machine dependent; an incomplete run must remain marked incomplete. Regenerating files replaces their local copies, and chaotic endpoints need not agree bitwise across environments.

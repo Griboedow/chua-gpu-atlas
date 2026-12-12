@@ -9,6 +9,7 @@ from pathlib import Path
 import regina
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "research/chua_torus_saddle"))
 sys.path.insert(0, str(ROOT / "research/chua_doubled"))
 
@@ -17,7 +18,7 @@ from torus_saddle import b, mat, saddle_center, setup, submatrix
 # isort: split
 
 from cables import VIEW, integer_diagram, prepare, projection, twist, vector, writhe
-from certify_chua_saddle import enclose_saddle
+from research.chua_flights.certify_chua_saddle import enclose_saddle
 from knots import to_regina
 
 

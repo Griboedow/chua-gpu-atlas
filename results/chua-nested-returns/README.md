@@ -30,21 +30,21 @@ Use Python with NumPy, SciPy, mpmath and Matplotlib, as installed for the preced
 The record review does not rerun integrations:
 
 ```bash
-python research/review_chua_nested_returns.py
+python -m research.chua_returns.review_chua_nested_returns
 python research/manifest_refined_chua_atlas.py --check
 ```
 
 To replay expensive stages, use a separate checkout and move generated target files out of this result directory while retaining `protocol.md`, `calibration.json` and `forecasts-frozen.json`. Search, audit and geometry stages retain existing results. The forecast generator deliberately refuses to overwrite a frozen forecast.
 
 ```bash
-python research/test_chua_nested_returns.py search --digits 60
-python research/audit_chua_nested_returns.py
-python research/analyze_chua_nested_returns.py
-python research/analyze_chua_nested_returns.py --branches
-python research/sample_chua_nested_returns.py
-python research/sample_chua_nested_returns.py --moving
-python research/review_chua_nested_returns.py
-python research/plot_chua_nested_returns.py
+python -m research.chua_returns.test_chua_nested_returns search --digits 60
+python -m research.chua_returns.audit_chua_nested_returns
+python -m research.chua_returns.analyze_chua_nested_returns
+python -m research.chua_returns.analyze_chua_nested_returns --branches
+python -m research.chua_returns.sample_chua_nested_returns
+python -m research.chua_returns.sample_chua_nested_returns --moving
+python -m research.chua_returns.review_chua_nested_returns
+python -m research.chua_returns.plot_chua_nested_returns
 ```
 
 `--ids S06-k3 S06-k5 S06-k7` selects a subset for search or audit. The independent audit integrates entire orbits and individual section transitions; the latter errors must not be reported as whole-period drift. The plotting program places its cache in `.publication/matplotlib` and writes the figures under `docs/assets`.

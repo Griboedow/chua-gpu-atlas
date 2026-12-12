@@ -25,8 +25,8 @@ To separate the sources on a bench, record the actual precharge at release and t
 ## Reproduce
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/chua_residence_noise.py --output outputs/residence-noise
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_circuits.chua_residence_noise --output outputs/residence-noise
 ```
 
-[Quantiles and means](counts.csv) · [Section, seed and paired counts](settings.json) · [Simulation](../../research/chua_residence_noise.py)
+[Quantiles and means](counts.csv) · [Section, seed and paired counts](settings.json) · [Simulation](../../research/chua_circuits/chua_residence_noise.py)

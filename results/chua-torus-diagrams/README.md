@@ -104,7 +104,7 @@ At $N=35$ a further polygon trial did not simplify to the target braid by this p
 From the repository root with Python 3.12 and assertions enabled, generate the [orbit seeds](../chua-torus-windows/README.md) once. The geometry and window certificates have separate replay commands. The first comparison below checks the orders and braid identities at the fixed-decimal markers.
 
 ~~~sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_torus_windows/seeds.py --orbits /tmp/torus-orbits --jobs 3
 D=research/chua_torus_diagrams

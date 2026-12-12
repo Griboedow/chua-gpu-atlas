@@ -15,12 +15,12 @@ The [report](../../docs/chua-basin-and-coexistence.md) contains two completed ma
 From the repository root, using the existing CPU certificate dependencies:
 
 ```bash
-python research/certify_chua_basin_separator.py --digits 80
-python research/certify_chua_basin_separator.py --digits 100
-python research/check_chua_basin_proof.py
-python research/audit_chua_local_results.py
-python research/plot_chua_local_results.py
-python research/plot_chua_proof_audit.py
+python -m research.chua_basins.certify_chua_basin_separator --digits 80
+python -m research.chua_basins.certify_chua_basin_separator --digits 100
+python -m research.chua_basins.check_chua_basin_proof
+python -m research.chua_basins.audit_chua_local_results
+python -m research.chua_basins.plot_chua_local_results
+python -m research.chua_basins.plot_chua_proof_audit
 python research/manifest_refined_chua_atlas.py --check
 ```
 

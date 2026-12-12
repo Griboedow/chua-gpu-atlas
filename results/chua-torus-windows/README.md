@@ -211,7 +211,7 @@ Here $a_0^{\rm saddle}$ is the decimal excursion center of the saddle proof. At 
 From the repository root with Python 3.12 and assertions enabled, run
 
 ~~~sh
-python -m pip install -r requirements-certificate.txt
+python -m pip install -r research/requirements/certificate.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_torus_windows/seeds.py --orbits /tmp/torus-orbits --jobs 3
 python research/chua_torus_windows/verify_torus.py --orbits /tmp/torus-orbits --jobs 3 > /tmp/windows.json

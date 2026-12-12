@@ -12,11 +12,13 @@ The prediction of the knot uses only the word. The program **solves numerically*
 Run from the repository root with Python 3.12. Keep assertions enabled.
 
 ```bash
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 python research/chua_word_prediction/predict.py --m 8
 ```
 
 [All 387 comparisons](../results/chua-word-prediction/predictions.csv) · [Reproduction and numerical checks](../results/chua-word-prediction/README.md) · [Search by peak count alone](../results/chua-peak-search/README.md) · [Earlier knot atlas](chua-knot-atlas.md)
+
+**Which word?** Here the letters describe a scalar quadratic model used to select a candidate. The [outward word](../results/chua-infinite-components/WORD.md) instead records crossings of the two outer equilibrium levels by the actual voltage. The [growth theorem](../results/chua-growth/EXPONENTIAL.md) gives many different knots with a single outward word.
 
 ## The rule
 
@@ -54,7 +56,7 @@ The sign uses the ordered coordinates $(x,y,z)$ and the choice of starting on th
 
 ![Eight torus knots predicted by the model](../results/chua-word-prediction/torus.svg)
 
-The drawings are standard embeddings. For physical S08 orbits, see the [section braid proof](../results/chua-torus-diagrams/README.md) for all $1\le m\le58$, including the points where the physical and scalar orders first differ. The [stability intervals](../results/chua-torus-windows/README.md) are computed separately. The [long-passage argument](../results/chua-torus-order/README.md) verifies the same knot rule using a uniform recurrence for $m+3\ge47$. It uses the [existence and width proof](../results/chua-torus-width/README.md). The braid formula alone cannot guarantee an attracting orbit.
+The drawings are standard embeddings. For physical S08 orbits in the **$v_m$ series**, see the [section braid proof](../results/chua-torus-diagrams/README.md) for all $1\le m\le58$, including the points where the physical and scalar orders first differ. The [stability intervals](../results/chua-torus-windows/README.md) are computed separately. The [long-passage argument](../results/chua-torus-order/README.md) verifies the same knot rule using a uniform recurrence for $m+3\ge47$. It uses the [existence and width proof](../results/chua-torus-width/README.md). The braid formula alone cannot guarantee an attracting orbit.
 
 ### An arbitrary admissible word
 

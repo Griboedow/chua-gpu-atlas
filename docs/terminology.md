@@ -30,9 +30,14 @@ A [**global layer**](../results/chua-global/README.md) is a connected component 
 
 **Layer** is the atlas's visual shorthand for the stability region associated with a continued periodic-orbit family. It is not an additional dynamical invariant. A displayed **sheet** is a surface interpolating selected orbit representatives or bifurcation points, as specified in its caption. Its graphical thickness is not the stability width, and an interpolated mesh does not certify the unsampled interior or global topology.
 
-A **catalogue entry** identifies a reference orbit under the stated normalization, symmetry and continuation convention. Numerically traced branch relationships can associate several descendants with one entry. Two inversion-related cycles count as distinct coexisting attractors, even when the catalogue groups them in one family. The 32 original mesh entries and 34 extended reference entries therefore do not constitute a proof of the number of globally distinct families.
+A **catalogue entry** identifies a reference orbit under the stated normalization, symmetry and continuation convention. Numerically traced branch relationships can associate several descendants with one entry. Two inversion-related cycles count as distinct coexisting attractors, even when the catalogue groups them in one family. The 32 mesh entries and two later examples are samples. The [global comparison of their representatives](chua-refined-atlas.md#abstract) separates all 34, even if inversion partners are identified.
 
-An **itinerary** records successive visits to the affine regions. A **flight** in the implementation is a trajectory segment between switching-surface crossings. Equal itineraries or equal peak counts do not imply equal periodic orbits.
+An **itinerary** records successive visits to the affine regions. A **flight** is the part of a trajectory between changes of region. Two other sequences appear in the atlas.
+
+- The [**outward word**](../results/chua-infinite-components/WORD.md) records passages through the two outer equilibrium levels, directed away from zero. Its length $J$ is preserved along a global layer in the lossless box, including at a diode grazing.
+- A [**critical word**](chua-word-prediction.md) describes the orbit of zero in a scalar quadratic model. It is an input to a search or a construction. The same letters $L,R$ have different meanings in this model and in the outward word.
+
+The [Schur margin](../results/chua-effective/README.md) is $\min(1-D,1-\tau+D,1+\tau+D)$ for the trace $\tau$ and determinant $D$ of the transverse return over a full period. It measures attraction over a period. A [window width](../results/chua-global-width/README.md) is a length in a chosen parameter scan. A very narrow window may contain a strongly attracting orbit.
 
 The slope prediction study uses a **bias correction**: it adds each target family's fold-location residual at the central parameter node to the uncorrected prediction throughout the small tested slope patch. The correction is held fixed before the off-centre tests; its success there does not justify global extrapolation.
 

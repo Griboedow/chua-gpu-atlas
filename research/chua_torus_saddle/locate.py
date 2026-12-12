@@ -4,10 +4,10 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from certify_chua_saddle import enclose_saddle
-from chua_interval_connection import connect
+from research.chua_flights.certify_chua_saddle import enclose_saddle
+from research.chua_flights.chua_interval_connection import connect
 from torus_saddle import (
     BASE,
     EXCURSION,

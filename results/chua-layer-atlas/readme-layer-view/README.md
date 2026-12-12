@@ -6,7 +6,7 @@ This add-on makes the existing 32-family catalogue easier to see. It does not di
 
 The [animation](../../../docs/assets/chua-readme-layers.gif) highlights all 32 families once, with an overview before and after. The camera, coordinates and alpha=9 slice stay fixed. The [static overview](../../../docs/assets/chua-readme-layers-poster.png) and [width zoom](../../../docs/assets/chua-readme-layer-zoom.png) are available separately.
 
-The main README now uses [combined layer cards](../../../docs/chua-layer-cards.md), which reuse these unchanged meshes and add the reference orbit, motion characteristics and numerical knot type. P75 and P85 use three later continuation samples each. The original geometry-only animation and its render summary remain reproducible here.
+The [combined layer cards](../../../docs/chua-layer-cards.md) reuse these unchanged meshes and add the reference orbit, motion characteristics and numerical knot type. P75 and P85 use three later continuation samples each. The original geometry-only animation and its render summary remain reproducible here.
 
 Dots are numerically closed attracting cycles. Colored facets locate a representative surface at a selected transverse multiplier; they do not measure the full window's physical thickness. Triangles connect adjacent accepted mesh vertices and are geometrically clipped at beta = 14.24 and 14.40. Neither the facets nor straight slice segments certify attraction between their vertices.
 
@@ -39,15 +39,15 @@ The P55 and P65 profile spacings are approximately **8.9653e-9** and **1.2704e-9
 Run from the repository root with its Python dependencies installed. These scripts read the earlier published family sheets and registry. Use a fresh scratch directory so existing evidence remains available:
 
 ```powershell
-python research/refine_readme_layers.py --output D:/tmp/chua-readme-view
-python research/refine_readme_thin_intervals.py --output D:/tmp/chua-readme-view
-python research/plot_readme_layers.py --source D:/tmp/chua-readme-view --assets D:/tmp/chua-readme-figures
+python -m research.chua_meshes.refine_readme_layers --output D:/tmp/chua-readme-view
+python -m research.chua_meshes.refine_readme_thin_intervals --output D:/tmp/chua-readme-view
+python -m research.chua_meshes.plot_readme_layers --source D:/tmp/chua-readme-view --assets D:/tmp/chua-readme-figures
 ```
 
 To resume completed families, add `--resume` to the first command. To recompute individual families, use `--families E09 P65`, then run the first command with `--resume` and without `--families` to rebuild the aggregate audit. Resume trusts existing family summaries; use a fresh directory for an independent recomputation. Replaying the historical P65 attempt is optional and writes a separate result:
 
 ```powershell
-python research/refine_readme_layers.py --output D:/tmp/chua-readme-p65-trial --families P65 --p65-half-multiplier 0.5
+python -m research.chua_meshes.refine_readme_layers --output D:/tmp/chua-readme-p65-trial --families P65 --p65-half-multiplier 0.5
 ```
 
 Counts in a replay can differ with numerical-library versions, especially in the retained preliminary attempt. Unresolved locations remain explicit. The parent directory's [manifest](../manifest.json) hashes this entire add-on, the new scripts, README/report text, and rendered assets. Run `python research/manifest_refined_chua_atlas.py --check` to verify the published files.

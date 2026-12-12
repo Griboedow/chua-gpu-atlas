@@ -126,7 +126,7 @@ For clarity, if the full set had vanishing Hausdorff measure in dimension $3+t$ 
 From the repository root, first [check the contact and the section bounds](../chua-torus-saddle/README.md#replay). For the additional knot calculation use Python 3.12 with assertions enabled.
 
 ~~~sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 python research/chua_torus_coexistence/core.py | diff -u results/chua-torus-coexistence/core.json -
 python research/chua_torus_coexistence/core.py --digits 100 --samples 256
 ~~~

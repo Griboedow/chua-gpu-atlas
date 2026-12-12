@@ -42,7 +42,7 @@ On Linux with Python 3.12, start at the repository root and leave assertions ena
 ```sh
 cd research/chua_layer_atlas
 export OPENBLAS_NUM_THREADS=1
-python -m pip install -r ../chua_word_prediction/requirements.txt
+python -m pip install -r ../../requirements.txt
 g++ -std=c++17 -O3 -fPIC -shared ../chua_peak_search/count.cpp -o ../chua_peak_search/count.so
 python seeds.py >/tmp/roots.json
 python robust.py /tmp/roots.json --id A04 --replay ../../results/chua-robust/boxes.json

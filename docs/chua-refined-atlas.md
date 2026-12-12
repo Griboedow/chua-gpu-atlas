@@ -8,7 +8,7 @@
 
 Periodic-orbit continuation identifies 32 families intersecting the original three-parameter atlas box. Nineteen have representatives on the central transect; thirteen enter the box away from that transect. The calculation resolves a period-adding sequence through 65 maxima per full cycle and independently checks four coexisting attracting cycles at one parameter point. Catalogue entries are assigned by the normalization and branch-matching convention stated below. They do not provide an exhaustive count or a classification of global connected components.
 
-The original grids cover 32 families. The [prediction study](chua-layer-prediction.md) adds 75- and 85-peak reference cycles, bringing the [registry](../results/chua-layer-prediction/extended-family-registry.json) to 34 identities without meshing the additions. The [interval certificate](chua-infinity-certificate.md) addresses an infinite sequence of attracting windows on the classical transect.
+The [prediction study](chua-layer-prediction.md) adds two unmeshed reference cycles at 75 and 85 peaks. The [34 resulting entries](../results/chua-layer-prediction/extended-family-registry.json) represent **34 different global layers** in the later [four-parameter comparison](../results/chua-global/README.md#what-did-the-comparison-prove), even after identifying inversion partners. None of the [19 exact matches](../results/chua-global/ALIASES.md) or [five connecting paths](../results/chua-join/README.md) joins two cards. The comparison uses the reference orbits and its own parameter box. It does not certify every point on the interpolated meshes.
 
 ![Family representatives and local catalogue counts](assets/chua-refined-atlas.png)
 
@@ -87,7 +87,7 @@ The 55- and 65-maximum folds are at beta approximately 14.306295580122 and 14.30
 
 The full period increases by approximately 21.6 each time, while the stability interval shrinks by a factor of about 6,018 from the first to the sixth member. The construction inserts another near-parent return into a half-period itinerary and then solves the closing and stability equations. Independent full-field integration verifies the resulting attracting cycle. The 65-maximum Radau check initially failed the 2e-7 closure gate; tighter tolerances and a smaller maximum step reduced the error from 2.32e-7 to 3.03e-9. Both trials are retained.
 
-Six members support a continuing period-adding hierarchy. They do not establish an exact limiting beta, an infinite number of attracting windows, or the absence of other families between them. Resolving this beta scale by a uniform three-dimensional grid would require substantially more parameter samples than the continuation used here.
+The six points suggested a continuing hierarchy. A separate [interval proof](chua-infinity-certificate.md) now encloses the accumulation point and establishes infinitely many windows. The [finite-period estimate](../results/chua-finite-width/README.md) gives width bounds for a sequence approaching that point from signed period 54 onward. Neither result excludes other families between the sampled windows.
 
 ## Birth, loss of attraction, and apparent disappearance
 

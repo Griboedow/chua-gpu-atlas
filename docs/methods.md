@@ -2,7 +2,7 @@
 
 [Atlas](../README.md) · [GPU survey programs](../survey/README.md) · [Recorded results](../results/README.md#gpu-surveys-and-scaling)
 
-Run the commands below from the repository root. The extended surveys use Python modules in the `survey` directory. They read and write the same `outputs/` tree as the original survey.
+Run the commands below from the repository root. All survey commands use the `survey` package and share the repository’s `outputs/` directory.
 
 The original survey studies two standard Chua double-scroll parameter sets. Its solver runs through **PyOpenCL on a GPU**. The NVIDIA driver used for the published runs supplied OpenCL without a separate CUDA toolkit.
 
@@ -23,28 +23,28 @@ Use **64-bit Python 3.11 or newer**, plus a GPU driver exposing OpenCL. FP64 sup
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run.py devices
+.\.venv\Scripts\python.exe -m pip install -r survey/requirements.txt
+.\.venv\Scripts\python.exe -m survey.run devices
 ```
 
 ## Run
 
 ```powershell
 # Full calculation, plots, and report (two regions, three starts at each node)
-.\.venv\Scripts\python.exe run.py all --grid 51
+.\.venv\Scripts\python.exe -m survey.run all --grid 51
 
 # Independent validation and sampled convergence check
-.\.venv\Scripts\python.exe validate.py
-.\.venv\Scripts\python.exe run.py report
+.\.venv\Scripts\python.exe -m survey.validate
+.\.venv\Scripts\python.exe -m survey.run report
 
 # Quick experiment in a separate directory
-.\.venv\Scripts\python.exe run.py all --grid 21 --transient 100 --duration 200 --output outputs/quick
+.\.venv\Scripts\python.exe -m survey.run all --grid 21 --transient 100 --duration 200 --output outputs/quick
 
 # A denser survey, or just one center
-.\.venv\Scripts\python.exe run.py all --grid 81 --center classic --output outputs/dense
+.\.venv\Scripts\python.exe -m survey.run all --grid 81 --center classic --output outputs/dense
 
 # Rebuild plots from saved arrays without a GPU or reintegration
-.\.venv\Scripts\python.exe run.py report
+.\.venv\Scripts\python.exe -m survey.run report
 ```
 
 The main options are `--grid` (odd integer), `--dt`, `--transient`, `--duration`, `--threshold`, `--precision float64|float32`, `--device` (name substring), and `--config`. Defaults are a 41³ grid, dt=0.01, transient=300 and observation=800 in dimensionless time. **The delivered survey uses 51³**, with all other defaults. Increasing `--grid` from N to 2N roughly multiplies the work by eight. Smaller dt and longer observation improve the screen but do not prove asymptotic chaos.
@@ -60,7 +60,7 @@ h(x)  = m1*x + (m0-m1)/2 * (abs(x+1)-abs(x-1))
 
 `m0` is the **inner diode slope**, `m1` the outer diode slope. Some sources absorb the `x` term into their nonlinear function; their slopes are larger by one. Do not mix these conventions.
 
-Three parameters vary independently: **alpha, beta, m0**. The fourth, **m1**, is fixed separately for each local parameter box. Edit `centers.json` to change the centers, box half-widths, or fixed slope. A center has four values in the order `[alpha, beta, m0, m1]`; half-widths contain three values for the varied axes. The selected literature examples are:
+Three parameters vary independently: **alpha, beta, m0**. The fourth, **m1**, is fixed separately for each local parameter box. Edit [`survey/centers.json`](../survey/centers.json) to change the centers, box half-widths, or fixed slope. A center has four values in the order `[alpha, beta, m0, m1]`; half-widths contain three values for the varied axes. The selected literature examples are:
 
 | Center | alpha | beta | m0 | fixed m1 | Box half-widths |
 |---|---:|---:|---:|---:|---|
@@ -97,9 +97,9 @@ The isosurface interpolates the **binary candidate mask** at 0.5. It does not dr
 `outputs/detailed/index.html` contains the follow-up study: two 81³ parameter surveys, a 41³ local zoom of a thin recurrent window, two 1,601-point beta transects, local-maxima bifurcation diagrams, four example regimes, and a 151² slice of the initial-condition basins at beta=32. The general grids use the original dt=0.01/transient=300/observation=800 settings. The local zoom and transects use dt=0.005/transient=600/observation=1600; example orbits use longer intervals. Their JSON metadata records exact settings.
 
 ```powershell
-.\.venv\Scripts\python.exe run.py scan --grid 81 --output outputs/detailed
-.\.venv\Scripts\python.exe detail_analysis.py
-.\.venv\Scripts\python.exe run.py scan --config survey/window_zoom.json --grid 41 --dt 0.005 --transient 600 --duration 1600 --output outputs/detailed
+.\.venv\Scripts\python.exe -m survey.run scan --grid 81 --output outputs/detailed
+.\.venv\Scripts\python.exe -m survey.detail_analysis
+.\.venv\Scripts\python.exe -m survey.run scan --config survey/window_zoom.json --grid 41 --dt 0.005 --transient 600 --duration 1600 --output outputs/detailed
 .\.venv\Scripts\python.exe -m survey.validate_details
 .\.venv\Scripts\python.exe -m survey.detail_report
 ```
@@ -108,7 +108,7 @@ The local zoom finds sheet-like regular windows inside the chaotic region. At th
 
 `survey/validate_details.py` also checks the GPU peak ring buffer against a retained trajectory, verifies the basin slice's central symmetry, and rechecks 256 stratified zoom nodes at dt=0.0025 with doubled durations. Of those nodes, 252 retain their original category. `analysis_summary.json` records grid connectivity and seed robustness. Those statistics do not imply a fractal boundary, exhaustive basin coverage, or a rigorous existence region.
 
-`*_mesh.npz` exports triangular surfaces with vertex coordinates `(alpha,beta,m0)`. Marching cubes uses every grid node, no smoothing, no convex hull, and no artificial closure at the scan boundary. The local regular-window mesh uses a near-zero-LLE criterion for all starts; peak periodicity is verified on the central transect examples, not every mesh vertex. `detail_analysis.py` adds a small OpenCL event kernel to retain local maxima without transferring complete trajectories.
+`*_mesh.npz` exports triangular surfaces with vertex coordinates `(alpha,beta,m0)`. Marching cubes uses every grid node, no smoothing, no convex hull, and no artificial closure at the scan boundary. The local regular-window mesh uses a near-zero-LLE criterion for all starts; peak periodicity is verified on the central transect examples, not every mesh vertex. [`survey/detail_analysis.py`](../survey/detail_analysis.py) adds a small OpenCL event kernel to retain local maxima without transferring complete trajectories.
 
 ### Wide exploration of the outer extent
 
@@ -148,7 +148,7 @@ The scout uses rtol=10⁻⁶, atol=10⁻⁹, transient=100 and observation=200. 
 
 The class-4 criterion is unchanged: mean LLE>0.01, all four windows>0.005, late x-range>10⁻⁴ and no escape. Other codes match the original scanner. `stats` sums are over adaptive step endpoints; unlike a uniform grid, they cannot be interpreted as time averages. `step_counts` records accepted and rejected steps for each parameter/start pair.
 
-`independent_reference.py` uses SciPy DOP853 on the full piecewise state and variational equations, rtol=2×10⁻⁹ and atol=2×10⁻¹¹. Tangent normalization every 0.25 time units uses a scaled norm to avoid squaring overflow. Nonterminal x=±1 events count observed crossings but never select the vector field. This corrects a failure mode in the older affine-branch reference; missed diagnostic events cannot trap the dynamics on the wrong branch.
+[`survey/independent_reference.py`](../survey/independent_reference.py) uses SciPy DOP853 on the full piecewise state and variational equations, rtol=2×10⁻⁹ and atol=2×10⁻¹¹. Tangent normalization every 0.25 time units uses a scaled norm to avoid squaring overflow. Nonterminal x=±1 events count observed crossings but never select the vector field. This corrects a failure mode in the older affine-branch reference; missed diagnostic events cannot trap the dynamics on the wrong branch.
 
 For the selected new extremes, an independent check starts at the end of the verified GPU run, discards 20 time units and observes 80 more. An additional GPU calculation uses the identical starting state and intervals with tolerances 10⁻⁹/10⁻¹². Their values and per-window signs are retained together. This is validation of selected examples, not every point or the asymptotic parameter boundary.
 
@@ -156,7 +156,7 @@ For the selected new extremes, an independent check starts at the end of the ver
 
 The supplied run evaluated 132,651 parameter nodes per box and three initial conditions per node: 795,906 trajectories in total. The two scans took 34.4 and 36.7 seconds on the GTX 1080 (FP64), excluding setup, plotting, and validation. The candidate union contains 44,273 classic-box nodes and 60,238 second-box nodes. Reference-point LLE estimates are 0.3380 and 0.4235. Eight independent checks passed. Candidate membership agreement in the separate 512-node-per-box refinement samples was 98.83% and 99.02%. These percentages describe that stratified sample, not a guaranteed accuracy of the entire boundary.
 
-`validate.py` checks short GPU trajectories against adaptive SciPy DOP853, including time-step refinement; compares the LLE sign and approximate magnitude with independent adaptive variational integration; checks a smooth linear case against its exact matrix exponential and eigenvalues; rejects an exactly stationary unstable equilibrium as chaos; and confirms escaped runs do not retain misleading finite LLEs.
+[`survey/validate.py`](../survey/validate.py) checks short GPU trajectories against adaptive SciPy DOP853, including time-step refinement; compares the LLE sign and approximate magnitude with independent adaptive variational integration; checks a smooth linear case against its exact matrix exponential and eigenvalues; rejects an exactly stationary unstable equilibrium as chaos; and confirms escaped runs do not retain misleading finite LLEs.
 
 It also re-evaluates 256 candidate and 256 other nodes per box, using dt/2, twice the transient, and twice the observation duration. This stratified sample is a reproducible sensitivity diagnostic. It is not a statistical confidence interval or a convergence guarantee for the complete grid. The main surface uses the original grid; refined sample results are stored separately.
 
@@ -171,7 +171,7 @@ region = d['candidate_any'].reshape(51, 51, 51)
 center_lle = d['lle'][len(d['lle']) // 2]
 ```
 
-`kernels.cl` contains the small OpenCL C kernels executed by the GPU. Python handles configuration, launching, validation, storage, and drawing. Short kernel submissions avoid running a single multi-minute kernel on a Windows display GPU.
+[`survey/kernels.cl`](../survey/kernels.cl) contains the small OpenCL C kernels executed by the GPU. Python handles configuration, launching, validation, storage, and drawing. Short kernel submissions avoid running a single multi-minute kernel on a Windows display GPU.
 
 ## Sources
 

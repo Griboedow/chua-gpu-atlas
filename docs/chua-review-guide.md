@@ -6,7 +6,7 @@ The subsequent [nested-return experiment](chua-nested-returns.md) has separate [
 
 For the subsequent plane/pulse excitation calculations, uniform four-cycle box and 24 additional forecasts, see the [extension report](chua-excitation-robustness-prediction.md) and its [reproduction and review instructions](../results/chua-followup/extended-studies.md). The box proof uses multiple shooting, a determinant bound and exclusion of ±1; the new excitation minima remain numerical.
 
-The separate [knot atlas](chua-knot-atlas.md) classifies the reference orbit curves. Its [review instructions](../results/chua-knot-atlas/README.md#review-targets) distinguish exact diagram algebra from numerical polygon extraction and the [later certified isotopy](../research/chua_layer_atlas/ISOTOPY.md) for the reconstructed orbits. The infinity arguments reviewed below do not imply infinitely many different knot types.
+The separate [knot atlas](chua-knot-atlas.md) classifies the reference orbit curves. Its [review instructions](../results/chua-knot-atlas/README.md#review-targets) distinguish exact diagram algebra from numerical polygon extraction and the [later certified isotopy](../research/chua_layer_atlas/ISOTOPY.md) for the reconstructed orbits. For infinitely many distinct knot types, see the separate [construction of attracting satellites](../results/chua-torus-coexistence/README.md). It uses another homoclinic connection and a braid calculation.
 
 The [joint-link experiment](chua-linked-attractors.md) instead uses four cycles at identical parameters. Its [review targets](../results/chua-linked-attractors/README.md#review-targets) require common coordinate transformations, preservation of all components and nontrivial Borromean controls. All 105 extracted Chua diagrams reduce to unlinks. The existing interval roots certify coexistence; they do not certify the new polygons' isotopy to the ODE curves.
 
@@ -36,7 +36,7 @@ Start with the [frozen forecasts](../results/chua-followup/sheets/forecasts-froz
 
 For each target, read `fold.coordinate`, `symmetry.coordinate` and `representative.coordinate` in its `*-search.json` record. With f and s denoting the two boundaries, the measured stability interval of the symmetric cycle is the open interval between them and its width is |f − s|. Check the forecast midpoint against those endpoints. Recompute the corrected fold error divided by |f − s|, and the absolute relative width error. Do not score a forecast against its own predicted interval or count the central calibration targets as validation.
 
-The [record checker](../research/review_chua_followup.py) recomputes these quantities, yielding 32/48 raw midpoint hits, 48/48 corrected hits, maximum corrected fold error 0.022103 widths and maximum width error 6.6803%. It also checks that the stored interior root lies between the endpoints and satisfies the numerical two-dimensional Schur stability inequalities. These are checks on computed roots, not interval existence proofs. The [independent orbit controls](../results/chua-followup/sheets/independent-checks.json) additionally test twelve corner cycles with a separate exponential calculation, ODE/variational integration and peak counting.
+The [record checker](../research/chua_hidden/review_chua_followup.py) recomputes these quantities, yielding 32/48 raw midpoint hits, 48/48 corrected hits, maximum corrected fold error 0.022103 widths and maximum width error 6.6803%. It also checks that the stored interior root lies between the endpoints and satisfies the numerical two-dimensional Schur stability inequalities. These are checks on computed roots, not interval existence proofs. The [independent orbit controls](../results/chua-followup/sheets/independent-checks.json) additionally test twelve corner cycles with a separate exponential calculation, ODE/variational integration and peak counting.
 
 The displayed surfaces join nine solved folds per family. Their plotted thickness is not the stability width. In the lower figure panels the numerical organizing surface has been subtracted; the vertical coordinate is a residual parameter coordinate, not the original α or β.
 
@@ -60,12 +60,12 @@ The proof is the implication **T + H + N ⇒ R3**, with the following independen
 
 | Obligation | Stored evidence | Producing routine | Reason to reject the inference |
 |---|---|---|---|
-| T1. A saddle of the correct return branch exists uniformly in β. | `parameter_family_saddle.krawczyk`, `root`, `path_cells` | `enclose_saddle` in [certify_chua_saddle.py](../research/certify_chua_saddle.py) | A small numerical residual without a strict inclusion, or an unvalidated earlier crossing. |
-| T2. Exact local invariant manifolds satisfy the stated derivative bounds. | `local_map`, `graph_constants`, `graph_transform_bounds` | `local_coordinates` and `certify` in [certify_chua_homoclinic_tangency.py](../research/certify_chua_homoclinic_tangency.py) | Bounds on a tangent line substituted for bounds on the invariant graph. |
-| T3. The complete excursion is valid and nontrivial. | `itinerary_cells`, `departure_witness`, `return_value` | `connect` in [chua_interval_connection.py](../research/chua_interval_connection.py), [event map](../research/chua_interval_lobe.py) | A correct endpoint reached after an invalid itinerary, or departure/arrival outside a manifold domain. |
+| T1. A saddle of the correct return branch exists uniformly in β. | `parameter_family_saddle.krawczyk`, `root`, `path_cells` | `enclose_saddle` in [certify_chua_saddle.py](../research/chua_flights/certify_chua_saddle.py) | A small numerical residual without a strict inclusion, or an unvalidated earlier crossing. |
+| T2. Exact local invariant manifolds satisfy the stated derivative bounds. | `local_map`, `graph_constants`, `graph_transform_bounds` | `local_coordinates` and `certify` in [certify_chua_homoclinic_tangency.py](../research/chua_flights/certify_chua_homoclinic_tangency.py) | Bounds on a tangent line substituted for bounds on the invariant graph. |
+| T3. The complete excursion is valid and nontrivial. | `itinerary_cells`, `departure_witness`, `return_value` | `connect` in [chua_interval_connection.py](../research/chua_flights/chua_interval_connection.py), [event map](../research/chua_hidden/chua_interval_lobe.py) | A correct endpoint reached after an invalid itinerary, or departure/arrival outside a manifold domain. |
 | T4. The exact gap has a quadratic, transverse zero. | Four `face_signs`, `normal_curvature`, `parameter_unfolding` | `certify` and the stationary-minimum argument in proof §3 | A face sign contains zero; curvature or parameter speed is unproved; manifold or moving-saddle derivatives are omitted. |
 | T5. The return saddle is dissipative. | `full_return_multipliers`, `full_return_determinant` | `certify`, using interval derivatives | Using the wrong map iterate or replacing an enclosure by a floating eigenvalue. |
-| H. All equilibrium neighborhoods avoid every periodic basin uniformly near the tangency. | `uniform_beta_interval`, `spectrum`, `modal_basis`, `outer_lyapunov`, `captured_energy`, path counts | [certify_chua_hidden_neighborhoods.py](../research/certify_chua_hidden_neighborhoods.py) | Testing only eigenvector starts, only one parameter, or failing to cover the entire exit rectangle. |
+| H. All equilibrium neighborhoods avoid every periodic basin uniformly near the tangency. | `uniform_beta_interval`, `spectrum`, `modal_basis`, `outer_lyapunov`, `captured_energy`, path counts | [certify_chua_hidden_neighborhoods.py](../research/chua_hidden/certify_chua_hidden_neighborhoods.py) | Testing only eigenvector starts, only one parameter, or failing to cover the entire exit rectangle. |
 | N. The parameter theorem applies to these partial return maps and its sinks remain in their domain. | Proof §§1 and 5; the [localization argument](chua-basin-and-coexistence.md#32-localization-and-extension-argument) | Mathematical argument, using the cited theorem | Extending a map and then counting sinks that visit the arbitrary part of the extension. |
 
 T1–T5 refer to the [160-digit tangency record](../results/chua-followup/hidden-search/hidden-tangency-160.json), repeated at 140 digits. H refers to the [100-digit uniform exclusion record](../results/chua-followup/hidden-search/uniform-equilibrium-exclusion-100.json), repeated at 80 digits. The bound on H covers a larger interval J, with the whole tangency box strictly inside it. Pointwise hiddenness only at β* would not establish hiddenness at nearby β∞.
@@ -88,28 +88,28 @@ The Lean development checks limited algebraic and stationary-zero implications d
 
 ## 4. Reproduction without modifying published evidence
 
-Run from the repository root using an environment with [requirements-certificate.txt](../requirements-certificate.txt) and [requirements-precision.txt](../requirements-precision.txt). These checks use the CPU. The commands below store new output on D:; replace only that output location when working elsewhere. Keep the published inputs unchanged.
+Run from the repository root using an environment with [research/requirements/certificate.txt](../research/requirements/certificate.txt) and [research/requirements/precision.txt](../research/requirements/precision.txt). These checks use the CPU. The commands below store new output on D:; replace only that output location when working elsewhere. Keep the published inputs unchanged.
 
 First recompute the record-level implications:
 
 ```powershell
-python research/review_chua_followup.py --output D:/chua-review/record-check.json
+python -m research.chua_hidden.review_chua_followup --output D:/chua-review/record-check.json
 python research/manifest_refined_chua_atlas.py --check
 ```
 
 Then replay the central interval arguments and independent numerical controls:
 
 ```powershell
-python research/certify_chua_hidden_tangency.py --digits 160 --output D:/chua-review/tangency-160.json
-python research/certify_chua_hidden_neighborhoods.py --uniform --digits 100 --output D:/chua-review/equilibria-100.json
-python research/certify_chua_trigger.py local --digits 100 --output D:/chua-review/thresholds-100.json
-python research/check_chua_hidden_tangency.py --output-directory D:/chua-review/independent
+python -m research.chua_hidden.certify_chua_hidden_tangency --digits 160 --output D:/chua-review/tangency-160.json
+python -m research.chua_hidden.certify_chua_hidden_neighborhoods --uniform --digits 100 --output D:/chua-review/equilibria-100.json
+python -m research.chua_hidden.certify_chua_trigger local --digits 100 --output D:/chua-review/thresholds-100.json
+python -m research.chua_hidden.check_chua_hidden_tangency --output-directory D:/chua-review/independent
 ```
 
 The much slower complete lower-ray calculation can be reproduced sequentially:
 
 ```powershell
-python research/certify_chua_trigger.py below --digits 80 --output D:/chua-review/below-80.json
+python -m research.chua_hidden.certify_chua_trigger below --digits 80 --output D:/chua-review/below-80.json
 ```
 
 An unfinished output has `partial: true` and must not be treated as a successful full-coverage result. A different environment can change numerical basis choices, subdivision counts and the last displayed digits. Accept strict inclusions and the specified domains, not byte equality of a new run. The [revision audit](../results/chua-followup/review/README.md) records which checks were actually repeated for this revision.

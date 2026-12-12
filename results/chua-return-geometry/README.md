@@ -31,10 +31,10 @@ The original reference roots and earlier widths remain in their original directo
 
 ## Quick audit of the published records
 
-Run from the repository root with NumPy, SciPy, mpmath 1.3.0 and Matplotlib installed. The existing `requirements.txt` and `requirements-precision.txt` specify compatible versions. This study uses the CPU and does not require OpenCL, the GPU surveys or GitHub Actions.
+Run from the repository root with NumPy, SciPy, mpmath 1.3.0 and Matplotlib installed. The existing `survey/requirements.txt` and `research/requirements/precision.txt` specify compatible versions. This study uses the CPU and does not require OpenCL, the GPU surveys or GitHub Actions.
 
 ```bash
-python research/review_chua_return_geometry.py
+python -m research.chua_returns.review_chua_return_geometry
 python research/manifest_refined_chua_atlas.py --check
 ```
 
@@ -58,38 +58,38 @@ Use the checkout's Python environment. For the commands below, `python` can be r
 First reconstruct the original references and measure the initial sequence:
 
 ```powershell
-python research/study_chua_return_geometry.py
-python research/study_chua_return_geometry.py --ids S04 S05 S06 S07 P55 P65 P75 P85 --subdivisions 128 --digits 85
-python research/study_chua_return_geometry.py --ids S04 P65 P75 P85 --subdivisions 32 --digits 85
-python research/refine_chua_transient_maxima.py
-python research/study_chua_companion_saddles.py
-python research/study_chua_companion_saddles.py --ids P85 --digits 90
-python research/analyze_chua_return_geometry.py
-python research/sample_chua_return_normal_form.py --ids P55 P85 --digits 75
-python research/sample_chua_return_normal_form.py --ids P85 --digits 90
+python -m research.chua_returns.study_chua_return_geometry
+python -m research.chua_returns.study_chua_return_geometry --ids S04 S05 S06 S07 P55 P65 P75 P85 --subdivisions 128 --digits 85
+python -m research.chua_returns.study_chua_return_geometry --ids S04 P65 P75 P85 --subdivisions 32 --digits 85
+python -m research.chua_returns.refine_chua_transient_maxima
+python -m research.chua_returns.study_chua_companion_saddles
+python -m research.chua_returns.study_chua_companion_saddles --ids P85 --digits 90
+python -m research.chua_returns.analyze_chua_return_geometry
+python -m research.chua_returns.sample_chua_return_normal_form --ids P55 P85 --digits 75
+python -m research.chua_returns.sample_chua_return_normal_form --ids P85 --digits 90
 ```
 
 Then solve the two prospective targets using the retained forecast file. Do not run `--freeze` over the published forecasts.
 
 ```powershell
-python research/extend_chua_return_tests.py
+python -m research.chua_returns.extend_chua_return_tests
 $returnRoots = @((Join-Path $returnReplay 'P95-reference.json'), (Join-Path $returnReplay 'P105-reference.json'))
-python research/study_chua_return_geometry.py --root-files $returnRoots
-python research/study_chua_return_geometry.py --root-files $returnRoots --subdivisions 128 --digits 85
-python research/refine_chua_transient_maxima.py --ids P95 P105
-python research/study_chua_companion_saddles.py --root-files $returnRoots
+python -m research.chua_returns.study_chua_return_geometry --root-files $returnRoots
+python -m research.chua_returns.study_chua_return_geometry --root-files $returnRoots --subdivisions 128 --digits 85
+python -m research.chua_returns.refine_chua_transient_maxima --ids P95 P105
+python -m research.chua_returns.study_chua_companion_saddles --root-files $returnRoots
 ```
 
 Run the independent controls and produce the audit and figures:
 
 ```powershell
-python research/check_chua_return_geometry.py --labels S04-d85-s32 P85-d85-s32 P95-d70-s8 P105-d70-s8 --finite
-python research/check_chua_gain_metric.py
-python research/check_chua_new_return_orbits.py
-python research/check_chua_new_return_orbits.py --edges
-python research/check_chua_new_return_orbits.py --full-field
-python research/review_chua_return_geometry.py
-python research/plot_chua_return_geometry.py
+python -m research.chua_returns.check_chua_return_geometry --labels S04-d85-s32 P85-d85-s32 P95-d70-s8 P105-d70-s8 --finite
+python -m research.chua_returns.check_chua_gain_metric
+python -m research.chua_returns.check_chua_new_return_orbits
+python -m research.chua_returns.check_chua_new_return_orbits --edges
+python -m research.chua_returns.check_chua_new_return_orbits --full-field
+python -m research.chua_returns.review_chua_return_geometry
+python -m research.chua_returns.plot_chua_return_geometry
 Remove-Item Env:CHUA_RETURN_OUTPUT
 ```
 

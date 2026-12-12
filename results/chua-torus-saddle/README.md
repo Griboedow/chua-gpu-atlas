@@ -16,7 +16,7 @@ One excursion followed by local returns produces the [alternating series of word
 
 On $x=0$, $y>0$, follow a trajectory to the next downward crossing and reverse the signs of all coordinates. This defines $H_\beta$. Central inversion commutes with the flow, so $P_\beta=H_\beta^2$ is the ordinary upward first return. We use $P_\beta$ throughout. Each $H_\beta$ step in signed coordinates has five successive flights in the central, exterior, central, exterior and central regions, ending respectively on $x=1,1,1,1,0$.
 
-For each flight the [interval map](../../research/chua_interval_map.py) encloses the time by interval Newton, bounds both state and parameter derivatives by implicit differentiation of the event condition, and checks strict regional inequalities on the open flight. The endpoints are transverse. Normalized time covers include the two endpoint collars. Thus the intended analytic branch is valid despite the change of Jacobian at each switch. The excursion has 220 flights. The 100-digit run used 20,783 accepted time cells for their region checks alone.
+For each flight the [interval map](../../research/chua_flights/chua_interval_map.py) encloses the time by interval Newton, bounds both state and parameter derivatives by implicit differentiation of the event condition, and checks strict regional inequalities on the open flight. The endpoints are transverse. Normalized time covers include the two endpoint collars. Thus the intended analytic branch is valid despite the change of Jacobian at each switch. The excursion has 220 flights. The 100-digit run used 20,783 accepted time cells for their region checks alone.
 
 For clarity, write $A$ for the $2\times3$ Jacobian of the first $H_\beta$ with respect to $(y,z,\beta)$ and $C$ for that of the second, evaluated at the first image. Append $(0,0,1)$ as a third row to $A$ to obtain $T$. With Hessians $B_i,D_i$ of the two steps, the return derivative and Hessians used here are
 
@@ -26,7 +26,7 @@ $$
 
 ## The saddle and its invariant graphs
 
-Use the exact decimals $a_0,\beta_0,V$ from [center.json](center.json), with $a_0\approx 5.1463538\times10^{-8}$ and $\beta_0\approx14.307915571706431$. Uniformly for $|\beta-\beta_0|\le5\times10^{-14}$, the [Krawczyk calculation](../../research/certify_chua_saddle.py) gives a unique fixed point $p(\beta)$ of $P_\beta$ in the certified box of radius $10^{-8}$ near $(0.235875625158,-0.444585854717)$. Both the strict inclusion and contraction are checked. The multipliers and determinant there obey
+Use the exact decimals $a_0,\beta_0,V$ from [center.json](center.json), with $a_0\approx 5.1463538\times10^{-8}$ and $\beta_0\approx14.307915571706431$. Uniformly for $|\beta-\beta_0|\le5\times10^{-14}$, the [Krawczyk calculation](../../research/chua_flights/certify_chua_saddle.py) gives a unique fixed point $p(\beta)$ of $P_\beta$ in the certified box of radius $10^{-8}$ near $(0.235875625158,-0.444585854717)$. Both the strict inclusion and contraction are checked. The multipliers and determinant there obey
 
 $$
 -1.725208<\lambda<-1.725207,\qquad -3\times10^{-9}<\nu<-10^{-9},
@@ -64,14 +64,14 @@ $$
 |\beta-\beta_0|\le5\times10^{-14}.
 $$
 
-This includes $v=\psi(a,\beta)$ by the slope bound. The first iterate already has $|u|>8.87\times10^{-8}$ and the final $|S|$ is below $1.1\times10^{-11}$. The [composition](../../research/chua_interval_connection.py) encloses second derivatives in moving linear frames. Numerical QR only chooses the frames. Changes of frame and inversions use ball arithmetic. Centered Taylor bounds are intersected with direct enclosures.
+This includes $v=\psi(a,\beta)$ by the slope bound. The first iterate already has $|u|>8.87\times10^{-8}$ and the final $|S|$ is below $1.1\times10^{-11}$. The [composition](../../research/chua_flights/chua_interval_connection.py) encloses second derivatives in moving linear frames. Numerical QR only chooses the frames. Changes of frame and inversions use ball arithmetic. Centered Taylor bounds are intersected with direct enclosures.
 
 Consider the normal gap
 $$
 g(a,\beta)=U(a,\psi(a,\beta),\beta)
  -\chi(S(a,\psi(a,\beta),\beta),\beta).
 $$
-The [shared verifier](../../research/certify_chua_homoclinic_tangency.py) includes the graph values and derivatives in every sign test, using the [gap formulas](../../docs/chua-infinity-certificate.md#4-a-global-return-of-the-exact-unstable-graph).
+The [shared verifier](../../research/chua_flights/certify_chua_homoclinic_tangency.py) includes the graph values and derivatives in every sign test, using the [gap formulas](../../docs/chua-infinity-certificate.md#4-a-global-return-of-the-exact-unstable-graph).
 
 | Test | Certified bound |
 |---|---:|
@@ -111,7 +111,7 @@ For each half the [extremum check](../../research/chua_infinite_components/chain
 From the repository root with Python 3.12 and assertions enabled, run
 
 ~~~sh
-python -m pip install -r requirements-certificate.txt
+python -m pip install -r research/requirements/certificate.txt
 python research/chua_torus_saddle/verify.py > /tmp/torus-contact.json
 python research/chua_torus_saddle/verify.py --digits 90 > /tmp/torus-contact-90.json
 python research/chua_torus_saddle/locate.py

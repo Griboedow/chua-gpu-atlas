@@ -151,7 +151,7 @@ At a regular duration chart $V=X_T$. A 63-dimensional interval contraction with 
 
 ## Reproduce
 
-From the repository root install the [solver dependencies](../../research/chua_word_prediction/requirements.txt) and leave Python assertions enabled. Start with one scan. The second command omits the neutral solves.
+From the repository root install the [solver dependencies](../../requirements.txt) and leave Python assertions enabled. Start with one scan. The second command omits the neutral solves.
 
 ~~~sh
 cd research/chua_layer_atlas

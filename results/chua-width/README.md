@@ -70,7 +70,7 @@ The [389 predictions](../chua-design/words.json) contain the marker, its slope (
 
 ## Reproduce the calculations
 
-From the repository root, install the [solver dependencies](../../research/chua_word_prediction/requirements.txt) and leave Python assertions enabled. Start with one window.
+From the repository root, install the [solver dependencies](../../requirements.txt) and leave Python assertions enabled. Start with one window.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1

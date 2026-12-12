@@ -119,7 +119,7 @@ Every even disagreement has both indices at least 6. The predecessor odd pair di
 From the repository root with assertions enabled, run
 
 ~~~sh
-python -m pip install -r requirements-certificate.txt
+python -m pip install -r research/requirements/certificate.txt
 python research/chua_torus_order/verify_order.py | cmp - results/chua-torus-order/order.json
 python -m unittest discover -s research/chua_torus_order
 ~~~

@@ -92,7 +92,7 @@ From the repository root with Python 3.12 and assertions enabled, check the clas
 
 ```sh
 python research/chua_peak_knots/classes.py | diff -u results/chua-peak-knots/classes.json -
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_peak_knots/test_diagrams.py
 python research/chua_peak_knots/certify.py --diagrams-only

@@ -296,7 +296,7 @@ At $q=0$ divide by the full width to obtain the stated location. With a certifie
 
 ### Reproduce
 
-Use the [certificate dependencies](../../requirements-certificate.txt) with assertions enabled. The [calculator](../../research/chua_effective/rate.py) checks the new rational inequalities and uses ball arithmetic for the setting. The [201-return example](rate-201.json) gives the full decimal setting and tolerance for $T(100,-201)$ with 1005 voltage maxima. Its tolerance in $\beta$ is $1.627919825\cdot10^{-99}$ for $\rho=0.1$. The inverse orbit has the same guarantee. Initial conditions certified at a different setting need a separate basin check.
+Use the [certificate dependencies](../../research/requirements/certificate.txt) with assertions enabled. The [calculator](../../research/chua_effective/rate.py) checks the new rational inequalities and uses ball arithmetic for the setting. The [201-return example](rate-201.json) gives the full decimal setting and tolerance for $T(100,-201)$ with 1005 voltage maxima. Its tolerance in $\beta$ is $1.627919825\cdot10^{-99}$ for $\rho=0.1$. The inverse orbit has the same guarantee. Initial conditions certified at a different setting need a separate basin check.
 
 ~~~sh
 python research/chua_torus_width/verify_width.py

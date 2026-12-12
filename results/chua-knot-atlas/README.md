@@ -21,18 +21,18 @@ Polynomial coefficients are stored from lowest to highest degree, after removing
 
 ## Reproduction
 
-Run locally in a separate checkout when preserving the published records matters. Keep the environment and package cache on D: on the author's Windows machine. Python 3.14, Spherogram 2.4.1, SymPy 1.14.0 and Numba 0.68.1 were used. Install the repository requirements, `requirements-precision.txt`, and `requirements-knots.txt`; no SageMath or GitHub Actions is required.
+Run locally in a separate checkout when preserving the published records matters. Keep the environment and package cache on D: on the author's Windows machine. Python 3.14, Spherogram 2.4.1, SymPy 1.14.0 and Numba 0.68.1 were used. Install the repository requirements, `research/requirements/precision.txt`, and `research/requirements/knots.txt`; no SageMath or GitHub Actions is required.
 
 ```bash
-python research/reconstruct_chua_knot_orbits.py --digits 60 --subdivisions 96
-python research/reconstruct_chua_knot_orbits.py --digits 70 --subdivisions 192
-python research/reconstruct_chua_knot_orbits.py --digits 80 --subdivisions 384 --ids A04 A05 P85
-python research/analyze_chua_knots.py --pattern '*-d60-n96.npz' --seeds 0
-python research/analyze_chua_knots.py --pattern '*-d70-n192.npz' --seeds 0 2
-python research/analyze_chua_knots.py --pattern '*-d80-n384.npz' --seeds 0 2
-python research/check_chua_knot_sampling.py
-python research/review_chua_knots.py --replay-diagrams
-python research/plot_chua_knots.py
+python -m research.chua_links.reconstruct_chua_knot_orbits --digits 60 --subdivisions 96
+python -m research.chua_links.reconstruct_chua_knot_orbits --digits 70 --subdivisions 192
+python -m research.chua_links.reconstruct_chua_knot_orbits --digits 80 --subdivisions 384 --ids A04 A05 P85
+python -m research.chua_links.analyze_chua_knots --pattern '*-d60-n96.npz' --seeds 0
+python -m research.chua_links.analyze_chua_knots --pattern '*-d70-n192.npz' --seeds 0 2
+python -m research.chua_links.analyze_chua_knots --pattern '*-d80-n384.npz' --seeds 0 2
+python -m research.chua_links.check_chua_knot_sampling
+python -m research.chua_links.review_chua_knots --replay-diagrams
+python -m research.chua_links.plot_chua_knots
 ```
 
 The reconstruction and classification programs resume by skipping completed records. To recompute every value, use an empty `results/chua-knot-atlas` directory in the separate checkout. The review command does not skip the diagram replay. Omit `--replay-diagrams` for a faster algebra, recognition-path and record-consistency audit; this does not repeat the large-diagram reductions.

@@ -7,13 +7,13 @@ The [report](../../docs/chua-hidden-boundary.md) states the analytical argument,
 From the repository root, with the CPU environment installed:
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/derive_chua_global_sector.py
-python research/study_chua_hidden_boundary.py
-python research/certify_chua_basin_saddle.py
-python research/check_chua_hidden_boundary.py
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_basins.derive_chua_global_sector
+python -m research.chua_basins.study_chua_hidden_boundary
+python -m research.chua_basins.certify_chua_basin_saddle
+python -m research.chua_basins.check_chua_hidden_boundary
 python research/check_chua_storage_formal.py
-python research/plot_chua_hidden_boundary.py
+python -m research.chua_basins.plot_chua_hidden_boundary
 python research/manifest_refined_chua_atlas.py --check
 ```
 

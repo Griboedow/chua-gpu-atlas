@@ -49,7 +49,7 @@ Counts are per least period on the whole box. At the center, [the certificate](c
 From the repository root with Python assertions enabled, run
 
 ~~~sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 g++ -std=c++17 -O3 -fPIC -shared research/chua_peak_search/count.cpp -o research/chua_peak_search/count.so
 python research/chua_quartet/verify.py >/tmp/chua-quartet.json

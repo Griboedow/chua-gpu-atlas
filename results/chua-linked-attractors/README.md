@@ -19,18 +19,18 @@ The interval certificate is an earlier input in `../chua-accessibility/`. It cer
 
 ## Reproduction
 
-Run locally from the repository root, using the Python environment on D:. Dependencies are listed in `requirements.txt`, `requirements-precision.txt` and `requirements-knots.txt`.
+Run locally from the repository root, using the Python environment on D:. Dependencies are listed in `survey/requirements.txt`, `research/requirements/precision.txt` and `research/requirements/knots.txt`.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py controls
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py reconstruct --digits 60 --subdivisions 96
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py reconstruct --digits 80 --subdivisions 192
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py reconstruct --digits 90 --subdivisions 384
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py analyze --digits 60 --subdivisions 96
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py analyze --digits 80 --subdivisions 192
-.\.venv\Scripts\python.exe -X utf8 research/study_chua_linked_attractors.py analyze --digits 90 --subdivisions 384 --seeds 0 2 5
-.\.venv\Scripts\python.exe -X utf8 research/review_chua_linked_attractors.py
-.\.venv\Scripts\python.exe -X utf8 research/plot_chua_linked_attractors.py
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors controls
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors reconstruct --digits 60 --subdivisions 96
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors reconstruct --digits 80 --subdivisions 192
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors reconstruct --digits 90 --subdivisions 384
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors analyze --digits 60 --subdivisions 96
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors analyze --digits 80 --subdivisions 192
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.study_chua_linked_attractors analyze --digits 90 --subdivisions 384 --seeds 0 2 5
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.review_chua_linked_attractors
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.plot_chua_linked_attractors
 ```
 
 Existing reconstruction files and individual diagram records are reused. To recompute them independently, use a separate checkout and a separate output directory, preserving the published originals. The review replays all reductions from their unsimplified integer diagrams; it does not replace those inputs. It writes a new review summary, while controls and plotting regenerate their respective outputs.

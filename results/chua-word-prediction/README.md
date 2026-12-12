@@ -18,11 +18,11 @@ python "$D/model.py" --batch | sha256sum
 
 The SHA-256 digest of the 387 symbolic forecasts with LF line endings is `844eff4a3288c7ac325f598d4e8ae43e55cf5da3b776fdb4a917b7f3d50c2c57`. This is a local reproducibility check. The model was developed with access to the earlier atlas. No independent public preregistration is claimed.
 
-The full run solves each orbit, checks it by interval arithmetic and independently extracts diagrams. It requires the packages in [requirements.txt](../../research/chua_word_prediction/requirements.txt).
+The full run solves each orbit, checks it by interval arithmetic and independently extracts diagrams. It requires the packages in [requirements.txt](../../requirements.txt).
 
 ```bash
 D=research/chua_word_prediction
-python -m pip install -r "$D/requirements.txt"
+python -m pip install -r requirements.txt
 python "$D/predict.py" --m 8 --output pair.csv
 python "$D/predict.py" --word CRLLLRL --chart E05
 python "$D/predict.py" --batch --jobs 4 --output regenerated.csv

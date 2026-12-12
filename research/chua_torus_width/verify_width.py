@@ -8,9 +8,9 @@ from bounds import BETA, DISTANCE, EXCURSION, LAMBDA, MIN_RETURNS, WIDTH
 from flint import arb as b
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "chua_torus_saddle"))
-sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
-from certify_chua_saddle import enclose_saddle, local_coordinates
-from chua_interval_connection import connect
+sys.path.insert(1, str(Path(__file__).resolve().parents[2]))
+from research.chua_flights.certify_chua_saddle import enclose_saddle, local_coordinates
+from research.chua_flights.chua_interval_connection import connect
 from torus_saddle import BASE, col, midpoint, saddle_center, setup, submatrix
 
 SHOT = "3.577903087138424117918171881245809116809406026166188720861200042897145413231372156003521338140942806783753447774375798566170861e-14"

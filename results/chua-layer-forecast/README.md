@@ -30,7 +30,7 @@ Run from the repository root on Linux with Python 3.12. Keep assertions enabled.
 ~~~sh
 cd research/chua_layer_atlas
 export OPENBLAS_NUM_THREADS=1
-python -m pip install -r ../chua_word_prediction/requirements.txt
+python -m pip install -r ../../requirements.txt
 python section.py 4 14.227785 0.044048 -0.153682 --level 26 >/tmp/hit.json
 python card.py /tmp/hit.json --samples 96 --pd >/tmp/orbit.json
 ~~~

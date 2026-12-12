@@ -29,20 +29,20 @@ Run locally from the repository root using its Python environment. Keep the work
 The original order was:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/test_chua_return_families.py calibrate
-.\.venv\Scripts\python.exe -X utf8 research/test_chua_return_families.py freeze
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.test_chua_return_families calibrate
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.test_chua_return_families freeze
 # Publish the forecast commit before running the search.
-.\.venv\Scripts\python.exe -X utf8 research/test_chua_return_families.py search
-.\.venv\Scripts\python.exe -X utf8 research/test_chua_return_families.py gains
-.\.venv\Scripts\python.exe -X utf8 research/test_chua_return_families.py gains --subdivisions 128
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_return_families.py orbits
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_return_families.py companions
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_return_families.py normal --ids S11-n5 E05-n5
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_return_families.py normal --ids S11-n5 E05-n5 --digits 90
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_return_families.py gain --ids S11-n5 E05-n5
-.\.venv\Scripts\python.exe -X utf8 research/analyze_chua_return_families.py
-.\.venv\Scripts\python.exe -X utf8 research/review_chua_return_families.py
-.\.venv\Scripts\python.exe -X utf8 research/plot_chua_return_families.py
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.test_chua_return_families search
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.test_chua_return_families gains
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.test_chua_return_families gains --subdivisions 128
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.audit_chua_return_families orbits
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.audit_chua_return_families companions
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.audit_chua_return_families normal --ids S11-n5 E05-n5
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.audit_chua_return_families normal --ids S11-n5 E05-n5 --digits 90
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.audit_chua_return_families gain --ids S11-n5 E05-n5
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.analyze_chua_return_families
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.review_chua_return_families
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_returns.plot_chua_return_families
 ```
 
 The initial direct high-precision S11-n3 solve failed. The current search first uses a double-precision predictor and retains its attempts. The original trial can be replayed with the search implementation in `a2444a0`. No numerical forecast was changed during this correction.

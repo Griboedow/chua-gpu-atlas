@@ -4,3 +4,10 @@ __pycache__/
 outputs/
 .publication/
 dist/
+
+# Local checks and compiled solver helpers
+.ruff_cache/
+.pytest_cache/
+/research/chua_peak_search/count.so
+/research/chua_peak_search/count.dll
+/research/chua_peak_search/count.dylib

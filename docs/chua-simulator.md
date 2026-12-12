@@ -26,7 +26,7 @@ The first two use α = 9, m₀ = −8/7, m₁ = −5/7 and γ = 0. The double sc
 For the four-peak example, the following commands start from the outward crossing at x = 1. Run them from the repository root with Python 3.12 and assertions enabled.
 
 ```sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 cd research/chua_layer_atlas
 python section.py 4 14.227785 0.044048 -0.153682 --circuit=9,-8/7,-5/7 --level 26 >hit.json
 python card.py hit.json --pd

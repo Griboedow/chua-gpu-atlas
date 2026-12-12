@@ -1,6 +1,6 @@
 # A finite census at fixed peak count
 
-For a classification through contacts and changes of peak count, use the [outward crossing count](../results/chua-rotation/README.md) and [finite graph at that count](../results/chua-global/CLASSIFICATION.md).
+For a classification through contacts and changes of peak count, use the [outward crossing count](../results/chua-rotation/README.md) and [finite graph at that count](../results/chua-global/CLASSIFICATION.md). The [margin-based search](../results/chua-effective/README.md) includes grazing cycles. The [unrestricted counting bound](../results/chua-growth/UPPER.md) also covers arbitrarily weak attraction but gives no general stopping rule.
 
 **Scope.** These are mathematical statements and algorithms in principle. A list of successfully checked examples does not constitute a run of the exhaustive algorithm. Use the lossless three-segment Chua equations with $h_j=\alpha(1+m_j)$ in the closed box
 

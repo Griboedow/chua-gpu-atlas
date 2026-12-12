@@ -74,7 +74,7 @@ Each row gives a **closed interval of strict attraction** $[c-r,c+r]$ covering m
 Run from the repository root with Python and the CPU certificate dependencies.
 
 ```sh
-python -m pip install -r requirements-certificate.txt
+python -m pip install -r research/requirements/certificate.txt
 python research/chua_finite_width/predict.py 54
 python research/chua_finite_width/verify.py
 python research/chua_finite_width/interior.py 54

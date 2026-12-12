@@ -7,10 +7,10 @@ from flint import arb as b
 from flint import arb_mat as mat
 from flint import ctx
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from certify_chua_saddle import submatrix
-from chua_interval_map import IntervalHalfMap, col, eye, midpoint
+from research.chua_flights.certify_chua_saddle import submatrix
+from research.chua_flights.chua_interval_map import IntervalHalfMap, col, eye, midpoint
 
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "results/chua-torus-saddle"
@@ -70,8 +70,8 @@ def setup(digits=96):
 
 def samples(digits=96, beta_shift="0"):
     """The local chart followed by positions 0 through 21 of the excursion."""
-    from certify_chua_saddle import enclose_saddle
-    from chua_interval_connection import connect
+    from research.chua_flights.certify_chua_saddle import enclose_saddle
+    from research.chua_flights.chua_interval_connection import connect
 
     f, V, a, beta = setup(digits)
     beta += b(beta_shift)

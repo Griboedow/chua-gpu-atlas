@@ -34,7 +34,7 @@ Set $h=x-x_f$, $\mu=R-R_f$ and $\epsilon=1/\alpha$. The leading terms of the ris
 \Delta\mu=\epsilon(H+Jh+\cdots).
 ```
 
-The frozen fold is parametrized by its time $d$ on the inner diode segment. For outer and inner slopes $a=2/7$, $b=-1$, its multiplier is $q(d)=\exp[(a-b)d-aT]$. Differentiating the fixed-point equation and the multiplier along the family at $q=1$ gives $AB=-(a-b)^2/[2R''(d_f)]=42.449553$. Further derivatives along this family give $C,D$. The exact radial identity gives $H=\int_0^T y(x-y)\,ds/R_f=0.461309873$. Differentiating that integral in the initial $x$ gives $J$. Differentiating the full flow in $\epsilon$, including the change of return time, gives $E$. [Coefficient calculation](../research/predict_chua_section_delay.py)
+The frozen fold is parametrized by its time $d$ on the inner diode segment. For outer and inner slopes $a=2/7$, $b=-1$, its multiplier is $q(d)=\exp[(a-b)d-aT]$. Differentiating the fixed-point equation and the multiplier along the family at $q=1$ gives $AB=-(a-b)^2/[2R''(d_f)]=42.449553$. Further derivatives along this family give $C,D$. The exact radial identity gives $H=\int_0^T y(x-y)\,ds/R_f=0.461309873$. Differentiating that integral in the initial $x$ gives $J$. Differentiating the full flow in $\epsilon$, including the change of return time, gives $E$. [Coefficient calculation](../research/chua_circuits/predict_chua_section_delay.py)
 
 Write $V=(ABH\epsilon)^{1/3}$, $L=V^2/(AB)$, $u=Bh/V$, $\sigma=\mu/L$. Then $u=U+V W+\cdots$, where $U'=\sigma+U^2$ and primes now denote $\sigma$ derivatives. Keeping the next terms of the discrete map gives
 
@@ -49,11 +49,11 @@ The frozen launch fixes $U(-8)=-\sqrt8$ and $W(-8)=-[C(-8)/(AB)+D\,U(-8)^2/B^2]/
 
 At the three largest held-out settings, the corrected error was 0.607%, 0.337% and 0.204% of the leading excess. Relative to the measured signed excess, the errors were 2.17%, 0.62% and 0.29%. Independent LSODA integrations passed the same gates. The checker also differentiates the frozen return off its fixed branch and checks both feedback derivatives by direct integration. These launches probe the loss of the positive well with prescribed starting states. Other initializations, sections and markers can have different coefficients. [Held-out results](../results/chua-dynamic-fold/section-measurements.json)
 
-Run the four commands from the repository root with the [CPU dependencies](../requirements-certificate.txt). Checkers read the archived forecasts and write to `outputs/chua-dynamic-fold/`.
+Run the four commands from the repository root with the [CPU dependencies](../research/requirements/certificate.txt). Checkers read the archived forecasts and write to `outputs/chua-dynamic-fold/`.
 
 ```bash
-python research/predict_chua_fold_delay.py
-python research/check_chua_fold_delay.py
-python research/predict_chua_section_delay.py
-python research/check_chua_section_delay.py
+python -m research.chua_circuits.predict_chua_fold_delay
+python -m research.chua_circuits.check_chua_fold_delay
+python -m research.chua_circuits.predict_chua_section_delay
+python -m research.chua_circuits.check_chua_section_delay
 ```

@@ -17,8 +17,8 @@ The [report](../../docs/chua-precharge.md) gives the model, measured component r
 The recorded environment used Python 3.12.13, NumPy 2.5.5, SciPy 1.18.1, Numba 0.68.1 and Matplotlib 3.11.2. Numba compiles the RK4 batch solver on first use. From the repository root, run all four commands with the same output directory. The comparison reads the survey and sensitivity records there.
 
 ```bash
-python research/chua_precharge.py --part survey --output-dir outputs/chua-precharge
-python research/chua_precharge.py --part sensitivity --output-dir outputs/chua-precharge
-python research/chua_precharge.py --part controls --output-dir outputs/chua-precharge
-python research/chua_precharge.py --part comparison --output-dir outputs/chua-precharge
+python -m research.chua_circuits.chua_precharge --part survey --output-dir outputs/chua-precharge
+python -m research.chua_circuits.chua_precharge --part sensitivity --output-dir outputs/chua-precharge
+python -m research.chua_circuits.chua_precharge --part controls --output-dir outputs/chua-precharge
+python -m research.chua_circuits.chua_precharge --part comparison --output-dir outputs/chua-precharge
 ```

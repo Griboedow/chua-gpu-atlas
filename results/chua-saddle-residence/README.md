@@ -9,4 +9,4 @@ The [study report](../../docs/chua-saddle-residence.md) describes the voltage-on
 | [measurements.json](measurements.json) | Full section crossings, two event-bracketing steps, independent DOP853 controls, two post-exit examples, and scores. |
 | [voltage-start-residence.png](voltage-start-residence.png) | Voltage launch, saddle returns and forecast errors. |
 
-From the repository root, run `python research/observed_saddle_validate.py --figure`. The regenerated JSON, CSV and PNG go to `outputs/chua-saddle-residence/`. The forecast and its original generator are preserved in [commit 1de6255](https://github.com/Griboedow/chua-gpu-atlas/commit/1de6255e4dd35a9dbf8af5a8564d853b90b6dd64).
+From the repository root, run `python -m research.chua_circuits.observed_saddle_validate --figure`. The regenerated JSON, CSV and PNG go to `outputs/chua-saddle-residence/`. The forecast and its original generator are preserved in [commit 1de6255](https://github.com/Griboedow/chua-gpu-atlas/commit/1de6255e4dd35a9dbf8af5a8564d853b90b6dd64).

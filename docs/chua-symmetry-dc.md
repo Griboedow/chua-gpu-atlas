@@ -38,8 +38,8 @@ The last expression follows by differentiating the center map $u\mapsto(-1-k\del
 At $\delta/W=10^{-2},10^{-3},10^{-4}$ we froze predictions for the Euclidean section gap $2a$, signed DC voltage, period shift and multiplier deficit. We then solved for both daughters and independently integrated the unsplit ODE, its first variations and the voltage integral using DOP853. Across 36 comparisons the largest relative error was **0.249%**. At the smallest offset it was **0.00250%**, below the predeclared 1% target for each family. This tests the local expansions at nine parameter settings. [Measured branches and controls](../results/chua-symmetry-dc/checks.json)
 
 ```bash
-python research/predict_chua_symmetry_dc.py
-python research/check_chua_symmetry_dc.py
+python -m research.chua_circuits.predict_chua_symmetry_dc
+python -m research.chua_circuits.check_chua_symmetry_dc
 ```
 
 The first command regenerates the parent-only forecast. The second checks the archived forecast digest and writes the measured branches and figure. Both default to `outputs/chua-symmetry-dc/`.

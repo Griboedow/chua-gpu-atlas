@@ -12,7 +12,7 @@ Read the [report](../../docs/chua-slope-volumes.md). The two volumes vary m0 and
 | `volumes.html` | Self-contained interactive viewer; download and open in a browser |
 | `viewer-summary.json`, `viewer-checks.json` | Trace mapping and controller checks; browser rendering was not available for verification |
 
-The NPZ files retain axes, aggregate labels, three per-start classes/statuses, mean and four-window Lyapunov estimates, outer-region visitation flags and final states. Raw accumulation statistics are omitted. Reconstruct parameter tuples with `parameters(m0, m1, control, kind)` from `research/scan_chua_slope_volumes.py`; the order is `[alpha, beta, m0, m1]`.
+The NPZ files retain axes, aggregate labels, three per-start classes/statuses, mean and four-window Lyapunov estimates, outer-region visitation flags and final states. Raw accumulation statistics are omitted. Reconstruct parameter tuples with `parameters(m0, m1, control, kind)` from `research/chua_slopes/scan_chua_slope_volumes.py`; the order is `[alpha, beta, m0, m1]`.
 
 Displayed classes follow the earlier slope-plane experiment. Uniform regular or chaotic labels require agreement of all three starts. Class 6 denotes different classifications across starts, not automatically distinct attractors. Escape uses the operational coordinate cutoff 100. The central control index is 20. Its 61-square classes and finite exponents match the earlier wide 2D scan sampled with stride four.
 
@@ -23,13 +23,13 @@ The baseline uses FP64, dt = 0.005, transient = 600 and observation = 1,600. The
 Run from the repository root using the existing Python dependencies and an FP64 OpenCL GPU. Scan into a fresh folder:
 
 ```powershell
-python research/scan_chua_slope_volumes.py --output D:/tmp/chua-slope-volumes
-python research/check_chua_slope_volumes.py --output D:/tmp/chua-slope-volumes --stage refine
-python research/check_chua_slope_volumes.py --output D:/tmp/chua-slope-volumes --stage cpu
-python research/check_chua_slope_volumes.py --output D:/tmp/chua-slope-volumes --stage low-alpha
-python research/plot_chua_slope_volumes.py --source D:/tmp/chua-slope-volumes --assets D:/tmp/chua-slope-volume-figures
-python research/build_chua_slope_volume_viewer.py --source D:/tmp/chua-slope-volumes
-node research/check_chua_slope_volume_viewer.cjs D:/tmp/chua-slope-volumes
+python -m research.chua_slopes.scan_chua_slope_volumes --output D:/tmp/chua-slope-volumes
+python -m research.chua_slopes.check_chua_slope_volumes --output D:/tmp/chua-slope-volumes --stage refine
+python -m research.chua_slopes.check_chua_slope_volumes --output D:/tmp/chua-slope-volumes --stage cpu
+python -m research.chua_slopes.check_chua_slope_volumes --output D:/tmp/chua-slope-volumes --stage low-alpha
+python -m research.chua_slopes.plot_chua_slope_volumes --source D:/tmp/chua-slope-volumes --assets D:/tmp/chua-slope-volume-figures
+python -m research.chua_slopes.build_chua_slope_volume_viewer --source D:/tmp/chua-slope-volumes
+node research/chua_slopes/check_chua_slope_volume_viewer.cjs D:/tmp/chua-slope-volumes
 ```
 
 The scan reads the earlier `results/chua-slope-plane/wide.npz` to use exactly matching slope coordinates. `--kind alpha` or `--kind beta` selects one volume; `--resume` skips existing completed volumes. Rendering can use `--stage static` or `--stage animation`. No GPU integration is needed for plotting or HTML export. Node.js is needed only for the optional controller check, which uses state stubs and does not test browser/WebGL rendering.

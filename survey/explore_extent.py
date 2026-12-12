@@ -5,8 +5,8 @@ import time
 from pathlib import Path
 import numpy as np
 from scipy.stats import qmc
-from chua_gpu import GPU
-from run import save_json,progress_printer
+from .chua_gpu import GPU
+from .run import save_json,progress_printer
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'outputs'/'extent'

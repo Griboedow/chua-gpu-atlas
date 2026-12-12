@@ -43,18 +43,18 @@ Text source hashes normalize CRLF to LF before SHA-256, matching the repository 
 
 ## Reproduction on the local computer
 
-Run from the repository root, using the existing environment and the dependencies in [requirements-knots.txt](../../requirements-knots.txt), [requirements-precision.txt](../../requirements-precision.txt) and [requirements-certificate.txt](../../requirements-certificate.txt). Work, temporary files and caches remain on D:. No GitHub Actions are required.
+Run from the repository root, using the existing environment and the dependencies in [research/requirements/knots.txt](../../research/requirements/knots.txt), [research/requirements/precision.txt](../../research/requirements/precision.txt) and [research/requirements/certificate.txt](../../research/requirements/certificate.txt). Work, temporary files and caches remain on D:. No GitHub Actions are required.
 
 To replay the published evidence without repeating the exploratory continuation:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/review_chua_link_search.py
-.\.venv\Scripts\python.exe -X utf8 research/chua_link_invariants.py
-.\.venv\Scripts\python.exe -X utf8 research/chua_link_bracket.py
-.\.venv\Scripts\python.exe -X utf8 research/certify_chua_link_witnesses.py --digits 140 --radius 1e-60
-.\.venv\Scripts\python.exe -X utf8 research/certify_chua_link_witnesses.py --digits 160 --radius 1e-60
-.\.venv\Scripts\python.exe -X utf8 research/audit_chua_link_algorithms.py
-.\.venv\Scripts\python.exe -X utf8 research/plot_chua_link_search.py
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.review_chua_link_search
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.chua_link_invariants
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.chua_link_bracket
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.certify_chua_link_witnesses --digits 140 --radius 1e-60
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.certify_chua_link_witnesses --digits 160 --radius 1e-60
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.audit_chua_link_algorithms
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.plot_chua_link_search
 ```
 
 The review replays 20 joint polynomials and performs 12 independent ODE integrations. It checks the frozen protocol against Git commit `36ed4c5`, so that commit must be available locally. The certificate checks use exact parameter strings and refine numerical starting guesses anew. The plot program regenerates both figures and the offline viewer from the retained records.
@@ -62,33 +62,33 @@ The review replays 20 joint polynomials and performs 12 independent ODE integrat
 The exploratory selection was generated with:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/search_chua_links.py symmetry --digits 60 --subdivisions 96 --seeds 0
-.\.venv\Scripts\python.exe -X utf8 research/search_chua_links.py catalogue
-.\.venv\Scripts\python.exe -X utf8 research/search_chua_links.py overlaps --digits 60 --subdivisions 96 --seeds 0
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.search_chua_links symmetry --digits 60 --subdivisions 96 --seeds 0
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.search_chua_links catalogue
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.search_chua_links overlaps --digits 60 --subdivisions 96 --seeds 0
 ```
 
 The recorded catalogue makes S02/S08 case 0. Its refined comparisons are obtained with:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/search_chua_links.py overlaps --cases 0 --digits 80 --subdivisions 192 --seeds 0 2
-.\.venv\Scripts\python.exe -X utf8 research/search_chua_links.py overlaps --cases 0 --digits 90 --subdivisions 384 --seeds 0 2 5
-.\.venv\Scripts\python.exe -X utf8 research/compare_chua_joint_jones.py --digits 60 --subdivisions 96 --seed 0
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.search_chua_links overlaps --cases 0 --digits 80 --subdivisions 192 --seeds 0 2
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.search_chua_links overlaps --cases 0 --digits 90 --subdivisions 384 --seeds 0 2 5
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.compare_chua_joint_jones --digits 60 --subdivisions 96 --seed 0
 foreach ($projection in 0,2) {
-    .\.venv\Scripts\python.exe -X utf8 research/compare_chua_joint_jones.py --digits 80 --subdivisions 192 --seed $projection
+    .\.venv\Scripts\python.exe -X utf8 -m research.chua_links.compare_chua_joint_jones --digits 80 --subdivisions 192 --seed $projection
 }
 foreach ($projection in 0,2,5) {
-    .\.venv\Scripts\python.exe -X utf8 research/compare_chua_joint_jones.py --digits 90 --subdivisions 384 --seed $projection
+    .\.venv\Scripts\python.exe -X utf8 -m research.chua_links.compare_chua_joint_jones --digits 90 --subdivisions 384 --seed $projection
 }
 ```
 
 The daughter search uses the central atlas node's recorded symmetry boundary. The exploratory probe command below regenerates the source records and should be used in a separate reproduction checkout on D: if their published hashes are to remain unchanged. Existing refinement programs reuse files already present.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 research/probe_chua_knotted_daughters.py --stage probe --families S01 S02 --amplitudes .001 .003
-.\.venv\Scripts\python.exe -X utf8 research/probe_chua_knotted_daughters.py --stage analyze --families S01 S02 --amplitudes .001 --digits 60 --subdivisions 96 --seeds 0 2
-.\.venv\Scripts\python.exe -X utf8 research/probe_chua_knotted_daughters.py --stage analyze --families S01 S02 --amplitudes .001 --digits 80 --subdivisions 192 --seeds 0 2
-.\.venv\Scripts\python.exe -X utf8 research/probe_chua_knotted_daughters.py --stage analyze --families S01 S02 --amplitudes .001 --digits 90 --subdivisions 384 --seeds 0 2
-.\.venv\Scripts\python.exe -X utf8 research/probe_chua_knotted_daughters.py --stage analyze --families S01 S02 --amplitudes .001 --digits 90 --subdivisions 768 --seeds 0
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.probe_chua_knotted_daughters --stage probe --families S01 S02 --amplitudes .001 .003
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.probe_chua_knotted_daughters --stage analyze --families S01 S02 --amplitudes .001 --digits 60 --subdivisions 96 --seeds 0 2
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.probe_chua_knotted_daughters --stage analyze --families S01 S02 --amplitudes .001 --digits 80 --subdivisions 192 --seeds 0 2
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.probe_chua_knotted_daughters --stage analyze --families S01 S02 --amplitudes .001 --digits 90 --subdivisions 384 --seeds 0 2
+.\.venv\Scripts\python.exe -X utf8 -m research.chua_links.probe_chua_knotted_daughters --stage analyze --families S01 S02 --amplitudes .001 --digits 90 --subdivisions 768 --seeds 0
 ```
 
 The small decimal β offsets and the amplitude constraint select numerical branch points. The later interval calculation proves cycles at those fixed β values; it does not certify the entire bifurcation continuation. The protocol's broad extension of missing stability boundaries was not performed.

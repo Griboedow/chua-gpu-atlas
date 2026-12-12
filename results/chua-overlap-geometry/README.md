@@ -31,17 +31,17 @@ The displayed quantity `1000(m0-C5)` subtracts the local midpoint of the P5 symm
 Use Python with the repository's NumPy, SciPy and Matplotlib dependencies. No GPU is required for this continuation study. From the repository root:
 
 ```powershell
-python research/resolve_chua_overlap_geometry.py --stage contacts
-python research/resolve_chua_overlap_geometry.py --stage contacts --extended
-python research/resolve_chua_overlap_geometry.py --stage turning
-python research/resolve_chua_overlap_geometry.py --stage turning --extended
-python research/resolve_chua_overlap_geometry.py --stage predictions
-python research/check_chua_overlap_geometry.py --stage slices
-python research/check_chua_overlap_geometry.py --stage witnesses
-python research/check_chua_overlap_geometry.py --stage controls
-python research/check_chua_overlap_geometry.py --stage branches
-python research/check_chua_overlap_geometry.py --stage audit
-python research/plot_chua_overlap_geometry.py
+python -m research.chua_slopes.resolve_chua_overlap_geometry --stage contacts
+python -m research.chua_slopes.resolve_chua_overlap_geometry --stage contacts --extended
+python -m research.chua_slopes.resolve_chua_overlap_geometry --stage turning
+python -m research.chua_slopes.resolve_chua_overlap_geometry --stage turning --extended
+python -m research.chua_slopes.resolve_chua_overlap_geometry --stage predictions
+python -m research.chua_slopes.check_chua_overlap_geometry --stage slices
+python -m research.chua_slopes.check_chua_overlap_geometry --stage witnesses
+python -m research.chua_slopes.check_chua_overlap_geometry --stage controls
+python -m research.chua_slopes.check_chua_overlap_geometry --stage branches
+python -m research.chua_slopes.check_chua_overlap_geometry --stage audit
+python -m research.chua_slopes.plot_chua_overlap_geometry
 python research/manifest_refined_chua_atlas.py --check
 ```
 
@@ -50,7 +50,7 @@ Contact and slice stages skip existing result files. For a fresh calculation, pa
 The offline guide has a separate script/data check:
 
 ```powershell
-node research/check_chua_overlap_guide.cjs
+node research/chua_slopes/check_chua_overlap_guide.cjs
 ```
 
 The [combined manifest](../chua-layer-atlas/manifest.json) includes this dataset and its source dependencies. Numerical thresholds and hashes support reproducibility; they are not interval certificates or a proof of novelty.

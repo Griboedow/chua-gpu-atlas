@@ -2,7 +2,7 @@
 
 The [538 design records](../chua-design/index.json) contain **521 distinct parameter–orbit points** up to time translation, or **519** if centrally inverted partners are identified. All repeated parameter values are shared between the reference cards and the critical word data. Seventeen pairs select the same orbit. The other two pairs select its distinct inverse partner.
 
-These are exact counts at the printed parameter centers. Several distinct points could lie on one connected family. The [global separation tests](../chua-separation/README.md) address the different question of which points cannot be connected.
+The numbers above count points at the printed settings. [Five additional pairs](../chua-join/README.md) are connected across different settings. The [complete comparison](README.md#what-did-the-comparison-prove) thus gives 514 global layers up to inversion among these 538 records.
 
 | Card | Critical word record | Selected member |
 |---|---|---|

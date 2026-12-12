@@ -29,4 +29,4 @@ Berkolaiko and Grinfeld studied coexisting responses in periodically forced bist
 
 For controlled positive-well starts at eleven values of $\alpha$, the [finite-rate fold study](chua-dynamic-fold.md) compares the section crossing and the first turn spanning both wells with two distinct delay predictions.
 
-Regenerate the records and plot from the repository root with `python research/chua_fiber_switching.py`. Output goes to `outputs/chua-fiber-switching/`. [Analysis script](../research/chua_fiber_switching.py)
+Regenerate the records and plot from the repository root with `python -m research.chua_scaling.chua_fiber_switching`. Output goes to `outputs/chua-fiber-switching/`. [Analysis script](../research/chua_scaling/chua_fiber_switching.py)

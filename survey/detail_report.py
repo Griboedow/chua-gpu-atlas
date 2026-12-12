@@ -13,8 +13,8 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import ListedColormap
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
-from report import style, COLORS
-from run import save_json
+from .report import style, COLORS
+from .run import save_json
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"outputs"/"detailed"

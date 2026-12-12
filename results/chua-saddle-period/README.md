@@ -6,7 +6,7 @@ The [research note](../../docs/chua-saddle-period.md) compares the marked hardwa
 
 [interval.json](interval.json) gives the parameter ranges, grid, physical clock, global bounds and one row per cell. The `coupled_period_microseconds` field uses the identity $R C_2=\sqrt{\beta L C_2}$. The wider `physical_period_microseconds` field varies the clock independently of the five model parameters. Each printed Arb endpoint includes its rounding radius.
 
-The [certificate program](../../research/chua_saddle_period_bound.py) matches two successive affine flights to the central inversion of their starting point. A Krawczyk inclusion and a contraction bound establish a unique root in each shooting box at each parameter value. Flight guards check the crossing order and transversality. The signed half-return derivative certifies saddle stability. On each shared face, both boxes contain the same enclosed root at its midpoint. Local uniqueness continues that agreement over the connected face.
+The [certificate program](../../research/chua_circuits/chua_saddle_period_bound.py) matches two successive affine flights to the central inversion of their starting point. A Krawczyk inclusion and a contraction bound establish a unique root in each shooting box at each parameter value. Flight guards check the crossing order and transversality. The signed half-return derivative certifies saddle stability. On each shared face, both boxes contain the same enclosed root at its midpoint. Local uniqueness continues that agreement over the connected face.
 
 ## Numerical records
 
@@ -25,9 +25,9 @@ The [certificate program](../../research/chua_saddle_period_bound.py) matches tw
 Run from the repository root. The scripts write to `outputs/chua-saddle-period/`. Save the linked figure locally and supply its path for the final command.
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/chua_saddle_period_bound.py --workers 4
-python research/chua_saddle_period.py --certificate outputs/chua-saddle-period/interval.json
-python research/chua_saddle_period_trace.py
-python research/chua_saddle_period_figure10.py path/to/11071_2022_8078_Fig10_HTML.png
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_circuits.chua_saddle_period_bound --workers 4
+python -m research.chua_circuits.chua_saddle_period --certificate outputs/chua-saddle-period/interval.json
+python -m research.chua_circuits.chua_saddle_period_trace
+python -m research.chua_circuits.chua_saddle_period_figure10 path/to/11071_2022_8078_Fig10_HTML.png
 ```

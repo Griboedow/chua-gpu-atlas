@@ -7,14 +7,14 @@ The [report](../../docs/chua-slope-refinement.md) distinguishes periodic-cycle b
 Run from the repository root using the existing NumPy, SciPy and Matplotlib environment. All computations run locally on the CPU. The recorded environment used Python 3.14.3, NumPy 2.5.4 and SciPy 1.18.1. Set `OPENBLAS_NUM_THREADS=1` for small-matrix continuation.
 
 ```bash
-python research/refine_chua_slope_atlases.py --family P5 --kind alpha
-python research/refine_chua_slope_atlases.py --family P5 --kind beta
-python research/refine_chua_slope_atlases.py --family P7 --kind alpha
-python research/refine_chua_slope_atlases.py --family P7 --kind beta
-python research/check_chua_slope_refinement.py
-python research/study_chua_slope_grazing.py
-python research/check_chua_slope_branches.py
-python research/plot_chua_slope_refinement.py
+python -m research.chua_slopes.refine_chua_slope_atlases --family P5 --kind alpha
+python -m research.chua_slopes.refine_chua_slope_atlases --family P5 --kind beta
+python -m research.chua_slopes.refine_chua_slope_atlases --family P7 --kind alpha
+python -m research.chua_slopes.refine_chua_slope_atlases --family P7 --kind beta
+python -m research.chua_slopes.check_chua_slope_refinement
+python -m research.chua_slopes.study_chua_slope_grazing
+python -m research.chua_slopes.check_chua_slope_branches
+python -m research.chua_slopes.plot_chua_slope_refinement
 python research/manifest_refined_chua_atlas.py --check
 ```
 

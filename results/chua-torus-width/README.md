@@ -40,7 +40,7 @@ The second equivalence uses $N-2-2\sqrt g\to0$, including on odd indices. Thus $
 
 ## Reproduce
 
-From the repository root with Python 3.12, assertions enabled and [CPU dependencies](../../requirements-certificate.txt), run
+From the repository root with Python 3.12, assertions enabled and [CPU dependencies](../../research/requirements/certificate.txt), run
 
 ~~~sh
 python research/chua_torus_saddle/verify.py > /tmp/torus-contact.json

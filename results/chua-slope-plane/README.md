@@ -25,12 +25,12 @@ The peak diagnostic continues seed zero for 1,200 additional time units at dt = 
 Use the repository environment and an FP64 OpenCL GPU. Run from the repository root into a fresh directory:
 
 ```powershell
-python research/scan_chua_slope_plane.py --output D:/tmp/chua-slope-plane
-python research/check_chua_slope_plane.py --output D:/tmp/chua-slope-plane --stage refine
-python research/check_chua_slope_plane.py --output D:/tmp/chua-slope-plane --stage peaks
-python research/check_chua_slope_plane.py --output D:/tmp/chua-slope-plane --stage cpu
-python research/check_chua_slope_plane.py --output D:/tmp/chua-slope-plane --stage cycles
-python research/plot_chua_slope_plane.py --source D:/tmp/chua-slope-plane --assets D:/tmp/chua-slope-figures
+python -m research.chua_slopes.scan_chua_slope_plane --output D:/tmp/chua-slope-plane
+python -m research.chua_slopes.check_chua_slope_plane --output D:/tmp/chua-slope-plane --stage refine
+python -m research.chua_slopes.check_chua_slope_plane --output D:/tmp/chua-slope-plane --stage peaks
+python -m research.chua_slopes.check_chua_slope_plane --output D:/tmp/chua-slope-plane --stage cpu
+python -m research.chua_slopes.check_chua_slope_plane --output D:/tmp/chua-slope-plane --stage cycles
+python -m research.chua_slopes.plot_chua_slope_plane --source D:/tmp/chua-slope-plane --assets D:/tmp/chua-slope-figures
 ```
 
 The CPU and cycle stages do not require a GPU calculation. Plotting only reads saved arrays. `--kind wide` or `--kind zoom` runs one grid. The combined [atlas manifest](../chua-layer-atlas/manifest.json) includes these data, scripts, report and images; verify it with `python research/manifest_refined_chua_atlas.py --check`.

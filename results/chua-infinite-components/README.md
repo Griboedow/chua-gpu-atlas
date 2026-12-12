@@ -141,8 +141,8 @@ These counts are local to the specified itineraries. The obstruction to connecti
 Run at repository root with assertions enabled.
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/certify_chua_homoclinic_tangency.py --digits 100
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 100
 python research/chua_infinite_components/verify.py
 python research/chua_infinite_components/verify.py --digits 90 --rate 100
 python -m unittest discover -s research/chua_infinite_components

@@ -1,6 +1,6 @@
 # Study outline and verification scope
 
-[Global layers](../results/chua-global/README.md) collects the [period bound](../results/chua-rotation/README.md), [graph construction](../results/chua-global/CLASSIFICATION.md), [finite comparisons](../results/chua-separation/README.md) and [width predictions](../results/chua-global-width/README.md).
+For the full lossless parameter box, start with the [global classification](../results/chua-global/CLASSIFICATION.md). It groups attracting orbits by the number $J$ of outward passages through the outer equilibrium levels and gives a finite graph at each $J$. The [counting theorem](../results/chua-growth/EXPONENTIAL.md) gives exponential growth at a prescribed attraction margin. The [stopping rules](../results/chua-effective/README.md) distinguish a finite cover of all qualifying layers from an exact count of connected components after imposing a threshold.
 
 **Given a circuit and an orbit branch, what can we predict?** The [layer forecast](chua-layer-forecast.md) joins successive flights between diode switches to recover a periodic orbit. Its period, stability, waveform and knot diagram follow from those flights. On a regular branch the same equations predict how the orbit moves when the circuit changes.
 
@@ -22,6 +22,9 @@ The [simulator](chua-simulator.md) tests one initial state at a time. To check a
 
 | Stage | Question and result | Report | Evidence |
 |---|---|---|---|
+| Compare layers | 541 records represent 517 global layers up to inversion. Every pair in this sample is decided. | [Global comparison](../results/chua-global/README.md) | [Exact aliases](../results/chua-global/ALIASES.md) · [Connecting paths](../results/chua-join/README.md) |
+| Count knots | A single outward word can support exponentially many different knots as its length grows. | [Growth](../results/chua-growth/EXPONENTIAL.md) | [Window proof](../results/chua-growth/FOLD.md) · [Linking numbers](../results/chua-growth/LIFTS.md) · [Decoding](../results/chua-growth/CAPACITY.md) |
+| Select a torus knot | Two infinite families have predicted knot types, peak counts and stability widths. | [Choose a knot](../results/chua-torus/README.md) | [Order proof](../results/chua-torus-order/README.md) · [Width](../results/chua-torus-width/README.md) |
 | Predict a layer | All 34 reference cards are recovered. On a displaced parameter slice all 38 tested forecasts give attracting cycles at the printed β values. | [Prediction rule](chua-layer-forecast.md) | [Predictions and independent checks](../results/chua-layer-forecast/README.md) |
 | Follow the marker | In 49 further examples, 48 pass at the requested destination. The remaining marker reaches a strict maximum of the displacement while the orbit still attracts. | [Continuous branch](../research/chua_layer_atlas/BRANCH.md) | [Two interval covers](../research/chua_layer_atlas/CONTINUATION.md) |
 | Test whether an itinerary selects a branch | Two attracting cycles at identical parameters share the signed itinerary, entry ranks and peak count but have different periods. | [Branch selection](chua-layer-forecast.md) | [Interval separation](../results/chua-layer-forecast/split.json) |
@@ -56,7 +59,7 @@ The return-geometry study subsequently computes **two additional test cycles**, 
 
 The comparison of organizing returns adds **six more test cycles**: 35, 45 and 55 peaks near S11, and 49, 63 and 77 near E05. These also have no family meshes or knot classifications. A repeated peak count across sequences does not mean the same periodic orbit or the same family.
 
-**Infinitely many** refers to attracting periodic windows with unbounded return periods near a certified parameter on the fixed classical transect. The localized parameter theorem also gives individual nearby parameters with infinitely many simultaneous periodic attractors. Neither result makes the finite mesh exhaustive or proves that every motion belongs to a globally disconnected family surface.
+Three different quantities can be **infinite**. The [classical transect](chua-infinity-certificate.md) has infinitely many windows. The [component theorem](../results/chua-infinite-components/README.md) separates infinitely many global layers. The [simultaneous construction](../results/chua-torus-coexistence/README.md) gives a single setting with infinitely many different attracting knots. In general two coexisting cycles can even share [one global layer](../results/chua-global-width/README.md).
 
 The later hidden-region tangency supplies a separate fixed-α, fixed-slope family in which infinitely many simultaneous attracting cycles are all hidden. Its equilibrium-neighborhood certificate is uniform on an interval surrounding the tangency. The distinction between window count, simultaneous cycle count and connected family-sheet count remains necessary.
 
@@ -97,7 +100,7 @@ The large-α problem is separate from the infinitely many windows proved near β
 - `research/` contains continuation, analysis, interval and plotting programs.
 - `formal/` contains the pinned Lean project and its explicit verification scope.
 - `results/` contains settings, small datasets, certificates and checks. Each recent study has a reproduction guide.
-- The root scanner, OpenCL kernels and [survey tools](../survey/README.md) support the original broad surveys.
+- The [survey programs](../survey/README.md) include the original GPU scanner and OpenCL kernels.
 - [Release v1.1.0](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0) supplies large historical arrays and offline HTML reports. It predates the recent layer studies.
 
 The [manifest](../results/chua-layer-atlas/manifest.json) hashes the finite atlas, subsequent studies and relevant programs. The frozen forecasts retain their original contents and commit. The [transfer record](research-transfer.md) documents the move of non-Chua work to a separate repository.

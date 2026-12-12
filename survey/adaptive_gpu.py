@@ -4,20 +4,18 @@ Dormand-Prince 5(4) controls all six state/tangent components. Unlike an
 event-resolved reference, this solver does not explicitly locate diode kinks;
 independent checks and tolerance refinement remain necessary.
 """
-from pathlib import Path
 import time
 import numpy as np
-import pyopencl as cl
-from chua_gpu import GPU, DEFAULT_SEEDS
+from . import DIRECTORY, KERNELS
+from .chua_gpu import GPU, DEFAULT_SEEDS
 
 
 class AdaptiveGPU(GPU):
     def __init__(self, device_filter=""):
         super().__init__(device_filter, "float64")
-        root=Path(__file__).resolve().parent
-        source=(root.parent/'kernels.cl').read_text()+'\n'+(root/'adaptive_kernels.cl').read_text()
-        program=cl.Program(self.context,source).build(options=['-DUSE_DOUBLE'])
-        self.adaptive=cl.Kernel(program,'adaptive_advance')
+        source=KERNELS.read_text(encoding="utf-8")+'\n'+(DIRECTORY/'adaptive_kernels.cl').read_text()
+        program=self.cl.Program(self.context,source).build(options=['-DUSE_DOUBLE'])
+        self.adaptive=self.cl.Kernel(program,'adaptive_advance')
         self.info={**self.info,'integrator':'Adaptive Dormand-Prince 5(4)'}
 
     def scan(self, parameters, initial_states=None, transient=100., duration=200.,
@@ -49,13 +47,13 @@ class AdaptiveGPU(GPU):
                 event.wait();elapsed=(event.profile.end-event.profile.start)*1e-9
                 gpu_seconds+=elapsed;max_kernel=max(max_kernel,elapsed);calls+=1
                 if calls%8==0:
-                    cl.enqueue_copy(self.queue,clocks,buffers[2]).wait()
-                    cl.enqueue_copy(self.queue,status,buffers[5]).wait()
+                    self.cl.enqueue_copy(self.queue,clocks,buffers[2]).wait()
+                    self.cl.enqueue_copy(self.queue,status,buffers[5]).wait()
                     active=status==0
                     if progress:progress(float(np.minimum(np.where(active,clocks[:,0],target),target).mean()/(transient+duration)),time.perf_counter()-wall)
                     if not np.any(active&(clocks[:,0]<target)):break
                     if calls>2000000:raise RuntimeError('Adaptive scan exceeded submission budget')
-        for a,b in zip(arrays,buffers):cl.enqueue_copy(self.queue,a,b).wait()
+        for a,b in zip(arrays,buffers):self.cl.enqueue_copy(self.queue,a,b).wait()
         windows=logs/(duration/4);lle=windows.mean(axis=1);valid=status==0
         windows[~valid]=np.nan;lle[~valid]=np.nan
         late_range=stats[:,7]-stats[:,6];classes=np.full(n,3,np.uint8)

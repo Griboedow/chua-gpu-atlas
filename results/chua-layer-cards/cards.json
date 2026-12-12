@@ -1069,7 +1069,7 @@
     1680,
     1278
   ],
-  "infinity_statement": "Infinitely many attracting periodic windows accumulate at the certified tangency on alpha=9, m0=-8/7, m1=-5/7, gamma=0. The catalogue is finite; global layer connections remain unclassified.",
+  "infinity_statement": "Infinitely many attracting periodic windows accumulate at the certified tangency on alpha=9, m0=-8/7, m1=-5/7, gamma=0. The 34 representatives lie in distinct global layers up to inversion.",
   "infinity_source": "docs/chua-infinity-certificate.md",
   "scope": "Presentation of existing numerical results; no new orbit or mesh computation. 32 refined meshes and two three-point sections. Knot types remain numerical."
 }

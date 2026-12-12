@@ -15,7 +15,7 @@ This includes diodes with three equilibria. Outside the region one can construct
 
 Left, the shaded region excludes bounded recurrent oscillations. Its boundary belongs to the region only for $\alpha\le1$. Right, successive voltage maxima and minima approach $x=2$ from the initial state $(0.9,0,0)$ with diode slopes $(-3/2,-1/2)$.
 
-Run `python research/chua_global_relaxation.py --classify 9 25 0` to test exact decimal or fractional inputs without integrating. Here it returns a periodic witness with $\omega^2=20$ and $m_0=-5/9$. At `9 19 1/4` it guarantees convergence to the equilibrium set for every bounded trajectory and every diode.
+Run `python -m research.chua_basins.chua_global_relaxation --classify 9 25 0` to test exact decimal or fractional inputs without integrating. Here it returns a periodic witness with $\omega^2=20$ and $m_0=-5/9$. At `9 19 1/4` it guarantees convergence to the equilibrium set for every bounded trajectory and every diode.
 
 ## Criterion with inductor loss
 
@@ -77,7 +77,7 @@ For necessity, failure of the test gives a positive root $q$ of $F$, since $F(q)
 | Boundary $(\alpha,\beta,\gamma)=(9,25,0)$, $m_0=-5/9$ | Twelve periods of the exact ellipse of period $\pi/\sqrt5$. Largest sampled full-state error $2.1\times10^{-10}$. |
 | Three starts, $\kappa=0.26$, $\alpha=64$ | All reached an equilibrium within $8.2\times10^{-10}$ at $t=1500$. |
 
-The independent integration uses the original $(x,y,z)$ equations. Run `python research/chua_global_relaxation.py` with NumPy, SciPy, SymPy and Matplotlib. [Predictions committed before the integrations](https://github.com/Griboedow/chua-gpu-atlas/blob/5203454917fdbc769ec842608a59eaf880d1a95e/results/chua-global-relaxation/forecast.json) · [Numerical results](../results/chua-global-relaxation/checks.json) · [Generator](../research/chua_global_relaxation.py)
+The independent integration uses the original $(x,y,z)$ equations. Run `python -m research.chua_basins.chua_global_relaxation` with NumPy, SciPy, SymPy and Matplotlib. [Predictions committed before the integrations](https://github.com/Griboedow/chua-gpu-atlas/blob/5203454917fdbc769ec842608a59eaf880d1a95e/results/chua-global-relaxation/forecast.json) · [Numerical results](../results/chua-global-relaxation/checks.json) · [Generator](../research/chua_basins/chua_global_relaxation.py)
 
 ## Related results
 

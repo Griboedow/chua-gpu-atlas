@@ -4,11 +4,11 @@ import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.linalg import expm
 from .adaptive_gpu import AdaptiveGPU
-from chua_gpu import rhs
+from .chua_gpu import rhs
 from .explore_extent import starting_states
 from .explore_expanded import ROOT,OUT
-from run import save_json
-from independent_reference import reference_lle
+from .run import save_json
+from .independent_reference import reference_lle
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True);g=AdaptiveGPU();checks=[]

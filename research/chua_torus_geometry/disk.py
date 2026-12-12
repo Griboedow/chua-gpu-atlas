@@ -10,9 +10,9 @@ from flint import arb_mat as mat
 
 ROOT = Path(__file__).resolve().parents[2]
 RESULTS = ROOT / "results/chua-torus-geometry"
-sys.path.insert(0, str(ROOT / "research"))
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "research/chua_layer_atlas"))
-from chua_interval_map import IntervalHalfMap, col, eye, midpoint
+from research.chua_flights.chua_interval_map import IntervalHalfMap, col, eye, midpoint
 from isotopy import prepare, prove, unpack_witness
 
 from validate import normalized

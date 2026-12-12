@@ -42,7 +42,7 @@ Consequently the verified continuations contain the respective knots. Since the 
 
 ## Replay
 
-From the repository root with the [pinned packages](../chua_word_prediction/requirements.txt) installed, keep Python assertions enabled.
+From the repository root with the [pinned packages](../../requirements.txt) installed, keep Python assertions enabled.
 
 ~~~sh
 cd research/chua_layer_atlas

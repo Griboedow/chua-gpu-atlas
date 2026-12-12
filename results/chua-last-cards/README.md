@@ -29,7 +29,7 @@ E02 uses a full return. Its design card selects the central inverse of the shoot
 
 ## Replay
 
-From the repository root with the [solver dependencies](../../research/chua_word_prediction/requirements.txt) installed and Python assertions enabled, run
+From the repository root with the [solver dependencies](../../requirements.txt) installed and Python assertions enabled, run
 
 ~~~sh
 export OPENBLAS_NUM_THREADS=1

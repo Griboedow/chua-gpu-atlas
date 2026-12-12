@@ -8,7 +8,7 @@ authors:
   - name: Griboedow
     website: https://github.com/Griboedow
 repository-code: https://github.com/Griboedow/chua-gpu-atlas
-abstract: "Analytical and numerical results for Chua's circuit, including a global convergence criterion, periodic windows, hidden attractors, basins of attraction and voltage spectra."
+abstract: "Attracting periodic orbits in Chua's circuit. General results on connected components, knot types, growth, window widths and coexistence, with numerical surveys, interval certificates and reproducible orbit predictions."
 keywords:
   - Chua circuit
   - hidden attractors

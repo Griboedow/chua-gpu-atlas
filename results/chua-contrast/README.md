@@ -20,7 +20,7 @@ The [interval results](contrast.json) give $6.6897\times10^{49}<W_{P75}/W_{K75}<
 
 ## Replay the interval calculation
 
-From the repository root with the [numerical dependencies](../../research/chua_word_prediction/requirements.txt) installed, run
+From the repository root with the [numerical dependencies](../../requirements.txt) installed, run
 
 ```sh
 python research/chua_layer_atlas/contrast.py

@@ -18,7 +18,7 @@ Run from the repository root in an activated Python 3.12 environment on Linux. T
 
 ```sh
 cd research/chua_layer_atlas
-python -m pip install -r ../chua_word_prediction/requirements.txt
+python -m pip install -r ../../requirements.txt
 export OPENBLAS_NUM_THREADS=1
 PYTHONPATH="../chua_word_prediction${PYTHONPATH:+:$PYTHONPATH}" python - <<'PY'
 from section import find

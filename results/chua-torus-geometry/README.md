@@ -105,7 +105,7 @@ The code joins the upward hit and its parameter to an interior point of $D$ at t
 
 ## Replay
 
-From the repository root with Python 3.12 and the [certificate dependencies](../../requirements-certificate.txt), run
+From the repository root with Python 3.12 and the [certificate dependencies](../../research/requirements/certificate.txt), run
 
 ~~~sh
 python research/chua_torus_geometry/disk.py | diff -u results/chua-torus-geometry/disk.json -

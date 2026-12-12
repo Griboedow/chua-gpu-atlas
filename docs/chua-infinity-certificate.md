@@ -189,8 +189,8 @@ The theorem does not supply an explicit first index at which its asymptotic conc
 The [evidence directory](../results/chua-layer-infinity/README.md) gives the full commands and files. The main certificate runs on a CPU; no GPU is required.
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/certify_chua_homoclinic_tangency.py --digits 100
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 100
 ```
 
 The program fails unless every sufficient inequality passes. The JSON records the bounds, software versions, all gates and the number of accepted itinerary cells.

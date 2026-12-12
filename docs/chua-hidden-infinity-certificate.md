@@ -41,7 +41,7 @@ The proof has three dependencies: **T**, a quadratic tangency of exact invariant
 
 Let Fβ be the first return to x = 1, with positive x velocity, along an outer-right flight and then a central flight. All open outer flight intervals satisfy x > 1; all open central flight intervals satisfy 0 < x < 1. Interval Newton enclosures give positive crossing times and exclude zero crossing speed. Adaptive time covers certify the complete flights, including collars at their endpoints. The branch is therefore the intended first return and is analytic on an open neighborhood of the tested compact sets. The derivative jump of the vector field at the diode surface does not invalidate this branchwise analyticity.
 
-The affine solutions are c + exp(At)(q − c). Their parameter and state derivatives, including derivatives of the implicit event time, are enclosed to second order. The [event-map implementation](../research/chua_interval_lobe.py) uses the same validated flight machinery as the earlier classical certificate, with section x = 1 and no symmetry inversion.
+The affine solutions are c + exp(At)(q − c). Their parameter and state derivatives, including derivatives of the implicit event time, are enclosed to second order. The [event-map implementation](../research/chua_hidden/chua_interval_lobe.py) uses the same validated flight machinery as the earlier classical certificate, with section x = 1 and no symmetry inversion.
 
 A parameter-uniform Krawczyk inclusion encloses a fixed saddle p(β) of Fβ. At the numerical center its section coordinates are approximately (y,z) = (0.282219168263034, 1.998952350199077). The multipliers of Fβ are near −1.76031507122 and −0.000210541402077. Write Pβ = Fβ². Conservative enclosures over the entire tangency box are
 

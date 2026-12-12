@@ -150,22 +150,22 @@ The contribution here is the reproducible identification, continuation, coexiste
 
 The [data directory](../results/chua-layer-census/README.md) contains the compact surveys, every cycle check including unsuccessful candidates, sampled orbits, continued surfaces, gap witnesses and the audit. Full GPU peak matrices are omitted from Git; their hashes and the retained array names are recorded in [raw provenance](../results/chua-layer-census/raw-provenance.json). The scan commands regenerate them. Published compact files suffice to repeat CPU verification, continuation, the analysis, and plotting.
 
-From the repository root, with `requirements.txt` installed and an FP64 OpenCL device for the survey:
+From the repository root, with `survey/requirements.txt` installed and an FP64 OpenCL device for the survey:
 
 ```powershell
-python research/survey_chua_layers.py --output D:/tmp/chua-census-reproduction
-python research/survey_chua_layers.py --output D:/tmp/chua-census-reproduction --analyze-only
-python research/survey_chua_layers.py --output D:/tmp/chua-census-reproduction --tight
-python research/survey_chua_layers.py --output D:/tmp/chua-census-reproduction --label adding --beta-low 14.3058 --beta-high 14.3068 --nodes 10001 --one-seed --tight --dt 0.000625
-python research/verify_chua_census.py --output D:/tmp/chua-census-reproduction
-python research/verify_chua_census.py --output D:/tmp/chua-census-reproduction --source tight --label cycles-extra --betas 14.259734375 14.259953125 14.302515625 14.305921875 14.3076875 14.308078125 14.3505078125 14.3512265625 14.397203125
-python research/verify_chua_census.py --output D:/tmp/chua-census-reproduction --source adding --label adding-cycles --betas 14.30619 14.3064694 14.30667
-python research/verify_chua_census.py --output D:/tmp/chua-census-reproduction --label adding-cycles --refine-existing
-python research/continue_chua_families.py --output D:/tmp/chua-census-reproduction
-python research/analyze_chua_census.py --output D:/tmp/chua-census-reproduction
-python research/verify_coexisting_layers.py --output D:/tmp/chua-census-reproduction
-python research/audit_chua_census.py --output D:/tmp/chua-census-reproduction
-python research/plot_chua_census.py --output D:/tmp/chua-census-reproduction --assets D:/tmp/chua-census-figures
+python -m research.chua_meshes.survey_chua_layers --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.survey_chua_layers --output D:/tmp/chua-census-reproduction --analyze-only
+python -m research.chua_meshes.survey_chua_layers --output D:/tmp/chua-census-reproduction --tight
+python -m research.chua_meshes.survey_chua_layers --output D:/tmp/chua-census-reproduction --label adding --beta-low 14.3058 --beta-high 14.3068 --nodes 10001 --one-seed --tight --dt 0.000625
+python -m research.chua_meshes.verify_chua_census --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.verify_chua_census --output D:/tmp/chua-census-reproduction --source tight --label cycles-extra --betas 14.259734375 14.259953125 14.302515625 14.305921875 14.3076875 14.308078125 14.3505078125 14.3512265625 14.397203125
+python -m research.chua_meshes.verify_chua_census --output D:/tmp/chua-census-reproduction --source adding --label adding-cycles --betas 14.30619 14.3064694 14.30667
+python -m research.chua_meshes.verify_chua_census --output D:/tmp/chua-census-reproduction --label adding-cycles --refine-existing
+python -m research.chua_meshes.continue_chua_families --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.analyze_chua_census --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.verify_coexisting_layers --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.audit_chua_census --output D:/tmp/chua-census-reproduction
+python -m research.chua_meshes.plot_chua_census --output D:/tmp/chua-census-reproduction --assets D:/tmp/chua-census-figures
 ```
 
 Use any suitable writable path in place of the example output paths. The original atlas and earlier continuation data remain inputs from this repository. Current survey code uses the corrected 5e−4 candidate tolerance; it does not reproduce the discarded 2e−5 classifier counts. Numeric results can vary slightly with solver and device versions. Historical per-run code hashes remain in their reports; the final [manifest](../results/chua-layer-census/manifest.json) hashes the published code and evidence.

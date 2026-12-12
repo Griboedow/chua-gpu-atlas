@@ -61,7 +61,7 @@ Hence on the left $q-q_*=-c\sqrt{\beta_*-\beta}+O(\beta_*-\beta)$ with $c=-q'(0)
 
 ## Replay
 
-Run from the root with assertions enabled and [solver dependencies](../../research/chua_word_prediction/requirements.txt). The saved output used Python 3.12 and python-flint 0.9.0.
+Run from the root with assertions enabled and [solver dependencies](../../requirements.txt). The saved output used Python 3.12 and python-flint 0.9.0.
 
 ```sh
 python research/chua_grazing_example/grazing.py >/tmp/contact36.json

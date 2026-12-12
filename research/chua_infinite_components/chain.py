@@ -7,10 +7,10 @@ from pathlib import Path
 from flint import arb as b
 from flint import arb_mat as mat
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from certify_chua_saddle import enclose_saddle, saddle_center
-from chua_interval_connection import connect
-from chua_interval_map import IntervalHalfMap, col
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from research.chua_flights.certify_chua_saddle import enclose_saddle, saddle_center
+from research.chua_flights.chua_interval_connection import connect
+from research.chua_flights.chua_interval_map import IntervalHalfMap, col
 
 
 def samples(digits):

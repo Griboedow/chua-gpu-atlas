@@ -5,9 +5,9 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from certify_chua_homoclinic_tangency import certify
+from research.chua_flights.certify_chua_homoclinic_tangency import certify
 from chua_infinite_components.chain import extrema
 from torus_saddle import BASE, EXCURSION, TorusMap, b, saddle_center, samples
 

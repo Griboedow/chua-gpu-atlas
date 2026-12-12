@@ -184,7 +184,7 @@ There is **no finite upper bound on the number of simultaneous attracting period
 
 A [subsequent study](chua-hidden-infinity-certificate.md) establishes infinite hidden periodic coexistence on a different parameter family by combining a second tangency certificate with uniform equilibrium exclusion. The hiddenness statement does not transfer automatically to the classical slice considered here.
 
-The 32 sampled sheets and 34 catalogue identities remain finite computational objects. Infinite coexistence does not prove that every motion belongs to a different globally disconnected continuation surface. Counting connected family sheets is a different question from counting simultaneous periodic attractors.
+At a different tangency on the same classical line, the [linked-knot construction](../results/chua-torus-coexistence/README.md) gives simultaneous attraction of infinitely many distinct knot types.
 
 There is also a direct sampling consequence. In a bounded section neighborhood Ω containing the localized sinks, their basin sections Bᵢ are disjoint open sets of positive area. Hence ∑ᵢ area(Bᵢ) ≤ area(Ω). For every a > 0, at most area(Ω)/a of them can have area at least a. Infinitely many coexisting cycles therefore entail arbitrarily small basin sections in this fixed observation domain. This is a measure argument, not a measured basin-size distribution; it explains why refining parameter resolution alone cannot make a finite initial-state survey exhaustive.
 
@@ -195,11 +195,11 @@ The local basin result explains one concrete failure of searches started near an
 The [evidence directory](../results/chua-basin-proof/README.md) contains both complete strip certificates, independent high-precision derivative controls, a deliberately shifted root rejected by the inclusion test, continuous-flow checks against a separate ODE solver, the theorem-application audit and figure data. The failed preliminary strategies are recorded as failures, not silently treated as certified domains.
 
 ```bash
-python research/certify_chua_basin_separator.py --digits 80
-python research/certify_chua_basin_separator.py --digits 100
-python research/check_chua_basin_proof.py
-python research/audit_chua_local_results.py
-python research/plot_chua_local_results.py
+python -m research.chua_basins.certify_chua_basin_separator --digits 80
+python -m research.chua_basins.certify_chua_basin_separator --digits 100
+python -m research.chua_basins.check_chua_basin_proof
+python -m research.chua_basins.audit_chua_local_results
+python -m research.chua_basins.plot_chua_local_results
 python research/manifest_refined_chua_atlas.py --check
 ```
 

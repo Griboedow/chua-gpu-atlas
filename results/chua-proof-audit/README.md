@@ -13,10 +13,10 @@ The [report](../../docs/chua-coexistence-audit.md) separates reproduced numerica
 From the repository root:
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/audit_chua_coexistence.py
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_basins.audit_chua_coexistence
 python research/check_chua_formal.py
-python research/plot_chua_proof_audit.py
+python -m research.chua_basins.plot_chua_proof_audit
 python research/manifest_refined_chua_atlas.py --check
 ```
 

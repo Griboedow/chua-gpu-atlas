@@ -138,7 +138,7 @@ def main():
     parser.add_argument("--fps", type=int, default=10)
     parser.add_argument("--sweep", type=float, default=60, help="Total horizontal arc in degrees; camera tilt stays fixed")
     parser.add_argument("--data", type=Path, default=ROOT / "data" / "illustrations")
-    parser.add_argument("--output", type=Path, default=ROOT / "docs" / "assets")
+    parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "preview")
     args = parser.parse_args()
     if args.frames < 12 or not 1 <= args.fps <= 50 or not 0 < args.sweep <= 360:
         parser.error("Use at least 12 frames, 1–50 fps, and a sweep between 0 and 360 degrees")

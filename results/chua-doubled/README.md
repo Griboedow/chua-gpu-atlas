@@ -133,7 +133,7 @@ The rule therefore constructs an admissible doubled word of the specified form a
 
 ## Replay
 
-Install [the CPU certificate dependencies](../../requirements-certificate.txt) and run from the repository root with assertions enabled.
+Install [the CPU certificate dependencies](../../research/requirements/certificate.txt) and run from the repository root with assertions enabled.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1
@@ -156,10 +156,10 @@ python research/chua_doubled/adjacency.py --lines /tmp/classline --sheets /tmp/s
 diff -u results/chua-doubled/intermediate-links.json /tmp/cr-links.json
 ```
 
-For the knot checks install the [polygon dependencies](../../research/chua_word_prediction/requirements.txt) and prepare the card seeds as in the [polygon replay](../chua-extended-knots/README.md#replay). The second verifier recomputes all nine direct flip endpoints and first variations.
+For the knot checks install the [polygon dependencies](../../requirements.txt) and prepare the card seeds as in the [polygon replay](../chua-extended-knots/README.md#replay). The second verifier recomputes all nine direct flip endpoints and first variations.
 
 ```sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 g++ -std=c++17 -O3 -fPIC -shared research/chua_peak_search/count.cpp -o research/chua_peak_search/count.so
 python research/chua_layer_atlas/seeds.py >/tmp/chua-roots.json
 python research/chua_doubled/unknots.py --roots /tmp/chua-roots.json --full | diff -u results/chua-doubled/unknots.json -

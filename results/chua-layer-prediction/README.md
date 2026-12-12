@@ -33,21 +33,21 @@ The tangency-estimation script solves a fold of a finitely propagated initial ta
 
 ## Reproduction
 
-Use Python with the repository's `requirements.txt` and the additional pinned `requirements-precision.txt`. The published run used mpmath 1.3.0. Commands below are run from the repository root. The separate output directory preserves the original frozen predictions and search; those two programs refuse to overwrite their existing result files.
+Use Python with the repository's `survey/requirements.txt` and the additional pinned `research/requirements/precision.txt`. The published run used mpmath 1.3.0. Commands below are run from the repository root. The separate output directory preserves the original frozen predictions and search; those two programs refuse to overwrite their existing result files.
 
 ```sh
-python -m pip install -r requirements.txt -r requirements-precision.txt
-python research/check_chua_precision_flights.py
-python research/predict_chua_layers.py --output results/chua-layer-prediction-reproduction
-python research/verify_chua_layer_predictions.py --output results/chua-layer-prediction-reproduction
-python research/audit_chua_layer_predictions.py --output results/chua-layer-prediction-reproduction
+python -m pip install -r survey/requirements.txt -r research/requirements/precision.txt
+python -m research.chua_flights.check_chua_precision_flights
+python -m research.chua_forecasts.predict_chua_layers --output results/chua-layer-prediction-reproduction
+python -m research.chua_forecasts.verify_chua_layer_predictions --output results/chua-layer-prediction-reproduction
+python -m research.chua_forecasts.audit_chua_layer_predictions --output results/chua-layer-prediction-reproduction
 ```
 
 The initial audit may exit with status 2 when a numerical gate fails, as it did for the published 85-peak whole-period variational control. Preserve that record, then run the explicit refinements separately:
 
 ```sh
-python research/audit_chua_layer_predictions.py --output results/chua-layer-prediction-reproduction --refine-failed
-python research/audit_chua_layer_predictions.py --output results/chua-layer-prediction-reproduction --section-controls
+python -m research.chua_forecasts.audit_chua_layer_predictions --output results/chua-layer-prediction-reproduction --refine-failed
+python -m research.chua_forecasts.audit_chua_layer_predictions --output results/chua-layer-prediction-reproduction --section-controls
 ```
 
 The first refinement also failed in the published run; the second changed the conditioning strategy without loosening the gate. Reference values and numerical errors can vary with the numerical libraries. The reproduction forecast has a fresh creation timestamp and therefore a different file hash; its numerical inputs and predictions should agree. The original publication commit establishes the chronology, not a newly generated timestamp.
@@ -55,10 +55,10 @@ The first refinement also failed in the published run; the second changed the co
 The following commands regenerate descriptions, analysis and figures **from the published evidence directory**. They do not automatically substitute a separate reproduction run:
 
 ```sh
-python research/describe_chua_layer_words.py
-python research/analyze_chua_prediction_evidence.py
-python research/estimate_chua_homoclinic_tangency.py
-python research/plot_chua_layer_predictions.py
+python -m research.chua_forecasts.describe_chua_layer_words
+python -m research.chua_forecasts.analyze_chua_prediction_evidence
+python -m research.chua_forecasts.estimate_chua_homoclinic_tangency
+python -m research.chua_forecasts.plot_chua_layer_predictions
 python research/manifest_refined_chua_atlas.py --check
 ```
 

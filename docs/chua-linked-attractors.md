@@ -88,7 +88,7 @@ The changing raw counts motivated the third refinement. They also prevent treati
 
 ## 4. What is certified, and what is numerical
 
-The existing interval calculation proves the existence, distinction and attraction of four cycles at the stated rational parameter point. The new 90-digit starting coordinates lie inside those certified root boxes. Independent DOP853 and Radau integrations check all four reconstructed curves, their closure and five-peak counts. The [review program](../research/review_chua_linked_attractors.py) also compares root refinements, shared sampling points, source hashes, diagram reductions and control polynomials.
+The existing interval calculation proves the existence, distinction and attraction of four cycles at the stated rational parameter point. The new 90-digit starting coordinates lie inside those certified root boxes. Independent DOP853 and Radau integrations check all four reconstructed curves, their closure and five-peak counts. The [review program](../research/chua_links/review_chua_linked_attractors.py) also compares root refinements, shared sampling points, source hashes, diagram reductions and control polynomials.
 
 The largest trajectory discrepancy in the eight independent integrations is 5.38 × 10⁻⁹ in the Euclidean state norm. The smallest computed distance between segments of distinct fine polygons is 3.503 × 10⁻⁴, for F2a/F2b. These measure different errors: agreement at sampled points does not bound the true curve between them. Indeed, the largest midpoint deviation from a 1,920-vertex F2 chord to the corresponding new 3,840-vertex sample is 6.006 × 10⁻⁴. These diagnostics are retained without turning their comparison into an isotopy claim.
 

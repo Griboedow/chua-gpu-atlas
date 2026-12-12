@@ -13,4 +13,13 @@ No interpolation, smoothing or random downsampling is added when preparing these
 
 The GIFs move an orthographic camera smoothly through a 60-degree horizontal arc and back over 24 seconds. Elevation stays at 23 degrees and roll at zero, so the view never tumbles or turns upside down. The sinusoidal sweep slows to a stop at each end and loops continuously. A shared palette keeps colors stable between frames. State or parameter values are never animated. The plotting box gives differently scaled coordinate ranges comparable visual lengths; Euclidean distances in the rendered image therefore are not physical distances in parameter space.
 
-Follow the [CPU setup](../../survey/README.md#render-the-saved-data) and run `python -m survey.render_animations` from the repository root to regenerate all four GIFs. The defaults are 240 frames at 10 fps; `--frames`, `--fps` and `--sweep` control the loop duration and angular range. `docs/assets/animations.json` records the encoded duration and camera settings.
+Follow the [CPU setup](../../survey/README.md#render-the-saved-data) and run `python -m survey.render_animations` from the repository root. The command writes four GIFs, their poster frames and `animations.json` to `outputs/preview/` by default. Use `--frames`, `--fps` and `--sweep` to change the default 240 frames, 10 fps and 60-degree sweep. The [original rendering record](animations.json) preserves the published camera settings and file sizes.
+
+## Archived views
+
+| Survey | Rotation | Report plot |
+|---|---|---|
+| Classic circuit | [Double scroll](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/trajectory-rotation.gif) | |
+| Local scan | [Window](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/window-rotation.gif) | [Detailed survey](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/findings.png) |
+| Wide scan | [Candidate set](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/extent-rotation.gif) | [Extent](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/wide_extent.png) |
+| Adaptive scan | [Expanded candidate set](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/expanded-rotation.gif) | [Comparison](https://raw.githubusercontent.com/Griboedow/chua-gpu-atlas/8617765ae628f7deabf0d848b4d3e7249ca9a45c/docs/assets/expanded_extent.png) |

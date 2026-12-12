@@ -9,9 +9,10 @@ from flint import arb as b
 from flint import arb_mat as mat
 from verify_torus import ROOT, key, marker, physical
 
-for folder in ("", "chua_torus_saddle", "chua_torus_width"):
+sys.path.insert(0, str(ROOT))
+for folder in ("chua_torus_saddle", "chua_torus_width"):
     sys.path.insert(0, str(ROOT / "research" / folder))
-from certify_chua_saddle import enclose_saddle
+from research.chua_flights.certify_chua_saddle import enclose_saddle
 from torus_saddle import BASE, EXCURSION, col, saddle_center, setup
 
 

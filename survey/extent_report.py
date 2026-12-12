@@ -8,9 +8,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
-from report import style
+from .report import style
 from .explore_extent import OUT,ROOT
-from run import save_json
+from .run import save_json
 
 def original_box(logarithmic=False):
     limits=[(7,11),(100/7-4,100/7+4),(-8/7-.16,-8/7+.16)]

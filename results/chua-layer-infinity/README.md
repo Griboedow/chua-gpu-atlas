@@ -26,9 +26,9 @@ The local study alone is explicitly marked incomplete; it is not the final proof
 From the repository root, use a Python environment with the CPU dependencies:
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/certify_chua_homoclinic_tangency.py --digits 80
-python research/certify_chua_homoclinic_tangency.py --digits 100
+python -m pip install -r research/requirements/certificate.txt
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 80
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 100
 ```
 
 The main run takes about four seconds on the recorded machine, excluding Python startup. The certificate uses python-flint 0.9.0 and the bundled FLINT/Arb arithmetic. Recorded versions are included in its JSON. Floating-point routines supply starting guesses only; interval inclusion and all-time path tests decide validity.
@@ -36,8 +36,8 @@ The main run takes about four seconds on the recorded machine, excluding Python 
 To check that the chosen parameter neighborhood matters:
 
 ```bash
-python research/certify_chua_homoclinic_tangency.py --digits 100 --beta-shift 1e-10 --output results/chua-layer-infinity/negative-control-plus.json
-python research/certify_chua_homoclinic_tangency.py --digits 80 --beta-shift=-1e-10 --output results/chua-layer-infinity/negative-control-minus.json
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 100 --beta-shift 1e-10 --output results/chua-layer-infinity/negative-control-plus.json
+python -m research.chua_flights.certify_chua_homoclinic_tangency --digits 80 --beta-shift=-1e-10 --output results/chua-layer-infinity/negative-control-minus.json
 ```
 
 Both commands are expected to return a nonzero exit status after writing a failed certificate. They are not meant to prove absence of all tangencies elsewhere; they reject these particular shifted boxes.
@@ -45,19 +45,19 @@ Both commands are expected to return a nonzero exit status after writing a faile
 Independent numerical controls:
 
 ```bash
-python research/locate_chua_homoclinic_tangency.py
-python research/check_chua_interval_derivatives.py
-python research/check_chua_global_connection.py
+python -m research.chua_flights.locate_chua_homoclinic_tangency
+python -m research.chua_flights.check_chua_interval_derivatives
+python -m research.chua_flights.check_chua_global_connection
 ```
 
 The last two programs use mpmath matrix exponentials and separate crossing solves. Finite differences at two scales check local first/second derivatives and the composed normal gap, state curvature and parameter derivative. The full-composition control takes about two minutes. These controls test the implementation; they are not interval existence proofs.
 
-To reconstruct the preliminary local study, run `python research/certify_chua_saddle.py`. It regenerates the approximate coordinate basis and local enclosures. Re-run the main certificate afterwards; no unverified approximate eigenvector is treated as an exact eigendirection.
+To reconstruct the preliminary local study, run `python -m research.chua_flights.certify_chua_saddle`. It regenerates the approximate coordinate basis and local enclosures. Re-run the main certificate afterwards; no unverified approximate eigenvector is treated as an exact eigendirection.
 
 ## Figures and integrity
 
 ```bash
-python research/plot_chua_infinity.py
+python -m research.chua_basins.plot_chua_infinity
 python research/manifest_refined_chua_atlas.py --check
 ```
 

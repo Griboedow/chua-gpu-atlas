@@ -19,7 +19,7 @@ Open `outputs/preview/trajectory-rotation.gif`. The camera moves around one fixe
 
 ## Repeat a survey
 
-The [installation guide](../docs/methods.md#installation) covers the OpenCL driver and [Python dependencies](../requirements.txt). The [pinned packages](requirements-lock.txt) record a specific survey environment. Select a study below for its command sequence and numerical settings.
+The [installation guide](../docs/methods.md#installation) covers the OpenCL driver and [Python dependencies](requirements.txt). The [pinned packages](requirements-lock.txt) record a specific survey environment. Select a study below for its command sequence and numerical settings.
 
 | Study | Question | Output directory |
 |---|---|---|
@@ -28,7 +28,16 @@ The [installation guide](../docs/methods.md#installation) covers the OpenCL driv
 | [Wide survey](../docs/methods.md#wide-exploration-of-the-outer-extent) | Which candidates survive a smaller step and a longer observation up to α = 256? | `outputs/extent/` |
 | [Adaptive survey](../docs/methods.md#fourfold-expansion-with-adaptive-gpu-integration) | Where do candidates occur when the search reaches α = 1024? | `outputs/expanded/` |
 
-The [main scanner](../run.py) and [validation script](../validate.py) still run from the root. Launch the follow-up studies as modules, for example `python -m survey.explore_extent`. The [zoom configuration](window_zoom.json) is now passed as `--config survey/window_zoom.json`.
+The [scanner](run.py) reads the [two reference circuits](centers.json) by default. To use the [zoom configuration](window_zoom.json), pass `--config survey/window_zoom.json`. Run the [validation](validate.py) after scanning to include its results in the report.
+
+```sh
+python -m survey.run devices
+python -m survey.run all --grid 51
+python -m survey.validate
+python -m survey.run report
+```
+
+The report command rebuilds plots and HTML from saved arrays. It requires no OpenCL device. The [GPU integrator](chua_gpu.py) and [event detector](detail_analysis.py) share the same [OpenCL kernel source](kernels.cl). The [CPU reference](independent_reference.py) uses SciPy DOP853.
 
 Each report uses the Plotly bundle in `outputs/`. The adaptive study also reads `outputs/extent/verified.npz` from the wide survey. You can obtain these files from [the results archive](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0) or run the earlier stages.
 

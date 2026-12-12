@@ -13,6 +13,8 @@ The 538 [design records](../chua-design/index.json) and their centrally inverted
 
 The earlier comparison had 75 polynomials and gave lower bounds of 283 and 193. All 75 coefficient lists agree. The 432 published representatives have 14 distinct Jones polynomials. The union counts [shared witnesses](../chua-global/ALIASES.md) once.
 
+The [full comparison](../chua-global/README.md#what-did-the-comparison-prove) decides the remaining pairs with additional tests and gives 514 global layers up to inversion for the same 538 records. The [knot census](../chua-peak-knots/README.md) counts knot types separately.
+
 ## Why 432 calculations suffice
 
 For each sink record the oriented cyclic word $w$, a flag $s$ for inversion symmetry and the Laurent polynomial $V(x)$ with $x=\sqrt t$. Inversion gives $(\operatorname{swap}(w),s,V(x^{-1}))$, including cyclic rotation to canonical order. A symmetric sink must agree with its inverse. Count distinct triples, using the lesser of the two triples if inversion is identified.
@@ -73,7 +75,7 @@ The symbol $\#$ denotes connected sum. The [verifier](../../research/chua_extend
 From the repository root with Python 3.12 and assertions enabled, first check the counts from the published data.
 
 ```sh
-python -m pip install -r research/chua_word_prediction/requirements.txt
+python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_extended_knots/test_punctures.py
 python research/chua_extended_knots/punctures.py --summary
