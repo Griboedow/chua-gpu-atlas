@@ -6,13 +6,21 @@ How far can you change the settings of Chua’s circuit and still follow the sam
 
 ## From one orbit to a layer
 
-A **periodic orbit** is a motion that repeats. It attracts if nearby motions settle onto it. Vary the settings within the allowed range and follow the orbit as it changes shape. All the settings and orbits you can reach this way without a jump or loss of attraction form one **layer**.
+A **periodic orbit** is a motion that repeats. It attracts if nearby motions settle onto it.
 
-![Three sheets of circuit settings. An orange dot on the middle sheet selects A04, whose two voltages trace the closed curve on the right.](docs/assets/chua-layer.svg)
+**Which settings can change?** We neglect coil resistance (γ = 0) and vary [four parameters](docs/chua-faq.md#circuit-parameters).
 
-Each **sheet** joins sampled settings from one layer. The orange dot selects [A04](docs/chua-layer-cards.md#a04). The curve shows its two voltages plotted against each other over one period. Several orbits can share the same settings.
+- **α** is the ratio of the two capacitances, C₂/C₁.
+- **β** sets how strongly the second capacitor’s voltage drives the inductor current.
+- **m₀** is the slope of the diode’s current–voltage curve between the two breakpoints. **m₁** is the slope outside them.
 
-Vary just one setting. An interval over which the orbit keeps attracting is a **window**. The drawing does not show its [width](#how-wide-is-a-layer).
+Follow the orbit as you change these parameters within the [atlas range](results/chua-global/CLASSIFICATION.md#1-the-objects). All the settings and orbits you can reach continuously without losing attraction form one **layer**. Several orbits can share the same settings.
+
+![Three sheets in α, m₀ and β at fixed m₁. The orange dot on A04 gives the closed voltage curve in x and y on the right.](docs/assets/chua-layer.svg)
+
+Each **sheet** joins sampled settings from one layer. Here m₁ stays at −5/7. The orange dot marks [A04](docs/chua-layer-cards.md#a04) at α = 9, m₀ = −8/7 and β ≈ 14.3076886074. The curve shows the two capacitor voltages over one period.
+
+Now vary **β alone**, for example by changing only the inductance. The interval over which the orbit keeps attracting is a **window**. [A04’s window](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html?layer=A04&beta=14.3076886074#windows) is about 0.00001249 wide in β. The drawing does not show this width.
 
 ### What stays the same on a layer?
 
@@ -39,7 +47,7 @@ How many different knots can an attracting orbit trace in Chua’s circuit? Even
 
 ## How wide is a layer?
 
-Fix the other controls and vary $\beta$. A single layer can give **overlapping windows** on this line. [E09](results/chua-global-width/README.md) shows why the length of their union can be smaller than the sum of their widths. The [general formula](results/chua-global-width/README.md#a-width-formula-for-any-regular-chart) integrates the change in $\beta$ along each regular branch. For [380 sampled layers](results/chua-global/SCAN.md) a single interval is certified at every admissible control triple.
+Hold $\alpha,m_0,m_1$ fixed at $\gamma=0$ and vary $\beta$. A single layer can give **overlapping windows** on this line. [E09](results/chua-global-width/README.md) shows why the length of their union can be smaller than the sum of their widths. The [general formula](results/chua-global-width/README.md#a-width-formula-for-any-regular-chart) integrates the change in $\beta$ along each regular branch. For [380 sampled layers](results/chua-global/SCAN.md) a single interval is certified at every admissible control triple.
 
 ## Can I design the knot?
 

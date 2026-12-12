@@ -4,7 +4,7 @@
 
 ## The general results
 
-A **layer** collects the circuit settings and repeating orbits you can reach by following one orbit continuously while it stays attracting. [See how one point on a sheet gives one orbit](../README.md#from-one-orbit-to-a-layer).
+Vary the capacitance ratio α, the coupling parameter β and the two diode slopes m₀ and m₁ at zero coil resistance (γ = 0). A **layer** collects the settings and orbits you can reach by following one periodic orbit continuously while it stays attracting. [See how one point on a sheet gives one orbit](../README.md#from-one-orbit-to-a-layer).
 
 | Question | Start here | Go deeper |
 |---|---|---|

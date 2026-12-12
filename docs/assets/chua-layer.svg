@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 298" role="img" aria-labelledby="title description">
 <title id="title">From circuit settings to a periodic orbit</title>
-<desc id="description">Three sampled sheets in alpha, m0 and beta. The marked point on A04 gives the closed voltage curve on the right.</desc>
+<desc id="description">Three sampled sheets in α, m₀ and β with m₁ = −5/7 and γ = 0. At the marked A04 setting the right panel plots y against x for one period.</desc>
 <rect width="760" height="298" rx="14" fill="#f3f7f6"/>
 <g font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#153744">
-<text x="192" y="39" font-weight="700">Circuit settings</text>
-<text x="576" y="39" font-weight="700">One orbit</text>
+<text x="192" y="39" font-weight="700">Settings (α, m₀, β)</text>
+<text x="576" y="39" font-weight="700">One orbit (x, y)</text>
 </g>
 <path d="M180.0,259.8 110.0,243.1 164.0,241.5 234.0,258.1Z" fill="#dde7e7" stroke="#839ca3" stroke-width="1.6" stroke-linejoin="round"/>
 <path d="M234.0,258.1 164.0,241.5 218.0,240.0 288.0,256.5Z" fill="#dde7e7" stroke="#839ca3" stroke-width="1.6" stroke-linejoin="round"/>

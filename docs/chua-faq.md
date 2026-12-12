@@ -109,13 +109,13 @@ The two transverse Floquet multipliers describe how nearby displacements change 
 
 ### What is the difference between a window, a layer and a sheet?
 
-A **layer** consists of the settings and periodic orbits you can reach by following one orbit continuously while it stays attracting. Two different layers can share the same circuit settings.
+In the lossless atlas you can vary [α, β, m₀ and m₁](#circuit-parameters) while γ stays zero. A **layer** consists of the settings and periodic orbits you can reach by following one orbit continuously while it stays attracting. Two different layers can share the same circuit settings.
 
 ![The point marked A04 on the middle sheet gives the repeating voltage curve on the right.](assets/chua-layer.svg)
 
-A **sheet** joins selected settings from a layer. Each dot stands for a whole orbit. The orange dot marks [A04](chua-layer-cards.md#a04).
+A **sheet** joins selected settings from a layer. Here m₁ = −5/7. Each dot gives one value of β for a pair (α, m₀). The orange dot marks [A04](chua-layer-cards.md#a04) at α = 9, m₀ = −8/7 and β ≈ 14.3076886074.
 
-Vary one setting and hold the others fixed. A **window** is an interval over which the orbit stays attracting. One layer can give [several windows](../results/chua-global-width/README.md). To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. The thickness of the drawing has no numerical meaning.
+Hold α, m₀ and m₁ fixed and vary β alone. A **window** is an interval over which the orbit stays attracting. One layer can give [several windows](../results/chua-global-width/README.md). To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. For [A04](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html?layer=A04&beta=14.3076886074#windows) the endpoints are approximately 14.30768316 and 14.30769565. Their difference gives the width in β. The thickness of the drawing has no numerical meaning.
 
 ### How do I tell whether two cycles are on the same layer?
 

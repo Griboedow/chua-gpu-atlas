@@ -12,11 +12,12 @@ function patch(name) {
     if (i < 8 || i > 10 || j < 7 || j > 10) continue;
     const { alpha: a, beta: b } = r;
     const h0 = a * (1 + r.m0), h1 = a * (1 + r.m1);
-    if (!(9 <= a && a <= 9.015 && 14 <= b && b <= 14.7 &&
+    if (!(Math.abs(r.m1 + 5/7) < 1e-14 && 9 <= a && a <= 9.015 && 14 <= b && b <= 14.7 &&
           -1.30 <= h0 && h0 <= -1.27 && 2.57 <= h1 && h1 <= 2.58)) {
       throw new Error('Sample outside the atlas box');
     }
-    if (name === 'A04' && i === 8 && j === 8 && !(Math.abs(marker - b) < 1e-10)) {
+    if (name === 'A04' && i === 8 && j === 8 &&
+        !(a === 9 && Math.abs(r.m0 + 8/7) < 1e-14 && Math.abs(marker - b) < 1e-10)) {
       throw new Error('The marked point must agree with the forecast');
     }
     // Same affine projection of alpha, m0 and beta for all three sheets.
@@ -31,11 +32,11 @@ const orange = '#bd471d';
 const svg = [
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 298" role="img" aria-labelledby="title description">',
   '<title id="title">From circuit settings to a periodic orbit</title>',
-  '<desc id="description">Three sampled sheets in alpha, m0 and beta. The marked point on A04 gives the closed voltage curve on the right.</desc>',
+  '<desc id="description">Three sampled sheets in α, m₀ and β with m₁ = −5/7 and γ = 0. At the marked A04 setting the right panel plots y against x for one period.</desc>',
   '<rect width="760" height="298" rx="14" fill="#f3f7f6"/>',
   '<g font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#153744">',
-  '<text x="192" y="39" font-weight="700">Circuit settings</text>',
-  '<text x="576" y="39" font-weight="700">One orbit</text>', '</g>',
+  '<text x="192" y="39" font-weight="700">Settings (α, m₀, β)</text>',
+  '<text x="576" y="39" font-weight="700">One orbit (x, y)</text>', '</g>',
 ];
 
 function path(points, color, width, fill = 'none', closed = false) {

@@ -248,7 +248,7 @@ def write_gallery(records):
     ids = sorted(r['id'] for r in records)
     intro = '''# Layer, periodic orbit and knot type
 
-Each colored sheet samples a [layer](../README.md#from-one-orbit-to-a-layer). You can follow the same attracting orbit as you change the settings. Each dot on the sheet stands for a whole orbit.
+Each colored sheet samples a [layer](../README.md#from-one-orbit-to-a-layer). The sheet plots α, m₀ and β with m₁ = −5/7 and γ = 0. Each dot stands for a whole orbit.
 
 **Can you tell the knot from the number of peaks?** Compare [A04](#a04) and [A01](#a01). Both have 25 voltage peaks and five upward crossings of x = 0 per period. A04 traces the torus knot T(2,5). A01 traces an unknot.
 
