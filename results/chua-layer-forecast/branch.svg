@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="510" viewBox="0 0 656 510" role="img" aria-labelledby="title desc">
+<title id="title">Fold on the word14_23 multiplier branch</title>
+<desc id="desc">The continuous branch starts at a = 0 and β ≈ 14.5407457. It reaches a local maximum of a ≈ 0.437250851 at β ≈ 14.5546069. The full change, a = 1, remains unresolved. Four verified settings are listed.</desc>
+<rect width="656" height="510" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif" fill="#142f49">
+<text x="22" y="38" text-anchor="start" font-size="29" font-weight="700" fill="#142f49">This branch turns near 43.725%</text>
+<text x="630" y="36" text-anchor="end" font-size="19" font-weight="400" fill="#142f49">word14_23</text>
+<text x="16" y="80" text-anchor="start" font-size="19" font-weight="700" fill="#142f49">Setting β</text>
+<text x="319.74" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#b94c0d">Fold at a ≈ 0.43725085</text>
+<text x="630" y="80" text-anchor="end" font-size="20" font-weight="700" fill="#142f49">Target</text>
+<text x="76" y="396.0" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.540</text>
+<path d="M88 390.0H618" stroke="#d8e1e6" stroke-width="1.3"/>
+<text x="76" y="301.0" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.545</text>
+<path d="M88 295.0H618" stroke="#d8e1e6" stroke-width="1.3"/>
+<text x="76" y="206.0" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.550</text>
+<path d="M88 200.0H618" stroke="#d8e1e6" stroke-width="1.3"/>
+<text x="76" y="111.0" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.555</text>
+<path d="M88 105.0H618" stroke="#d8e1e6" stroke-width="1.3"/>
+<text x="88" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">0</text>
+<path d="M88 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<text x="194" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">0.2</text>
+<path d="M194 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<text x="300" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">0.4</text>
+<path d="M300 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<text x="406" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">0.6</text>
+<path d="M406 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<text x="512" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">0.8</text>
+<path d="M512 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<text x="618" y="417" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">1</text>
+<path d="M618 390v6" stroke="#8fa3b1" stroke-width="1.5"/>
+<path d="M88 105V390H618" stroke="#8fa3b1" stroke-width="1.5" fill="none"/>
+<path d="M319.74 88V390" stroke="#b94c0d" stroke-width="1.8" stroke-dasharray="5 5"/>
+<path d="M618 88V390" stroke="#142f49" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M333.74 112.47h8V153.74h-8M341.74 133.10500000000002L363 160" stroke="#688393" stroke-width="1.8" fill="none"/>
+<path d="M88.0 375.83L88.97 374.92L90.03 373.93L91.18 372.84L92.43 371.66L93.8 370.37L95.29 368.97L96.84 367.51L98.38 366.05L99.93 364.59L101.47 363.13L103.01 361.67L104.56 360.22L106.1 358.76L107.64 357.3L109.17 355.84L110.71 354.38L112.24 352.92L113.78 351.46L115.31 350.0L116.84 348.54L118.37 347.08L119.9 345.62L121.0 344.57L122.2 343.43L123.51 342.18L124.93 340.82L126.02 339.77L127.22 338.62L128.52 337.38L129.94 336.01L131.03 334.96L132.22 333.82L133.52 332.57L134.93 331.21L136.02 330.16L137.21 329.01L138.51 327.77L139.91 326.41L141.0 325.35L142.18 324.21L143.47 322.96L144.88 321.6L145.96 320.55L147.14 319.4L148.43 318.16L149.83 316.8L150.91 315.75L151.6 315.07L152.54 314.16L153.56 313.16L154.67 312.08L155.88 310.9L157.19 309.61L158.23 308.6L159.35 307.5L160.58 306.3L161.91 304.99L162.96 303.96L164.09 302.84L165.33 301.62L166.69 300.3L167.74 299.25L168.9 298.11L170.15 296.87L171.14 295.9L172.21 294.84L173.38 293.68L174.65 292.42L175.65 291.44L176.73 290.36L177.91 289.18L179.2 287.9L180.21 286.9L181.31 285.8L182.51 284.61L183.44 283.67L184.47 282.65L185.58 281.53L186.79 280.32L187.74 279.37L188.77 278.33L189.9 277.2L191.12 275.96L192.08 275.0L193.13 273.94L194.27 272.79L195.51 271.54L196.48 270.55L197.54 269.48L198.69 268.31L199.6 267.39L200.58 266.39L201.65 265.3L202.81 264.12L203.73 263.18L204.72 262.17L205.81 261.06L206.99 259.85L207.91 258.9L208.91 257.87L210.01 256.75L210.87 255.86L211.8 254.9L212.82 253.85L213.93 252.71L214.79 251.81L215.74 250.83L216.77 249.76L217.89 248.6L218.76 247.69L219.72 246.69L220.5 245.88L221.37 244.96L222.32 243.97L223.36 242.89L224.17 242.04L225.05 241.11L226.01 240.1L227.06 239.0L227.88 238.13L228.77 237.19L229.74 236.17L230.8 235.05L231.62 234.17L232.52 233.21L233.5 232.17L234.27 231.35L235.11 230.45L236.02 229.48L237.01 228.42L237.78 227.59L238.63 226.68L239.55 225.69L240.55 224.61L241.33 223.77L242.18 222.85L243.11 221.84L243.84 221.05L244.63 220.19L245.49 219.26L246.42 218.23L247.15 217.43L247.95 216.56L248.82 215.61L249.5 214.86L250.24 214.04L251.04 213.15L251.92 212.19L252.61 211.43L253.35 210.6L254.16 209.7L255.05 208.71L255.74 207.94L256.49 207.1L257.31 206.18L257.95 205.46L258.65 204.68L259.41 203.82L260.23 202.89L260.88 202.16L261.58 201.36L262.35 200.49L263.18 199.54L263.83 198.8L264.54 197.99L265.31 197.1L265.91 196.41L266.56 195.65L267.28 194.83L268.05 193.93L268.2 193.76L268.77 193.11L269.38 192.39L270.05 191.61L270.78 190.76L271.35 190.09L271.96 189.37L272.64 188.57L273.16 187.95L273.74 187.27L274.36 186.53L275.04 185.73L275.57 185.09L276.15 184.4L276.77 183.65L277.45 182.83L277.99 182.19L278.57 181.49L279.2 180.73L279.69 180.13L280.23 179.47L280.81 178.76L281.44 177.99L281.94 177.38L282.48 176.71L283.06 175.99L283.7 175.2L284.2 174.58L284.74 173.91L285.33 173.17L285.79 172.59L286.29 171.97L286.83 171.28L287.42 170.53L287.88 169.95L288.38 169.31L288.93 168.61L289.35 168.06L289.82 167.47L290.32 166.82L290.86 166.11L291.29 165.55L291.75 164.95L292.26 164.28L292.8 163.56L293.23 163.0L293.7 162.38L294.2 161.71L294.59 161.19L295.02 160.61L295.49 159.99L295.99 159.3L296.38 158.77L296.81 158.18L297.27 157.55L297.64 157.05L298.03 156.5L298.46 155.91L298.92 155.26L299.28 154.76L299.68 154.2L300.0 153.74L300.46 153.09L300.82 152.57L301.21 152.01L301.64 151.4L301.97 150.92L302.33 150.39L302.72 149.82L303.14 149.2L303.47 148.71L303.83 148.18L304.22 147.6L304.52 147.14L304.85 146.65L305.2 146.11L305.59 145.52L305.89 145.05L306.21 144.55L306.56 144.0L306.84 143.57L307.13 143.1L307.46 142.59L307.8 142.03L308.08 141.59L308.37 141.11L308.69 140.59L308.94 140.18L309.2 139.73L309.5 139.25L309.81 138.72L310.05 138.3L310.32 137.85L310.61 137.36L310.83 136.97L311.07 136.55L311.33 136.09L311.53 135.73L311.75 135.33L311.99 134.9L312.24 134.43L312.44 134.07L312.66 133.67L312.89 133.23L313.07 132.89L313.27 132.51L313.48 132.11L313.64 131.79L313.82 131.44L314.01 131.06L314.22 130.65L314.38 130.32L314.55 129.97L314.74 129.58L314.94 129.16L315.09 128.83L315.26 128.47L315.44 128.08L315.58 127.78L315.73 127.44L315.89 127.07L316.07 126.68L316.2 126.36L316.35 126.02L316.5 125.65L316.62 125.36L316.75 125.04L316.89 124.7L317.04 124.32L317.15 124.02L317.28 123.7L317.41 123.35L317.51 123.07L317.62 122.77L317.74 122.44L317.86 122.09L317.95 121.8L318.06 121.5L318.16 121.17L318.25 120.9L318.33 120.62L318.43 120.31L318.53 119.97L318.55 119.89L318.62 119.65L318.69 119.38L318.77 119.09L318.85 118.77L318.92 118.52L318.98 118.25L319.05 117.96L319.11 117.72L319.16 117.47L319.22 117.19L319.26 116.98L319.31 116.74L319.36 116.48L319.4 116.2L319.44 115.98L319.48 115.74L319.52 115.48L319.55 115.28L319.57 115.05L319.6 114.81L319.61 114.75L319.64 114.5L319.65 114.31L319.67 114.1L319.69 113.94L319.7 113.76L319.71 113.62L319.72 113.46L319.72 113.34L319.73 113.21L319.73 113.11L319.73 113.03L319.74 112.94L319.74 112.87L319.74 112.8L319.74 112.74L319.74 112.69L319.74 112.65L319.74 112.61L319.74 112.6L319.74 112.58L319.74 112.56L319.74 112.55L319.74 112.54L319.74 112.53L319.74 112.52L319.74 112.51L319.74 112.5L319.74 112.49L319.74 112.48L319.74 112.47" stroke="#00776e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="88.0" cy="375.83" r="6" fill="#00776e"/>
+<text x="104.0" y="382.83" text-anchor="start" font-size="18" font-weight="700" fill="#00776e">Start</text>
+<circle cx="300.0" cy="153.74" r="5" fill="white" stroke="#00776e" stroke-width="3"/>
+<path d="M319.74 112.47m0 -9l9 9 -9 9 -9 -9Z" fill="#b94c0d"/>
+<rect x="363" y="139" width="235" height="235" rx="10" fill="#eef4f7"/>
+<text x="480" y="168" text-anchor="middle" font-size="20" font-weight="700" fill="#142f49">Verified settings</text>
+<text x="378" y="197" text-anchor="start" font-size="18" font-weight="700" fill="#142f49">a</text>
+<text x="583" y="197" text-anchor="end" font-size="18" font-weight="700" fill="#142f49">β (rounded)</text>
+<path d="M378 206H583" stroke="#b6cbd3"/>
+<text x="378" y="231" text-anchor="start" font-size="18" font-weight="400" fill="#142f49">0.40000</text>
+<text x="583" y="231" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.5524345</text>
+<text x="378" y="260" text-anchor="start" font-size="18" font-weight="400" fill="#142f49">0.43500</text>
+<text x="583" y="260" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.5542162</text>
+<text x="378" y="289" text-anchor="start" font-size="18" font-weight="400" fill="#142f49">0.43700</text>
+<text x="583" y="289" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.5544869</text>
+<text x="378" y="318" text-anchor="start" font-size="18" font-weight="400" fill="#142f49">0.43725</text>
+<text x="583" y="318" text-anchor="end" font-size="18" font-weight="400" fill="#142f49">14.5546002</text>
+<path d="M378 332H583" stroke="#b6cbd3"/>
+<text x="378" y="359" text-anchor="start" font-size="18" font-weight="700" fill="#b94c0d">Fold</text>
+<text x="583" y="359" text-anchor="end" font-size="18" font-weight="700" fill="#b94c0d">14.5546069</text>
+<text x="353" y="449" text-anchor="middle" font-size="20" font-weight="700" fill="#142f49">Fraction a of the requested change</text>
+<text x="328" y="491" text-anchor="middle" font-size="19" font-weight="400" fill="#142f49">This fold does not rule out other branches at a = 1.</text>
+</g></svg>

@@ -18,6 +18,8 @@ $a_*$ and none just above it. The periodic orbit at the turning point is
 attracting. The fold concerns the projection of the multiplier constraint
 onto $a$. It gives no global exclusion of other roots on the target slice.
 
+The [path certificate](BRANCH.md) connects this stationary point to the original starting orbit. The [inverse estimate](APPROACH.md) bounds both nearby solutions.
+
 To reproduce, run `python challenge.py seeds > /tmp/challenge.json` after
 building the seed generator. From the same directory run
 

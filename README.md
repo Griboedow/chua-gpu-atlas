@@ -30,13 +30,21 @@ Across the 34 original examples and four extra cases, the order-18 errors are be
 2. **Close the orbit.** Between switches, the equations are linear with a constant forcing term. Follow each arc to its first exit. Match the endpoints, including the last to the first. The times give the period. The joined arcs give the waveform, stability and a space curve whose [knot diagram can be checked](research/chua_layer_atlas/ISOTOPY.md).
 3. **Move the circuit.** Fix a return multiplier to pick a point inside a stability window. At a regular solution, differentiating the matching equations predicts how that point moves. Repeating this over two varying parameters traces a surface. A plotted **layer** shows samples of the family’s stability region.
 
-The rule applies beyond the catalogue. In a [specified parameter box](docs/chua-orbit-bounds.md), a refining search eventually covers each primitive hyperbolic attracting cycle with transverse crossings and simple voltage extrema. There is no known last search level. In a separate test, 48 of 49 forecasts passed both checks at the full displacement. For the remaining case the chosen surface turns. [Four smaller changes](research/chua_layer_atlas/APPROACH.md) give verified predictions. The full displacement remains open.
+The rule applies beyond the catalogue. In a [specified parameter box](docs/chua-orbit-bounds.md), a refining search eventually covers each primitive hyperbolic attracting cycle with transverse crossings and simple voltage extrema. There is no known last search level.
 
 | What can go wrong? | What the equations reveal |
 |---|---|
 | Can two orbits have identical circuit settings, itineraries and peak counts? | [Two attracting cycles with different periods](docs/chua-layer-forecast.md#choosing-a-branch) |
 | Does the peak count label an entire family? | [A maximum disappears while the orbit still attracts](docs/chua-layer-forecast.md#a-peak-count-can-change-inside-a-stable-branch) |
 | Can the forecast stop working before stability is lost? | [Two marked points merge at a fold](research/chua_layer_atlas/APPROACH.md) |
+
+## When the orbit survives but the forecast stops
+
+In a second experiment, 48 of 49 examples passed both interval checks at the full displacement. The last case raised a different question. Can you keep the same return multiplier throughout the change?
+
+**For this starting orbit, only up to 43.725085…% of the requested change.** The curve turns back while the orbit still attracts. All the way to the turn it has 14 peaks and four upward returns. More precision cannot carry that marker to 100% along the prescribed path with the displacement increasing.
+
+[Follow the continuous branch](research/chua_layer_atlas/BRANCH.md) · [Check by a second method](research/chua_layer_atlas/CONTINUATION.md) · [Predict both sides near the fold](research/chua_layer_atlas/APPROACH.md)
 
 ## Reading the atlas
 

@@ -19,7 +19,7 @@ A floating-point Taylor calculation halves the step on failure and tries doublin
 | 0.437 | 14.55448686730540615… | $4.86\times10^{-39}$ |
 | 0.43725 | 14.55460023133610989… | $5.74\times10^{-42}$ |
 
-The [full predictions and independent checks](../../results/chua-layer-forecast/approach.json) give attracting cycles with 14 peaks and four upward returns at all four printed settings. Subtract the full decimal prediction from the stored marker interval to check each bound. These are **four separate partial displacements**. The original target $a=1$ remains unresolved. The checks certify endpoints and leave the intervening connections open.
+The [full predictions and independent checks](../../results/chua-layer-forecast/approach.json) give attracting cycles with 14 peaks and four upward returns at all four printed settings. Subtract the full decimal prediction from the stored marker interval to check each bound. Each is an endpoint check at a partial displacement. A separate [continuation proof](BRANCH.md) places the four exact markers on the branch that starts at $a=0$ and reaches its first maximum near $a=0.43725085$. This branch cannot be followed with increasing $a$ to $a=1$. The argument leaves other branches at the target unrestricted.
 
 ## A local inverse with explicit bounds
 

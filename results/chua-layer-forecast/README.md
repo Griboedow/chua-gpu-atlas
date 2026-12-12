@@ -10,6 +10,7 @@ The starting slice is $(\alpha,m_0,m_1)=(9,-8/7,-5/7)$ with $\gamma=0$. All offs
 |---|---|
 | [accuracy.json](accuracy.json) · [error plot](errors.svg) | 38 forecasts at order 18, polynomial coefficients, interval enclosures, error bounds and two independent checks. |
 | [challenge-accuracy.json](challenge-accuracy.json) | Higher-precision rerun of the 48 successful stress tests. |
+| [branch-path.json](branch-path.json) · [continuation.json](continuation.json) · [figure](branch.svg) | Two [calculations of the continuous branch](../../research/chua_layer_atlas/BRANCH.md) from the starting marker through all four intermediate markers to its turn. |
 | [approach.json](approach.json) · [fold-inverse.json](fold-inverse.json) | Four partial displacements for word14_23 and an explicit local inverse estimate at the fold. |
 | [cards.json](cards.json) | 34 reconstructed and four additional normalized cards, both partners where distinct. The period, full transverse spectrum, mean and continuous voltage range are interval outputs. |
 | [orbits.json](orbits.json) | Numerical samples for the [interactive figures](https://griboedow.github.io/research/chua-gpu-atlas/#explore). For each card divide the three integers by `scale` to obtain $(x,y,z)$. Sample $j$ of $N$ is at $jT/N$ from an upward zero crossing of $x$. The closing point is omitted. Use the separate diagram certificates to check topology. |
@@ -18,7 +19,7 @@ The starting slice is $(\alpha,m_0,m_1)=(9,-8/7,-5/7)$ with $\gamma=0$. All offs
 | [isotopy_normalized.json](isotopy_normalized.json), [shift-knots.json](shift-knots.json) | Independent polygon certificates at the two normalized settings. The hash identifies the integer vertices. Recompute the tests to verify the bounds. |
 | [ambiguity.json](ambiguity.json), [split.json](split.json) | Two solutions with one extended address at a fixed multiplier, then two at one identical circuit setting. The split path and additional event locations are numerical. |
 | [peak_windows.csv](peak_windows.csv) | Numerical continuation of the 115 separate peak-search examples. Decimal output precision does not establish accuracy. |
-| [challenge.json](challenge.json), [peak-event.json](peak-event.json) | Five additional signed words, all 49 base results, the unresolved target and a validated disappearance of a maximum. |
+| [challenge.json](challenge.json), [peak-event.json](peak-event.json) | Five additional signed words, all 49 base results, the original search failure and a validated disappearance of a maximum. |
 
 ## Start with one orbit
 
@@ -68,7 +69,7 @@ The period forecast sums the predicted flight times, doubling the sum for half-p
 | Original cards and four extra examples | 38 of 38 | $<8.15\times10^{-38}$ | $<2.41\times10^{-37}$ |
 | Additional signed itineraries | 48 of 49 | $<1.79\times10^{-34}$ | $<5.05\times10^{-34}$ |
 
-These maxima cover the verified cases only. The unresolved case is word14_23.
+These maxima cover the verified full displacements. In the 49th case, word14_23, the [continuous path check](../../research/chua_layer_atlas/BRANCH.md) proves that the selected multiplier marker cannot reach the requested displacement with the path fraction increasing. The original status in `challenge.json` records the earlier search outcome.
 
 For a fraction $a\in[0,1]$ of the displacement and $n$ equal steps, use segment $i=\min(\lfloor na\rfloor,n-1)$, indexed from zero. Evaluate `beta_coefficients[i]` in ascending powers of $na-i$. The [interactive explorer](https://griboedow.github.io/research/chua-gpu-atlas/#explore) uses this rule. The stored error bound applies only to the full `predicted_beta` at $a=1$. The intermediate curve and numerical samples are for exploration.
 
@@ -106,13 +107,15 @@ python peak_windows.py ../../results/chua-peak-search/peaks.jsonl --jobs 3 --out
 python links.py --all --output /tmp/links.json
 ~~~
 
-To repeat the higher-precision stress test, keep the 48 cases for which the full displacement succeeded in the original experiment. Run the separate [fold calculation](../../research/chua_layer_atlas/APPROACH.md) on the unfiltered data. The four partial successes for word14_23 leave its full displacement open.
+To repeat the higher-precision stress test, keep the 48 cases for which the full displacement succeeded in the original experiment. Run the separate [fold calculation](../../research/chua_layer_atlas/APPROACH.md) on the unfiltered data. The last two calculations check the continuous connection of the four intermediate markers to the starting orbit and the fold.
 
 ~~~sh
 python -c 'import json,sys; json.dump([r for r in json.load(sys.stdin) if r["id"]!="word14_23"],sys.stdout)' </tmp/challenge.json >/tmp/stress-filtered.json
 python accuracy.py /tmp/stress-filtered.json --direction 0.006 -0.00035 0.00027 --jobs 3 >/tmp/challenge-accuracy.json
 python approach.py /tmp/challenge.json >/tmp/approach.json
 python fold_inverse.py /tmp/challenge.json >/tmp/fold-inverse.json
+python branch_path.py /tmp/challenge.json --jobs 4 >/tmp/branch-path.json
+python continuation.py /tmp/challenge.json --jobs 4 >/tmp/continuation.json
 ~~~
 
 Details are in [window continuation](../../research/chua_layer_atlas/WINDOWS.md), [voltage ranks](../../research/chua_layer_atlas/VOLTAGE.md), [polygon isotopy](../../research/chua_layer_atlas/ISOTOPY.md) and [coexisting links](../../research/chua_layer_atlas/LINKS.md). Discovery order, last digits and solver budgets can be platform dependent. The extra examples are a stress test chosen from this project, with no claim of random or statistically independent sampling.
