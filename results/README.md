@@ -1,6 +1,17 @@
 # Recorded evidence
 
-The directories below contain the settings, data, certificates and numerical controls supporting the reports. Recent layer studies are included directly in this repository; the historical release supplies the larger survey arrays. The [research guide](../docs/research-guide.md) connects the studies and explains their different evidence standards.
+## Check a layer forecast
+
+Read the [branch selection and prediction rule](../docs/chua-layer-forecast.md) or [run the checks](chua-layer-forecast/README.md). The [34 illustrated cards](../docs/chua-layer-cards.md) provide a reference set. The forecast tests also change the circuit parameters.
+
+| Question | What to compare |
+|---|---|
+| Can the method recover a known card? | Compare the [original records](chua-layer-cards/cards.json) with the [reconstructions](chua-layer-forecast/cards.json) by ID. The signed voltage range selects the displayed partner. For [A04](../docs/chua-layer-cards.md#a04) this is `sign = -1`, with knot T(2,5). The CSV lists its mirror T(2,−5). |
+| Where does P85 move? | In [forecast.csv](chua-layer-forecast/forecast.csv), compare `predicted_beta` with the independent enclosure `shift_marker`. The predicted decimal 14.324583158582378 also passes a separate attraction check. |
+| Can one itinerary give two periods at the same circuit settings? | [Two attracting cycles](chua-layer-forecast/split.json) share the itinerary, 11 peaks and three upward returns. Their periods round to 28.31877 and 28.33159. |
+| Can a stable orbit lose a peak? | Find `word14_3` in the [additional tests](chua-layer-forecast/challenge.json) and inspect the [local proof](chua-layer-forecast/peak-event.json) of a change from 14 peaks to 13. |
+
+The [research guide](../docs/research-guide.md) explains the evidence for the other studies. The historical release supplies the larger survey arrays.
 
 ## Analytical predictions and tests
 

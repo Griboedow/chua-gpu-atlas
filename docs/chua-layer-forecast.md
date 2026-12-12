@@ -1,4 +1,24 @@
-# Predicting a layer of the Chua atlas
+# Predicting periodic windows and knots in Chua’s circuit
+
+Given a branch of periodic orbits, how does its position in parameter space change when the diode slopes change? The same equations that close the orbit predict the new setting of $\beta$ and the time spent between successive diode switches.
+
+[Try the interactive example](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Run the solver](../results/chua-layer-forecast/README.md) · [Jump to the checks](#what-was-checked)
+
+## From a circuit to a prediction
+
+The diode has three linear regions. Think of one period as a list of short flights separated by switches. Inside each region we know the solution as a function of time. We need to find where each flight starts and how long it lasts so that the flights fit together.
+
+At a fixed circuit setting, this gives a closed curve. To follow the curve as the circuit changes, we can also let $\beta$ move and keep a chosen return multiplier constant. Call this reference point in a window a **marker**. A marker need not be the midpoint of the window. Moving the marker over the circuit parameters gives a local surface, one way to sample a layer.
+
+For example, the [P85 test](../README.md#a-test-with-85-peaks) starts at $(\alpha,m_0,m_1)=(9,-8/7,-5/7)$ with $\gamma=0$. The linear approximation from [the P85 row](../results/chua-layer-forecast/forecast.csv) is
+
+$$
+\Delta\beta\simeq 2.135008\,\Delta\alpha -15.502580\,\Delta m_0-0.027613\,\Delta m_1 .
+$$
+
+These are local derivatives of one marked branch. The general rule below computes the coefficients afresh for any regular root, to higher orders if necessary. The numerical atlas supplies examples for testing this procedure.
+
+## Choosing a branch
 
 **What must be specified?** The circuit and a choice of orbit branch. A branch can be selected by a small box on an outward switching section. In many examples a short discrete address already finds the desired solution. Otherwise the answer must include alternatives. This matters even if one knows the exact circuit parameters.
 
@@ -70,6 +90,12 @@ The [reproduction guide and data](../results/chua-layer-forecast/README.md) sepa
 * On changing $(\alpha,m_0,m_1)$ by $(0.006,-0.00035,0.00027)$, order ten with 32 Cauchy nodes predicted 37 markers in one step and E09 in two. No nonlinear correction at the target was used in the forecasts. Independent interval checks gave a nearby exact marker with $|\Delta\beta|<3.73\times10^{-12}$ and coordinate, duration and $\beta$ errors below $2.45\times10^{-11}$. The printed forecast $\beta$ itself also passed a separate attracting-cycle test for all 38. At both ends of this parameter displacement the two polygon computations agree on the names. These are local results. They do not prove which continuation path connects the endpoints.
 * For each of these 38 examples on each of the two slices, two zeros of a unit-multiplier equation were enclosed. Their assignment as adjacent stability boundaries relies on [numerical continuation](../research/chua_layer_atlas/WINDOWS.md). The separation of the two roots alone cannot certify stability throughout. A high-precision calculation gives numerical widths for all 115 previously published peak-search inputs.
 
+### Higher precision
+
+The linear estimate is useful for understanding sensitivity. For very narrow windows, the error can exceed the separation of the two neutral markers. The [higher-precision solver](../research/chua_layer_atlas/accuracy.py) expands the same matching equations through order 18 using 44 quadrature nodes and 110 decimal digits of working precision. It doubles the number of segments when necessary. The size of the final term is a step selection criterion. The error bound comes from a separate interval test at the destination.
+
+Across [38 tests](../results/chua-layer-forecast/accuracy.json), the full decimal prediction differs from the independent marker by less than $8.15\times10^{-38}$ in $\beta$. The largest bound on any switching coordinate, flight time or $\beta$ is below $2.36\times10^{-37}$. Thirty-five examples used one segment. E11, E13 and E09 used 2, 4 and 32 respectively. Every printed forecast also passed the independent attraction test. These are endpoint results. The [reproduction guide](../results/chua-layer-forecast/README.md#high-precision-forecasts) explains how to check the stored intervals.
+
 ### Interval tests
 
 For a square residual $G$, point center $c$, ideal coordinate radius $r$, parameter box $B$ and frozen approximate inverse $Y$, check
@@ -85,6 +111,8 @@ The preconditioned fixed-point map is a contraction into that cube for each para
 A [second experiment](../results/chua-layer-forecast/challenge.json) used five short signed itineraries and no return charts. Four itineraries came from previously known peak-search examples. The search returned 49 base markers within its finite budget. Each was checked independently. The indices on the words label the source itineraries. Even the full peak count need not be the same for the returned solutions.
 
 On the same displacement as above, 48 of the 49 gave verified attracting cycles at the predicted decimal settings. One required [higher-precision Taylor prediction](../research/chua_layer_atlas/precise.py). The original binary64 prediction for word12_1 missed the marker by only about $1.26\times10^{-12}$, yet failed the stability test. The higher-precision prediction gave an error below $7.82\times10^{-28}$ and passed. The target for word14_23 was unresolved. This case has a certified local obstruction, described below. The stress test also produced $T(3,-8)$ and $T(2,5) \# T(3,-5)$, beyond the types on the original cards.
+
+The [higher-precision rerun](../results/chua-layer-forecast/challenge-accuracy.json) covers all 48 successful displacements, including word12_1. Each passed both interval checks with $|\Delta\beta|<1.79\times10^{-34}$. For word14_23 the [adaptive procedure](../research/chua_layer_atlas/APPROACH.md) gives four verified partial displacements. The full displacement remains unresolved.
 
 The example word14_3 has 14 peaks at the start and 13 at the end. There is also a **local proof of the transition**, independent of how the endpoints are matched. Write $a$ for the fraction of the displacement and $h$ for time within flight 9, indexed from zero. Add $x'(h)=x''(h)=0$ to the marked equations $G(w,a)=0$, keeping $a,h$ free. The [interval calculation](../research/chua_layer_atlas/peak_event.py) encloses an attracting primitive solution at
 
@@ -105,6 +133,8 @@ a_*\simeq 0.43725085136402135,\qquad \beta_*\simeq14.554606941008953,
 $$
 
 Here the asterisk denotes this local extremum only. At the maximum a primitive orbit with 14 peaks still attracts. Near this point there are two nearby normalized solutions just below the maximum, one at the maximum and none just above it. At fraction 0.435 two separate normalized solutions are independently certified at $\beta\simeq14.55421616110$ and $14.55490433948$.
+
+The [local inverse estimate](../research/chua_layer_atlas/APPROACH.md#a-local-inverse-with-explicit-bounds) turns that statement into a prediction. For $0<d=a_*-a\le1.87\times10^{-20}$ there are two solutions in the certified chart, one on either side of $\beta_*$. Each satisfies $\sqrt{d/19300}<|\beta-\beta_*|<\sqrt{d/18700}$. A hundredfold reduction in $d$ reduces both distance bounds tenfold.
 
 For verification, let $Y=(u,a)$, $G(Y,\beta)=0$ and $J=G_Y$. A uniform contraction proves one local graph on a small closed $\beta$ interval. Solve $Jv=-G_\beta$ for its first derivative and $JY''=-D^2G[(v,1),(v,1)]$ for its second derivative. For a matrix polynomial $B_0+B_1h+B_2h^2$, place the three coefficients on the diagonal and two upper block diagonals of a triangular matrix. Multiplication then agrees with truncated polynomial multiplication through degree two, so exponentiating gives the first three Taylor coefficients of the exponential. This supplies the directional derivatives. The second derivative of $a$ is strictly negative throughout, while separate endpoint inclusions inside the original graph box give opposite signs of the first derivative. See the `fold` record in [challenge.json](../results/chua-layer-forecast/challenge.json).
 

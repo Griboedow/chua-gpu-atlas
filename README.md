@@ -1,12 +1,48 @@
-# Chua GPU Atlas
+# Predicting periodic orbits in Chua’s circuit
 
-This atlas maps periodic windows in Chua’s circuit. It follows individual periodic orbits as circuit parameters change and identifies settings where different attractors coexist. GPU scans locate candidate windows, numerical continuation traces the orbits, and interval calculations certify selected results.
+How do you keep a periodic orbit when Chua’s circuit changes? Choose a branch and predict the new setting of β, the period, the voltage trace and the knot type.
 
-[Browse the 34 illustrated families](docs/chua-layer-cards.md) · [Find a research report](docs/README.md) · [Run a CPU example](#reproducibility)
+[Explore an orbit and change the circuit](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Read the derivation](docs/chua-layer-forecast.md) · [Reproduce a forecast](#reproducibility)
+
+## A test with 85 peaks
+
+Start with a circuit whose voltage repeats every 85 peaks. Change $\alpha$ by $+0.006$ and the two diode slopes $m_0,m_1$ by $-0.00035,+0.00027$. Where should you set $\beta$ to recover the same return multiplier? A multiplier measures how a small disturbance changes when the orbit returns.
+
+| P85 | Dimensionless $\beta$ |
+|---|---:|
+| Starting setting on the classical transect | 14.306355853111488 |
+| First-order estimate | 14.324584348841727 |
+| Tenth-order prediction | 14.324583158582378 |
+| Order 18 at higher precision, first digits | **14.32458315858230097749270188540273779556…** |
+| Independently enclosed target, first digits | 14.32458315858230097749270188540273779556… |
+
+The first estimate misses by about 0.00000119. That sounds small until you see the two nearby neutral orbits, about $5.95\times10^{-10}$ apart in $\beta$. The tenth-order forecast misses by less than $7.71\times10^{-14}$. At order 18 the error of the [full decimal forecast](results/chua-layer-forecast/accuracy.json) is **below $3.70\times10^{-40}$**. A separate interval calculation at that setting verifies attraction, 85 maxima and 17 upward crossings of zero per period.
+
+Across the 34 original examples and four extra cases, the order-18 errors are below $8.15\times10^{-38}$ in $\beta$ and $2.41\times10^{-37}$ in the period at the marker. We compute the predictions before solving at the destination to measure the error. The bounds apply to the dimensionless equations at the specified endpoints. Real circuit components have their own tolerances.
+
+![Absolute beta errors in 38 Chua forecasts. The upper bounds at orders 10 and 18 lie below the linear errors for all 38 examples.](results/chua-layer-forecast/errors.svg)
+
+[Check the numbers](results/chua-layer-forecast/README.md#high-precision-forecasts) · [Explore P85](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=P85&shift=100#explore) · [See the case that turns back](research/chua_layer_atlas/APPROACH.md)
+
+## How one orbit gives a layer
+
+1. **Choose a motion.** Select a small region where the trajectory crosses a diode threshold outwards. A sequence of visits to the outer regions often finds a candidate. Even the circuit parameters and peak count together can leave several choices.
+2. **Close the orbit.** Between switches, the equations are linear with a constant forcing term. Follow each arc to its first exit. Match the endpoints, including the last to the first. The times give the period. The joined arcs give the waveform, stability and a space curve whose [knot diagram can be checked](research/chua_layer_atlas/ISOTOPY.md).
+3. **Move the circuit.** Fix a return multiplier to pick a point inside a stability window. At a regular solution, differentiating the matching equations predicts how that point moves. Repeating this over two varying parameters traces a surface. A plotted **layer** shows samples of the family’s stability region.
+
+The rule applies beyond the catalogue. In a [specified parameter box](docs/chua-orbit-bounds.md), a refining search eventually covers each primitive hyperbolic attracting cycle with transverse crossings and simple voltage extrema. There is no known last search level. In a separate test, 48 of 49 forecasts passed both checks at the full displacement. For the remaining case the chosen surface turns. [Four smaller changes](research/chua_layer_atlas/APPROACH.md) give verified predictions. The full displacement remains open.
+
+| What can go wrong? | What the equations reveal |
+|---|---|
+| Can two orbits have identical circuit settings, itineraries and peak counts? | [Two attracting cycles with different periods](docs/chua-layer-forecast.md#choosing-a-branch) |
+| Does the peak count label an entire family? | [A maximum disappears while the orbit still attracts](docs/chua-layer-forecast.md#a-peak-count-can-change-inside-a-stable-branch) |
+| Can the forecast stop working before stability is lost? | [Two marked points merge at a fold](research/chua_layer_atlas/APPROACH.md) |
 
 ## Reading the atlas
 
-Each card pairs a family’s sampled stability region (its **layer**) with a reference orbit and one period of capacitor voltage. The 34 reference orbits use different parameter settings. A04 and A01 both have 25 voltage peaks per period. Numerical knot analysis identifies A04 as a $(2,5)$ torus knot and A01 as an unknot. [Compare their orbit diagrams](docs/chua-knot-atlas.md)
+The numerical **Chua GPU Atlas** is one application. All [34 illustrated reference orbits](docs/chua-layer-cards.md) can be reconstructed from discrete data extracted from the original study. Each has its own setting of $\beta$. The figures show 32 sampled surfaces and two later examples with sparse coverage. [How the meshes were made](docs/chua-refined-atlas.md)
+
+Try comparing [A04](docs/chua-layer-cards.md#a04) and [A01](docs/chua-layer-cards.md#a01). Count 25 voltage peaks on each, then follow the strands. A04’s displayed orbit is a $(2,5)$ torus knot. A01 is an unknot. [How knot type follows from voltage measurements](research/chua_layer_atlas/VOLTAGE.md)
 
 ![A04 family card showing its sampled stability region, periodic orbit, 25-peak voltage trace and knot diagram](docs/assets/chua-layer-cards/A04.png)
 
@@ -43,16 +79,20 @@ The circuit reports also compare measured and predicted periods, test component 
 
 ## Reproducibility
 
-From the repository root, install the CPU dependencies and check a point on the convergence boundary.
+Run the P85 test from the repository root on Linux with Python 3.12 and a C++17 compiler. The final command predicts from the starting orbit, then independently tests the printed setting and locates the exact multiplier target.
 
 ```bash
-python -m pip install -r requirements-certificate.txt
-python research/chua_global_relaxation.py --classify 9 25 0
+cd research/chua_layer_atlas
+export OPENBLAS_NUM_THREADS=1
+python -m pip install -r ../chua_word_prediction/requirements.txt
+g++ -std=c++17 -O3 -fPIC -shared ../chua_peak_search/count.cpp -o ../chua_peak_search/count.so
+python seeds.py >/tmp/roots.json
+python accuracy.py /tmp/roots.json --id P85 --direction 0.006 -0.00035 0.00027
 ```
 
-At $(\alpha,\beta,\gamma)=(9,25,0)$ the command returns an inner diode slope $m_0=-5/9$ and a squared angular frequency $\omega^2=20$. With that slope the circuit admits an exact sinusoidal orbit.
+Look for `peaks = 85`, `returns = 17` and `beta_error_upper` near $3.69\times10^{-40}$. To test a different displacement, change the three numbers after `--direction`. Remove `--id P85` to test all 38 orbits. A failed check leaves the requested accuracy unresolved.
 
-To replay the 24 voltage starts, run `python research/observed_saddle_validate.py --figure`. It writes the exit counts and figure to `outputs/chua-saddle-residence/`. [Other CPU calculations](research/README.md) · [Recorded data](results/README.md) · [Run the FP64 OpenCL survey](docs/methods.md)
+[Start from a point on a section](results/chua-layer-forecast/README.md#start-with-one-orbit) · [Compute the knot and all card fields](results/chua-layer-forecast/README.md#reproduce-the-comparison) · [All reports](docs/README.md) · [Other CPU calculations](research/README.md) · [Recorded data](results/README.md) · [OpenCL survey](docs/methods.md)
 
 ## Background
 

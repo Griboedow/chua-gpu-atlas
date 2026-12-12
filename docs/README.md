@@ -1,4 +1,17 @@
-# Research reports
+# Chua’s circuit · Research reports
+
+## Predict a periodic orbit
+
+Start with a branch, predict how its orbit moves when the circuit changes, then check the calculation. The numerical atlas illustrates the method on 34 reference orbits.
+
+| I want to… | Start here |
+|---|---|
+| See what a prediction looks like | [Change the circuit in the browser](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [An 85-peak test](../README.md#a-test-with-85-peaks) |
+| Calculate a new example | [From a trial crossing](../results/chua-layer-forecast/README.md#start-with-one-orbit) · [From an integer itinerary](../results/chua-layer-forecast/README.md#start-with-integer-input-only) |
+| Follow the proof | [Branch selection and Taylor prediction](chua-layer-forecast.md) · [Bounds in terms of peak count](chua-orbit-bounds.md) · [Coverage and finite counts](chua-finite-census.md) |
+| Identify a knot | [Voltage crossings](../research/chua_layer_atlas/VOLTAGE.md) · [Certified diagram of an orbit](../research/chua_layer_atlas/ISOTOPY.md) · [Several orbits together](../research/chua_layer_atlas/LINKS.md) |
+| Check the evidence | [Predictions and errors](../results/chua-layer-forecast/README.md) · [When a target disappears](../research/chua_layer_atlas/FOLD.md) · [How to interpret window widths](../research/chua_layer_atlas/WINDOWS.md) |
+| Compare the original examples | [34 illustrated cards](chua-layer-cards.md) · [Numerical atlas](chua-refined-atlas.md) · [Orbit gallery](chua-family-gallery.md) |
 
 ## Analytical predictions
 
@@ -21,10 +34,8 @@
 
 ## Periodic windows and parameter space
 
-- [Predicting a layer and selecting a branch](chua-layer-forecast.md) · [Bounds from the peak count](chua-orbit-bounds.md) · [Finite census and coverage](chua-finite-census.md).
 - [Predicting knots and peak counts from a word](chua-word-prediction.md) · [Verified parameters by peak count](../results/chua-peak-search/README.md).
 - [Local passage times outside three periodic windows](chua-fold-passage.md) · [Recovering the state from one voltage channel](chua-voltage-reconstruction.md).
-- [Atlas and family catalogue](chua-refined-atlas.md), [34 illustrated family cards](chua-layer-cards.md), [orbit and waveform gallery](chua-family-gallery.md).
 - [Branch bifurcations](chua-layer-bifurcations.md), [early census](chua-layer-census.md), [overlapping families](chua-overlap-geometry.md).
 - [Thin-window forecasts](chua-layer-prediction.md), [return geometry](chua-return-geometry.md), [comparison across three families](chua-return-families.md), [nested returns](chua-nested-returns.md).
 - Diode slopes: [plane](chua-slope-plane.md), [sampled volumes](chua-slope-volumes.md), [continued families](chua-slope-families.md), [refined sheets and contacts](chua-slope-refinement.md).

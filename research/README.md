@@ -1,5 +1,21 @@
 # Research programs
 
+## Predict a periodic orbit
+
+The [layer forecast](../docs/chua-layer-forecast.md) starts with a circuit and a choice of orbit branch. Try one four-peak cycle on the outward section x = 1. Run from the repository root on Linux with Python 3.12 and assertions enabled.
+
+```sh
+python -m pip install -r research/chua_word_prediction/requirements.txt
+python research/chua_layer_atlas/section.py 4 14.227785 0.044048 -0.153682 --level 26 >/tmp/hit.json
+python research/chua_layer_atlas/card.py /tmp/hit.json --samples 96 --pd >/tmp/orbit.json
+```
+
+[section.py](chua_layer_atlas/section.py) takes the peak count, β and a trial pair (y, z). [card.py](chua_layer_atlas/card.py) checks the orbit and returns the period, transverse spectral radius, waveform and knot diagram. In this example look for a period of about 9.56544, four peaks, one upward crossing of x = 0 and an unknot.
+
+To move the circuit, [atlas.py](chua_layer_atlas/atlas.py) predicts the new orbit on the chosen branch. The [reproduction guide](../results/chua-layer-forecast/README.md) shows how to reconstruct the [34 gallery examples](../docs/chua-layer-cards.md) from integer inputs, predict the effect of a parameter change and check the forecasts independently.
+
+## Other research programs
+
 Run programs from the repository root. The [research guide](../docs/research-guide.md) connects their scientific questions to reports and datasets.
 
 | Reproduce | Program |
@@ -44,7 +60,7 @@ The [extension programs](../results/chua-followup/extended-studies.md) add a pla
 
 `reconstruct_chua_knot_orbits.py` refines the reference roots and samples aligned affine flights. `chua_knot_diagrams.py` extracts planar diagrams, computes Alexander polynomials by two methods and identifies selected standard summands. `analyze_chua_knots.py`, `check_chua_knot_sampling.py` and `review_chua_knots.py` record and replay the numerical controls; `plot_chua_knots.py` produces the figures and offline viewer. [Report](../docs/chua-knot-atlas.md) · [Commands and data](../results/chua-knot-atlas/README.md).
 
-`render_chua_layer_cards.py` joins the published mesh, reference motion and knot data into 34 static cards and the slow README animation. It checks the reference counts and data associations before rendering. [Fields and cards](../docs/chua-layer-cards.md) · [Reproduction](../results/chua-layer-cards/README.md).
+`render_chua_layer_cards.py` joins the published mesh, reference motion and knot data into 34 static cards and the [gallery animation](../docs/chua-layer-cards.md). It checks the reference counts and data associations before rendering. [Fields and cards](../docs/chua-layer-cards.md) · [Reproduction](../results/chua-layer-cards/README.md).
 
 `encode_chua_layer_media.py` encodes the existing cards as lossless animated WebP and, with `--video`, an H.264 MP4 for pause and seeking. It verifies every WebP frame against its source PNG and decodes the complete video stream; the numerical records are unchanged.
 

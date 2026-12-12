@@ -1,5 +1,7 @@
 # Combined layer cards
 
+To calculate an orbit, start with the [layer forecast](../../docs/chua-layer-forecast.md). The [reproduction guide](../chua-layer-forecast/README.md) compares the 34 illustrated examples with independently reconstructed orbits and tests predictions after a parameter change. This page explains how to reproduce the illustrations.
+
 The [lossless WebP animation](../../docs/assets/chua-layer-cards.webp) and [34 static cards](../../docs/chua-layer-cards.md) associate the published parameter samples with reference motions and numerical knot types. The [video page](../../docs/chua-layer-cards.md#video) provides pause and seeking in an embedded GitHub player. This is a presentation of existing results, with no new orbit or mesh calculation.
 
 ## Contents and sources
@@ -47,4 +49,4 @@ python research/render_chua_layer_cards.py --preview overview A04 E06 S01 P85
 
 This writes only the selected PNGs. Run both reproduction commands to synchronize all media after a layout change. The original mesh data, trajectories and knot diagrams are unchanged.
 
-The [reading guide](../../docs/chua-layer-cards.md#reading-a-card) defines the catalogue groups, section, symmetry and knot interpretation. The [manifest](../chua-layer-atlas/manifest.json) covers the producer, data associations and figures. Knot topology of the ODE orbits remains numerical; this presentation adds no interval isotopy certificate.
+The [reading guide](../../docs/chua-layer-cards.md#reading-a-card) defines the catalogue groups, section, symmetry and knot interpretation. The [manifest](../chua-layer-atlas/manifest.json) covers the producer, data associations and figures. The original images retain the numerical knot labels. The later [interval certificates](../chua-layer-forecast/isotopy_normalized.json) establish ambient isotopy between reconstructed orbits and integer polygons. Separate diagram software identifies the knot names.

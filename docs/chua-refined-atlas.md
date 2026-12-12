@@ -1,10 +1,14 @@
 # Continuation and classification of periodic-orbit families
 
+**How do these surfaces relate to a prediction?** The [general method](chua-layer-forecast.md) selects an orbit branch and solves for β at a chosen return multiplier. Repeating this calculation at neighboring parameter values gives samples of a surface. This report describes the original numerical meshes. A point on a mesh represents one periodic motion within a stability window.
+
+[Explore the 34 reference cards](chua-layer-cards.md) · [Reconstruct a card and test a parameter change](../results/chua-layer-forecast/README.md) · [Check the mesh convention for P65](../results/chua-layer-atlas/readme-layer-view/README.md)
+
 ## Abstract
 
 Periodic-orbit continuation identifies 32 families intersecting the original three-parameter atlas box. Nineteen have representatives on the central transect; thirteen enter the box away from that transect. The calculation resolves a period-adding sequence through 65 maxima per full cycle and independently checks four coexisting attracting cycles at one parameter point. Catalogue entries are assigned by the normalization and branch-matching convention stated below. They do not provide an exhaustive count or a classification of global connected components.
 
-The grids and animations in this report describe the 32-family dataset. The [prediction study](chua-layer-prediction.md) adds 75- and 85-peak reference cycles, bringing the [registry](../results/chua-layer-prediction/extended-family-registry.json) to 34 identities without meshing the additions. The [interval certificate](chua-infinity-certificate.md) addresses an infinite sequence of attracting windows on the classical transect.
+The original grids cover 32 families. The [prediction study](chua-layer-prediction.md) adds 75- and 85-peak reference cycles, bringing the [registry](../results/chua-layer-prediction/extended-family-registry.json) to 34 identities without meshing the additions. The [interval certificate](chua-infinity-certificate.md) addresses an infinite sequence of attracting windows on the classical transect.
 
 ![Family representatives and local catalogue counts](assets/chua-refined-atlas.png)
 
@@ -18,7 +22,7 @@ The original layer view uses a **17 by 17 candidate mesh in (alpha, m0)** around
 
 [Watch the video with pause and seeking](chua-layer-cards.md#video). The embedded WebP preserves the source pixels and timing, but an animated image has no native playback timeline.
 
-The new animation joins these meshes to the 34 reference motions in the [knot atlas](chua-knot-atlas.md). The left panels show a family's representative surface and its alpha=9 slice; the right panels show the reference orbit, a standard embedding of its numerical knot type, a full-period signal and the measured characteristics. P75 and P85 have three continuation points each on this section, with incomplete coverage labelled explicitly. The [static cards and field definitions](chua-layer-cards.md) allow direct selection; the [original 32-family geometry animation](assets/chua-readme-layers.gif) is retained.
+The card animation joins these meshes to the 34 reference motions in the [knot atlas](chua-knot-atlas.md). The left panels show a family's representative surface and its alpha=9 slice; the right panels show the reference orbit, a standard embedding of its numerical knot type, a full-period signal and the measured characteristics. P75 and P85 have three continuation points each on this section, with incomplete coverage labelled explicitly. The [static cards and field definitions](chua-layer-cards.md) allow direct selection; the [original 32-family geometry animation](assets/chua-readme-layers.gif) is retained.
 
 The camera and parameter axes stay fixed. Reference characteristics describe the printed reference parameters, not every point of the highlighted surface; reference beta may lie outside this display box. Facets interpolate neighboring checked vertices only to guide the eye. They neither certify attraction between vertices nor depict a physical window thickness. Nearby sheets can remain visually coincident at this scale, even with denser sampling.
 

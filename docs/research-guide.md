@@ -1,14 +1,16 @@
 # Study outline and verification scope
 
-The central question is how the periodic layers of the Chua atlas are organized: which motions they represent, how they appear and overlap, and whether a finite catalogue can exhaust them.
+**Given a circuit and an orbit branch, what can we predict?** The [layer forecast](chua-layer-forecast.md) joins successive flights between diode switches to recover a periodic orbit. Its period, stability, waveform and knot diagram follow from those flights. On a regular branch the same equations predict how the orbit moves when the circuit changes.
+
+1. [Run one example](../results/chua-layer-forecast/README.md#start-with-one-orbit) from a trial point on a switching section.
+2. [Compare the 34 illustrated cards](chua-layer-cards.md) with the [reconstructed orbits](../results/chua-layer-forecast/cards.json). The [numerical atlas](chua-refined-atlas.md) shows the original sampling of these families.
+3. [Reproduce the forecasts](../results/chua-layer-forecast/README.md#reproduce-the-comparison) at new parameter settings. For the limits of the method, see [coverage and its hypotheses](chua-layer-forecast.md#coverage-theorem-and-its-limits).
 
 The [analytical reports](README.md#analytical-predictions) derive a diode-independent convergence criterion, branch-specific mean voltages, Fourier harmonics and a finite-rate fold correction.
 
 The [positive-loss circuit studies](README.md#hidden-attractors-and-circuit-experiments) use published component and model settings to test startup voltages, saddle residence and simultaneous hidden cycles.
 
-The investigation proceeds from sampled parameter maps to continued periodic orbits, forecasts tested against new searches, and an interval proof of one organizing homoclinic tangency. These stages support different kinds of claims.
-
-For the current prediction, excitation and hidden-coexistence results, start with the [claim-by-claim review guide](chua-review-guide.md). It states how each result can be used, what would invalidate it and how to repeat the checks without modifying the published evidence.
+The [claim-by-claim review guide](chua-review-guide.md) covers the earlier thin-window forecasts, excitation and hidden coexistence. It explains how to repeat the checks without modifying the published evidence.
 
 The [terminology guide](terminology.md) distinguishes periodic orbits, their stability regions, plotted sheets and catalogue entries.
 
@@ -16,6 +18,8 @@ The [terminology guide](terminology.md) distinguishes periodic orbits, their sta
 
 | Stage | Question and result | Report | Evidence |
 |---|---|---|---|
+| Predict a layer | All 34 reference cards are recovered. On a displaced parameter slice all 38 tested forecasts give attracting cycles at the printed β values. | [Prediction rule](chua-layer-forecast.md) | [Predictions and independent checks](../results/chua-layer-forecast/README.md) |
+| Test whether an itinerary selects a branch | Two attracting cycles at identical parameters share the signed itinerary, entry ranks and peak count but have different periods. | [Branch selection](chua-layer-forecast.md) | [Interval separation](../results/chua-layer-forecast/split.json) |
 | Test joint topology at one parameter point | Four coexisting attracting cycles have unlinked pairs, triples and full configuration at all tested numerical resolutions | [Joint-link experiment](chua-linked-attractors.md) | [105 diagrams, Borromean controls and independent checks](../results/chua-linked-attractors/README.md) |
 | Find linked attracting pairs in other coexistence regions | Three pairs have non-split numerical diagrams. For S02/S08 an interval calculation also connects the exact pair to its diagram. | [Linked-pair search](chua-link-search.md) · [S02/S08 proof](chua-link-certificate.md) | [Diagrams and orbit certificates](../results/chua-link-search/README.md) · [Isotopy checks](../results/chua-link-certificate/certificate.json) |
 | Test an additional level of return organization | Two 35-peak families organize six new 105/175/245-peak cycles; widths and periods pass, four locations miss | [Nested returns](chua-nested-returns.md) | [Forecasts, branch connections, negative controls and audits](../results/chua-nested-returns/README.md) |
@@ -63,7 +67,7 @@ A family can have multiple attracting descendants at the same parameters, partic
 | Theorem consequence | Verified hypotheses plus the established sink-cascade theorem | Exact widths and peak labels for every uncomputed member |
 | Partial formal proof | Lean checks the general boundary-sign implication, rational guards and three storage-algebra implications | The Chua numerical implementation, invariant-manifold construction, full global-convergence argument or infinite coexistence |
 
-The 85-peak forecast miss, failed whole-period multiplier checks and two rejected tangency boxes are retained. The independent checks and the interval proof are distinct forms of evidence.
+The earlier [85-peak forecast miss](chua-layer-prediction.md), failed whole-period multiplier checks and two rejected tangency boxes are retained. The independent checks and the interval proof are distinct forms of evidence.
 
 ## Broader surveys and scaling
 
