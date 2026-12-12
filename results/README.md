@@ -12,6 +12,8 @@
 
 | Start with | Use |
 |---|---|
+| One word, many knots | [Exponential growth](chua-growth/EXPONENTIAL.md) · [Decode the strands](chua-growth/MARKER.md) · [Accumulation in β](chua-growth/LIMITS.md) |
+| The scope of prediction | [Knot restrictions](chua-knot-range/README.md) · [Counting with a margin](chua-effective/README.md) · [Unrestricted bounds](chua-growth/UPPER.md) · [Computable coexistence](chua-computable/README.md) |
 | A torus knot or genus | [Choose a knot](chua-torus/README.md) · [Stability width](chua-torus-width/README.md) · [Initial states](chua-torus-windows/README.md) · [Infinitely many at one setting](chua-torus-coexistence/README.md) |
 | A knot diagram | [Finite census](chua-peak-knots/README.md) · [Predict the child from the parent](chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
 | Two orbit records | [Compare layers](chua-global/README.md) · [Global classification](chua-global/CLASSIFICATION.md) · [Asymmetric partners](chua-partner/README.md) · [Symmetric sheets](chua-symmetric/README.md) · [Proof of infinity](chua-infinite-components/README.md) |

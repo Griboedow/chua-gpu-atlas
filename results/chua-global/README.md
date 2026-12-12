@@ -27,6 +27,8 @@ Off the classical scan the moving levels are $x=\pm(1-h_0/h_1)$. A path leaving 
 
 ## How many layers are there?
 
+**Growth with the crossing count.** The [exponential bounds](../chua-growth/EXPONENTIAL.md) give the order of growth at any fixed positive Schur margin below one. Even a single word can support exponentially many different knots. The simpler linear estimate below counts a particular sequence.
+
 **Countably infinitely many.** [The proof](../chua-infinite-components/README.md) gives infinitely many even after identifying inverse partners. At suitable settings infinitely many distinct layers occur together. Each fixed $J$ contributes only finitely many layers. The original catalogue is a sample.
 
 There is an explicit prediction for a sequence near $\beta_*\approx14.30635909996146$ with $\alpha=9$, $m_0=-8/7$, $m_1=-5/7$. For every integer $N\ge27$ there are two inverse partners with $N$ upward zero crossings, $5N$ peaks and $J=4N$. For odd $N\ge55$ there is also a symmetric orbit at other settings. Their cyclic order is $(LLRR)^N$. [All $8N$ switches and the absence of grazings](ITINERARY.md) follow from this word across each entire layer. Even these matching lists and counts leave room for an exponentially large difference in widths.

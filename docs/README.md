@@ -10,6 +10,8 @@ Start with [the equations](chua-faq.md#circuit-parameters) or [a four-peak orbit
 
 | Start with | Use |
 |---|---|
+| One word, many knots | [Exponential growth](../results/chua-growth/EXPONENTIAL.md) · [Decode the strands](../results/chua-growth/MARKER.md) · [Accumulation in β](../results/chua-growth/LIMITS.md) |
+| The scope of prediction | [Knot restrictions](../results/chua-knot-range/README.md) · [Counting with a margin](../results/chua-effective/README.md) · [Unrestricted bounds](../results/chua-growth/UPPER.md) · [Computable coexistence](../results/chua-computable/README.md) |
 | A torus knot or genus | [Choose a knot](../results/chua-torus/README.md) · [Stability width](../results/chua-torus-width/README.md) · [Initial states](../results/chua-torus-windows/README.md) · [Infinitely many at one setting](../results/chua-torus-coexistence/README.md) |
 | A knot diagram | [Finite census](../results/chua-peak-knots/README.md) · [Predict the child from the parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
 | Two orbit records | [Compare layers](../results/chua-global/README.md) · [Global classification](../results/chua-global/CLASSIFICATION.md) · [Asymmetric partners](../results/chua-partner/README.md) · [Symmetric sheets](../results/chua-symmetric/README.md) · [Proof of infinity](../results/chua-infinite-components/README.md) |

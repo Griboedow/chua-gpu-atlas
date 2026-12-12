@@ -1,0 +1,15 @@
+{
+  "N": 201,
+  "torus": [
+    100,
+    -201
+  ],
+  "peaks": 1005,
+  "radius_limit": "1/10",
+  "width": "[3.266031111e-99 +/- 4.96e-103]",
+  "setting": {
+    "beta": "14.307915571706431248476534953741501557411938721786026082868992380766343235646509917500798341697268089963188994742441939477975777229166218066272031870067848284877293513803384859824634991323108130981479737082371231825834089053091932709474495",
+    "beta_radius": "1.627919825e-99"
+  },
+  "note": "Classical line. The selected continued cycle and its mirror have both transverse multipliers within the radius limit. Initial states at other beta values have no automatic guarantee here."
+}

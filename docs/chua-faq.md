@@ -10,6 +10,7 @@ How do you get a double scroll, find a periodic orbit or tell which knot it form
 | [Running a simulation](#running-a-simulation) | Double scroll, zero start, chaos and coexisting attractors |
 | [Periodic orbits and layers](#periodic-orbits-and-layers) | Period, peaks, returns, symmetry, stability and window width |
 | [Knots and links](#knots-and-links) | Comparing shapes and reconstructing a curve from voltage |
+| [Growth and limits](#growth-and-limits) | Exponential counts, tuning, coexistence and open questions |
 | [Predictions and evidence](#predictions-and-evidence) | Choosing a branch, checking a forecast and understanding its limits |
 
 ## Circuit parameters
@@ -167,6 +168,29 @@ For a periodic signal with the correct period and known parameters, use either a
 ### Can two attracting orbits be linked?
 
 Yes. At one shared circuit setting the [S02 and S08 cycles](chua-link-certificate.md) cannot be separated by a sphere, even though their linking number is zero.
+
+## Growth and limits
+
+### If I know the number and order of all outward crossings, can I predict the knot?
+
+No. In one family of words, the [number of possible attracting knots grows exponentially](../results/chua-growth/EXPONENTIAL.md) with the word length. Even adding the number of peaks, the number of switches and the winding around the same type of companion knot leaves this ambiguity. The full voltage trace contains more information.
+
+### Can arbitrarily fine tuning still reveal different knots?
+
+Yes. Near a particular tangency there is a [set of dimension one](../results/chua-growth/LIMITS.md) around each point of which every interval contains exponentially many choices as the crossing budget increases. This says nothing about the proportion of settings you will hit by sampling uniformly.
+
+### Can I leave the knobs alone and get infinitely many attracting knots?
+
+[Yes, mathematically](../results/chua-computable/README.md). A nested construction specifies one such computable number. At that setting different initial conditions select different attracting cycles. Truncating the number can lose cycles. For a finite experiment see [four coexisting cycles](../results/chua-quartet/README.md).
+
+### Can every knot occur?
+
+This is open for the box as a whole. [Peak counts restrict braid index, genus and crossing number](../results/chua-knot-range/README.md), and central symmetry rules out some knots entirely on that branch. Arbitrarily high complexity does not settle universality.
+
+### When does a search know it is finished?
+
+At a [positive attraction margin](../results/chua-effective/README.md), a finite cover reaches every qualifying global layer. Counting distinct components is a further step. With no margin, [the number at each fixed outward count is finite](../results/chua-growth/UPPER.md), but [an unconditional stopping rule](../results/chua-stopping/DECISION.md) for all counts is still missing.
+
 
 ## Predictions and evidence
 

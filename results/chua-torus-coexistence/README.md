@@ -12,6 +12,8 @@ In **every** neighborhood of $\beta_*$ the set of $\beta$ with the above propert
 
 [Contact certificate](../chua-torus-saddle/certificate.json) · [Knot and twist certificate](core.json) · [How to confine the sinks](LOCALIZATION.md) · [Satellite companions](SATELLITES.md) · [Diagram estimates](../chua-torus-twist/README.md) · [Verification code](../../research/chua_torus_coexistence/core.py)
 
+[A nested construction](../chua-computable/README.md) also gives a computable parameter with infinitely many such knots. For exponential growth with retuning in any small interval around a set of dimension one, see [accumulation of windows](../chua-growth/LIMITS.md).
+
 ## What survives a change of controls?
 
 For **every finite $m$**, arbitrarily close to $\beta_*$ there is an **open interval** of settings supporting at least $m$ attracting knots with pairwise distinct genera and nonzero mutual linking. In particular a finite decimal setting exists for any prescribed finite count. One can choose a separate open set of initial conditions for each knot. All these conclusions persist on some common relative neighborhood in the four controls.

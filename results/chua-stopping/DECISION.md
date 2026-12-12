@@ -10,6 +10,8 @@ Fix the outward count $j$ in the [global classification](../chua-global/CLASSIFI
 
 The last two rows are mathematical algorithms. The repository has no full-box implementation of either search. No rank or transcendence hypothesis is needed for the small-count result.
 
+For an unconditional [finite cover at a positive Schur margin](../chua-effective/README.md) or an explicit [upper bound even without a margin](../chua-growth/UPPER.md), see the separate counting arguments. The latter bound alone cannot decide when all components have been found.
+
 ## A finite test at the neutral boundary
 
 Use all phases and temporarily retain repeated traversals. Count the $j$ passages on the **traversal**. In the compact box $\|X\|_\infty\le104$, $p\in B$, $1/8\le T\le64j$ take the set $K_j$ defined by

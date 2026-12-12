@@ -12,7 +12,7 @@ The 115 peak-search markers alone represent **108 types**, even after identifyin
 | K13, K15 | $T(2,-7)\mathbin{\#}T(2,7)$ |
 | Other 104 | One distinct nontrivial type per ID |
 
-Each of those 104 individual types has a complete oriented [diagram](diagrams.json). Its marker ID serves as the class label. Conventional table names, minimal crossing numbers and prime decompositions are outside this calculation. Different knots obstruct continuation of the same regular embedded periodic orbit. A shared knot alone cannot establish that two records belong to one dynamical layer.
+Each of those 104 individual types has a complete oriented [diagram](diagrams.json). Its marker ID serves as the class label. A separate [complement calculation](../chua-knot-range/README.md#two-tests-of-the-range) identifies K9 with the pretzel knot $P(-2,3,7)$ up to reflection and proves that K21 is nonfibered. Table names, minimal crossing numbers and prime decompositions are not required for the partition. Different knots obstruct continuation of the same regular embedded periodic orbit. A shared knot alone cannot establish that two records belong to one dynamical layer.
 
 [Choose a torus knot of any size](../chua-torus/README.md) · [Infinitely many attracting knot types at one setting](../chua-torus-coexistence/README.md)
 

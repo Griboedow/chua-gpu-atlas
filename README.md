@@ -1,10 +1,25 @@
 # Chua’s circuit atlas
 
-Choose a knot and predict where it attracts in Chua’s circuit. Find the voltage peak count, stability window and initial state, or work backwards from a voltage trace.
+Choose a torus knot from an infinite family and predict where it attracts in Chua’s circuit. Find the voltage peak count, stability window and initial state, or work backwards from a voltage trace.
 
-[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Choose a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html#torus) · [Compare layers](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) · [Measure width](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#global-width) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
+[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Decode a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-growth/EXPONENTIAL.html#growth) · [Choose a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html#torus) · [Compare layers](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) · [Measure width](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#global-width) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
 
 [![A04 in parameter space, its orbit in state space, its 25 voltage peaks and its torus knot](docs/assets/chua-layer-cards/A04.png)](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=A04&shift=100#explore)
+
+## How much can a voltage word hide?
+
+**Exponentially many different attracting knots** can share the same outward crossing sequence, peak count and switch count. [Encode a message and read it back from a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-growth/EXPONENTIAL.html#growth). See [how much information those strands carry](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-growth/CAPACITY.html#growth) and [two examples from the finite atlas](results/chua-knot-range/README.md#two-tests-of-the-range), a hyperbolic pretzel knot and a nonfibered knot. The construction varies only $\beta$ and gives separate stability windows.
+
+| Question | Result |
+|---|---|
+| How fast does the atlas grow? | [Exponential growth](results/chua-growth/EXPONENTIAL.md) in the outward crossing budget at any fixed positive Schur margin below one. [Upper bounds without a margin](results/chua-growth/UPPER.md) leave a gap. |
+| Where do windows accumulate? | In every neighborhood of a particular homoclinic tangency, the set of points with exponential growth in every smaller neighborhood has [Hausdorff dimension one](results/chua-growth/LIMITS.md). |
+| How can I keep the same settings? | [Construct one computable parameter](results/chua-computable/README.md) with infinitely many attracting knots. The printed prefix alone cannot specify it. |
+| What can a given peak count rule out? | [Bounds on knot complexity](results/chua-knot-range/README.md) and a way to recover the diagram from ordered crossings, even for unstable periodic orbits. |
+| Which layers are detectable? | [Cover every layer at a prescribed margin](results/chua-effective/README.md) or [set the contraction per period](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html?N=201&rho=0.1#torus) for a torus knot. |
+
+The construction is asymptotic. For actual decimal settings and initial states, start with the verified examples below.
+
 
 ## Can I design the knot?
 

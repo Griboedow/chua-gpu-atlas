@@ -4,6 +4,8 @@ Pick any integer $p\ge2$. Chua’s circuit has attracting periodic orbits of typ
 
 [Choose a knot online](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html#torus) · [Verified settings](../chua-torus-windows/README.md) · [Width formula](../chua-torus-width/README.md) · [Initial states](../chua-torus-width/BASIN.md) · [Proof guide](#why-it-works)
 
+[Set a target multiplier modulus](../chua-effective/README.md#choosing-the-attraction-rate) for any member with at least 47 returns, or explore [how many other knots share a voltage word](../chua-growth/EXPONENTIAL.md).
+
 ## What can I predict?
 
 Use the [three-segment equations](../../docs/chua-faq.md#which-equations-does-the-simulator-use) with $\alpha=9$, $m_0=-8/7$, $m_1=-5/7$ and $\gamma=0$. Each periodic trajectory is a closed curve in $(x,y,z)$. Its knot type describes the curve up to continuous deformation without self-intersection. For a torus knot the two indices count turns around the two directions of a torus. The physical curve can look quite different from its standard torus drawing.
