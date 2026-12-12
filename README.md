@@ -1,12 +1,20 @@
 # Chua’s circuit atlas
 
-How many different knots can an attracting orbit trace in Chua’s circuit? Even when the voltage peak count, switching count and outward crossing sequence agree, the number of possible knots can grow **exponentially** with the length of that sequence.
+How far can you change the settings of Chua’s circuit and still follow the same stable oscillation? What kind of knot can it trace?
 
 [Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Decode a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-growth/EXPONENTIAL.html#growth) · [Choose a torus knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html#torus) · [Study guide](docs/README.md) · [FAQ](docs/chua-faq.md)
 
 ## From one orbit to a layer
 
-A periodic orbit traces a closed curve in the two capacitor voltages and the inductor current. Follow the orbit while changing the circuit settings and keeping it strictly attracting. All settings **together with their orbits** reachable this way form a global layer. At the same settings, a different initial state can lead to another layer.
+A **periodic orbit** is a motion that repeats. It attracts if nearby motions settle onto it. Vary the settings within the allowed range and follow the orbit as it changes shape. All the settings and orbits you can reach this way without a jump or loss of attraction form one **layer**.
+
+![Three sheets of circuit settings. An orange dot on the middle sheet selects A04, whose two voltages trace the closed curve on the right.](docs/assets/chua-layer.svg)
+
+Each **sheet** joins sampled settings from one layer. The orange dot selects [A04](docs/chua-layer-cards.md#a04). The curve shows its two voltages plotted against each other over one period. Several orbits can share the same settings.
+
+Vary just one setting. An interval over which the orbit keeps attracting is a **window**. The drawing does not show its [width](#how-wide-is-a-layer).
+
+### What stays the same on a layer?
 
 Count outward crossings of the two outer equilibrium voltages in one least period. Mark the side of each crossing by $L$ or $R$. The resulting [cyclic word](results/chua-infinite-components/WORD.md), its length $J$ and the knot type are constant on a layer, even through diode grazing. A voltage peak count can change.
 
@@ -19,6 +27,8 @@ $$
 $$
 
 Here $L_\delta$ counts layers and $K_\delta$ counts knot types up to reflection. The [lower bound](results/chua-growth/EXPONENTIAL.md) needs just one adjustable parameter, $\beta$. The [upper bound](results/chua-effective/README.md) covers the whole box.
+
+How many different knots can an attracting orbit trace in Chua’s circuit? Even when the voltage peak count, switching count and outward crossing sequence agree, the number of possible knots can grow **exponentially** with the length of that sequence.
 
 | Question | What the theory gives |
 |---|---|

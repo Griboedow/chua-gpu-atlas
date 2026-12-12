@@ -1,6 +1,6 @@
 # Global layers of attracting periodic orbits in Chua’s circuit
 
-Can you change one cycle into another while it keeps attracting? The [comparison tool](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) decides all 146,070 pairs among 541 records. The original 538 designs and three intermediate branches represent 517 layers up to inversion. Try K25 and K29. Both wind 14 times around each outer equilibrium in the voltage plane. The order of the turns proves they belong to different layers.
+Two periodic orbits share a [layer](../../README.md#from-one-orbit-to-a-layer) if you can continuously change one into the other within the allowed settings while it keeps attracting. The [comparison tool](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) decides all 146,070 pairs among 541 records. The original 538 designs and three intermediate branches represent 517 layers up to inversion. Try K25 and K29. Both wind 14 times around each outer equilibrium in the voltage plane. The order of the turns proves they belong to different layers.
 
 [How to classify a layer](CLASSIFICATION.md) · [Width along a branch](../chua-global-width/README.md) · [Width directly from the flow](COUNTING.md) · [Find circuit settings](../chua-design/README.md) · [Test a voltage word](ITINERARY.md) · [Read the equations](../../docs/chua-faq.md#circuit-parameters)
 

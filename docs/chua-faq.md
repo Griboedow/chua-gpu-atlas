@@ -109,7 +109,13 @@ The two transverse Floquet multipliers describe how nearby displacements change 
 
 ### What is the difference between a window, a layer and a sheet?
 
-A **window** is an interval of periodic attraction along a line in parameter space. A **layer** shows samples of a family’s stability region as other parameters vary. A **sheet** joins selected samples. To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. The thickness of the drawing has no numerical meaning.
+A **layer** consists of the settings and periodic orbits you can reach by following one orbit continuously while it stays attracting. Two different layers can share the same circuit settings.
+
+![The point marked A04 on the middle sheet gives the repeating voltage curve on the right.](assets/chua-layer.svg)
+
+A **sheet** joins selected settings from a layer. Each dot stands for a whole orbit. The orange dot marks [A04](chua-layer-cards.md#a04).
+
+Vary one setting and hold the others fixed. A **window** is an interval over which the orbit stays attracting. One layer can give [several windows](../results/chua-global-width/README.md). To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. The thickness of the drawing has no numerical meaning.
 
 ### How do I tell whether two cycles are on the same layer?
 

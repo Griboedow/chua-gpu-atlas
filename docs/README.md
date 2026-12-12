@@ -4,7 +4,7 @@
 
 ## The general results
 
-A changing circuit can preserve an attracting cycle even as its projection changes shape. Start with the properties that survive such changes. Then ask what a trace, a knot or a parameter value can determine.
+A **layer** collects the circuit settings and repeating orbits you can reach by following one orbit continuously while it stays attracting. [See how one point on a sheet gives one orbit](../README.md#from-one-orbit-to-a-layer).
 
 | Question | Start here | Go deeper |
 |---|---|---|

@@ -1,5 +1,7 @@
 # Layer, periodic orbit and knot type
 
+Each colored sheet samples a [layer](../README.md#from-one-orbit-to-a-layer). You can follow the same attracting orbit as you change the settings. Each dot on the sheet stands for a whole orbit.
+
 **Can you tell the knot from the number of peaks?** Compare [A04](#a04) and [A01](#a01). Both have 25 voltage peaks and five upward crossings of x = 0 per period. A04 traces the torus knot T(2,5). A01 traces an unknot.
 
 The [layer forecast](chua-layer-forecast.md) recovers the orbit, waveform and knot diagram from the circuit and a choice of branch. These **34 cards** show the original examples at different β values. [Reproduce the comparison](../results/chua-layer-forecast/README.md) to check the reconstructed orbits against the cards and predict what happens when the circuit changes.

@@ -4,6 +4,12 @@ To calculate an orbit, start with the [layer forecast](../../docs/chua-layer-for
 
 The [lossless WebP animation](../../docs/assets/chua-layer-cards.webp) and [34 static cards](../../docs/chua-layer-cards.md) associate the published parameter samples with reference motions and numerical knot types. The [video page](../../docs/chua-layer-cards.md#video) provides pause and seeking in an embedded GitHub player. This is a presentation of existing results, with no new orbit or mesh calculation.
 
+## The introductory figure
+
+The [illustration](../../docs/assets/chua-layer.svg) uses 12 [mesh samples](../chua-layer-atlas/readme-layer-view/README.md) per sheet. From top to bottom these are S09, A04 and S01. Each sheet joins selected representatives in $(\alpha,m_0,\beta)$ at $m_1=-5/7$, $\gamma=0$. The lines interpolate between samples. The gaps between sheets do not measure stability widths.
+
+The marked node has $\alpha=9$, $m_0=-8/7$ and $\beta\approx14.3076886074$. The curve plots $y$ against $x$ for one period of the [sampled A04 orbit](../chua-layer-forecast/orbits.json), using separate axis scales. Rebuild the figure from the repository root with `node research/chua_cards/layer_figure.cjs`.
+
 ## Contents and sources
 
 | File | Contents |
