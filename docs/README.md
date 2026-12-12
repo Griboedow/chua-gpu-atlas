@@ -6,6 +6,14 @@ Start with [the equations](chua-faq.md#circuit-parameters) or [a four-peak orbit
 
 [Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
 
+## Find a circuit or identify one
+
+| Start with | Use |
+|---|---|
+| An orbit you want | [Inverse design](../results/chua-design/README.md) · [Parameter tolerances](../results/chua-robust/README.md) |
+| A stability question | [Width from one marker](../results/chua-width/README.md) · [Two 75-peak windows](../results/chua-contrast/README.md) · [Minimum peak count](../results/chua-census/README.md) |
+| A voltage trace | [Estimate the parameters](../results/chua-signal/README.md) · [Compare families](../results/chua-genealogy/README.md) · [Test experimental plots](../results/chua-lab/README.md) |
+
 ## Orbit prediction
 
 | Question | Read |

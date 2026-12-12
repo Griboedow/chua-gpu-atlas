@@ -165,7 +165,7 @@ def synchronous(a, c, A, hull_exp):
     return excludes(D, c.velocity, b(0, 1)) or excludes(D, a.velocity, b(0, 1))
 
 
-def prove(cells, data):
+def prove(cells, data, *, physical_cones=False):
     mats = {r: A for r, A, _, _, _ in data}
     for r, A, _, _, _ in data:
         mats.setdefault(-r, A)
@@ -200,6 +200,22 @@ def prove(cells, data):
             ):
                 counts["end_cone"] += 1
                 continue
+            if physical_cones:
+                # The two subarcs may have very different physical durations.
+                # Divide velocities by h before taking the convex hull. Every
+                # positive sum of two displacements then lies in this hull
+                # scaled by a time in [0, h_a+h_c]. See FOX75.md.
+                assert a.h > 0 and c.h > 0
+                vp = hull(
+                    tuple(x / a.h for x in a.velocity),
+                    tuple(x / c.h for x in c.velocity),
+                )
+                scalar = (a.h + c.h) * U
+                if excludes(delta(a.end, c.start), vp, scalar) or excludes(
+                    delta(c.end, a.start), vp, scalar
+                ):
+                    counts["physical_end_cone"] += 1
+                    continue
             if a.r == c.r:
                 key = id(a.h)
                 A = mats[a.r]
@@ -215,14 +231,18 @@ def prove(cells, data):
     return dict(counts)
 
 
-def certify_polygon(row, samples=None, *, field_fn=None, witness=None):
+def certify_polygon(
+    row, samples=None, *, field_fn=None, witness=None, physical_cones=False
+):
     """Return exact integer vertices and summary. Raise if unresolved.
 
     Inputs are multiple-shooting seeds with keys beta, inv, regions, states, t.
     Decode decimal beta as a string. Supply an explicit mesh size to override
     the default search. The field must have a fixed affine law per region,
     and must be odd under inversion when inv == -1.
-    Optional offsets are relative to (9,-8/7,-5/7). A supplied witness
+    Optional offsets are relative to (9,-8/7,-5/7).
+    Set physical_cones to compare directions after dividing by cell durations.
+    A supplied witness
     MUST be the validated flight list from a successful call to
     validate.normalized, validate.patch, or enclose.certify. That caller
     then supplies the entire existence and parameter certificate.
@@ -241,7 +261,7 @@ def certify_polygon(row, samples=None, *, field_fn=None, witness=None):
                 raise ValueError("use at least four subdivisions per flight")
             vertices, cells = prepare(data, row["inv"], n)
             try:
-                counts = prove(cells, data)
+                counts = prove(cells, data, physical_cones=physical_cones)
                 break
             except ValueError:
                 if n == attempts[-1]:

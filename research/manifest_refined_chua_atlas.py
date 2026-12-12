@@ -191,6 +191,11 @@ def main():
     sources = [
         'docs/*.md', 'data/illustrations/README.md', 'survey/',
         'research/chua_layer_atlas/', 'research/chua_word_prediction/',
+        'research/chua_genealogy/', 'research/chua_signal/', 'research/chua_lab/',
+        'research/chua_census/', 'results/chua-genealogy/', 'results/chua-signal/',
+        'results/chua-lab/', 'results/chua-census/', 'results/chua-contrast/',
+        'results/chua-design/', 'results/chua-robust/', 'results/chua-width/',
+        'results/README.md',
         'research/chua_peak_search/', 'results/chua-layer-forecast/',
         'results/chua-word-prediction/', 'results/chua-peak-search/',
     ]

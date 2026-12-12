@@ -1,0 +1,38 @@
+{
+  "peaks": 10,
+  "returns": 2,
+  "closure": 1,
+  "flights": 16,
+  "digits": 60,
+  "cells": 252,
+  "image_upper": "0.99572302121711651",
+  "contraction_upper": "0.66749734325106601",
+  "abs_signed_det_upper": "1.0009217564142536E-31",
+  "marker": {
+    "beta": "[14.3519048595468322349147800463 +/- 1.36e-29]",
+    "period": "[28.9538385039362555603008 +/- 1.70e-24]"
+  },
+  "lower": {
+    "beta": "[14.3517674569361814913737309384 +/- 4.69e-29]",
+    "period": "[28.9536629631209446304529 +/- 3.87e-23]",
+    "q": -1
+  },
+  "upper": {
+    "beta": "[14.3523404277103081695205318698 +/- 1.67e-29]",
+    "period": "[14.4772028867814613823510 +/- 1.49e-23]",
+    "q": 1,
+    "event": "period_halving_limit",
+    "parent_peaks": 5,
+    "parent_returns": 1,
+    "doubled_period_limit": "[28.9544057735629227647020 +/- 2.97e-23]",
+    "parent_minus_unit_margin_beta_derivative": "[824.846663664072524788017 +/- 1.75e-22]"
+  },
+  "width": "[0.000572970774126678146800931 +/- 4.64e-28]",
+  "beta_slope_at_zero": "[0.000286149717000324310512844 +/- 3.21e-28]",
+  "width_over_linear_estimate": "[1.00117305746982228346132 +/- 4.48e-24]",
+  "q_cells": 176,
+  "squared_amplitude_cells": 76,
+  "squared_amplitude_at_zero_trace": "[2.12426387912746307737293e-5 +/- 4.00e-29]",
+  "minus_unit_margin_on_amplitude_arc_lower": "0.5",
+  "minus_beta_derivative_in_squared_amplitude_lower": "1"
+}

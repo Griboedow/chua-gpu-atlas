@@ -84,6 +84,14 @@ For example, at $\alpha=9$ and $\gamma=0$, every bounded trajectory approaches t
 
 Find the shortest time $T>0$ after which the entire nonconstant state repeats. Look for repeated crossings of a plane in the same direction with the same two remaining coordinates. Check several repetitions. Nearly matching values suggest a period. The [orbit solver](../results/chua-layer-forecast/README.md#start-with-one-orbit) checks closure using the equations between diode switches.
 
+### Can I choose a knot and ask for the settings?
+
+[Search by knot and tolerance](../results/chua-design/README.md). For example, A04 keeps its 25 peaks and T(2,5) knot when each of four parameters changes by at most 2.18 × 10⁻⁸. This [local guarantee](../results/chua-robust/README.md) leaves the basin of attraction unspecified.
+
+### What is the smallest possible peak count?
+
+Three for a stable cycle on the classical line over 14 ≤ β ≤ 14.7. [The proof](../results/chua-census/README.md) excludes every one- and two-peak cycle from stability. At the other extreme, [two 75-peak cycles](../results/chua-contrast/README.md) have widths differing by nearly 50 orders of magnitude.
+
 ### Why can one period contain several peaks and returns?
 
 The cards count local maxima of $x$ and upward crossings of $x=0$ separately. [P85](chua-layer-cards.md#p85) has **85 peaks and 17 upward crossings** in one full period. A solver may instead use outward crossings of $x=1$ or $x=-1$ to locate a particular orbit.
@@ -112,7 +120,9 @@ First verify a full cycle. The [polygon calculation](../research/chua_layer_atla
 
 ### Can one voltage channel be enough?
 
-Yes, given a periodic signal with the correct period and circuit parameters. [Reconstruct the other two coordinates](chua-voltage-reconstruction.md) or use [voltage extrema and crossing speeds](../research/chua_layer_atlas/VOLTAGE.md) under the stated separation tests. Closely spaced strands make measurement error important.
+Yes. A genuine switch in an ideal calibrated record [determines all five circuit parameters](../results/chua-signal/README.md) under the stated assumptions. Use the CSV tool to test a sampled record. To compare periodic records, [two comparisons per extremum](../results/chua-genealogy/README.md) distinguish the 34 illustrated markers up to inversion. [A published laboratory example](../results/chua-lab/README.md) shows why the calibration matters.
+
+For a periodic signal with the correct period and known parameters, use either approach below. [Reconstruct the other two coordinates](chua-voltage-reconstruction.md) or use [voltage extrema and crossing speeds](../research/chua_layer_atlas/VOLTAGE.md) under the stated separation tests. Closely spaced strands make measurement error important.
 
 ### Can two attracting orbits be linked?
 

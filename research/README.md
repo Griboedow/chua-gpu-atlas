@@ -6,6 +6,14 @@
 
 [Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
 
+## Find a circuit or identify one
+
+| Start with | Use |
+|---|---|
+| An orbit you want | [Inverse design](../results/chua-design/README.md) · [Parameter tolerances](../results/chua-robust/README.md) |
+| A stability question | [Width from one marker](../results/chua-width/README.md) · [Two 75-peak windows](../results/chua-contrast/README.md) · [Minimum peak count](../results/chua-census/README.md) |
+| A voltage trace | [Estimate the parameters](../results/chua-signal/README.md) · [Compare families](../results/chua-genealogy/README.md) · [Test experimental plots](../results/chua-lab/README.md) |
+
 ## Orbit prediction
 
 The [solver guide](chua_layer_atlas/README.md) follows the [prediction rule](../docs/chua-layer-forecast.md) from a section crossing to a verified endpoint. To inspect just the orbit at a given β, run the following from the repository root on Linux with Python 3.12 and assertions enabled.

@@ -6,6 +6,8 @@ A trial crossing selects a neighborhood of an orbit. Join the flights between di
 
 [Derivation](../../docs/chua-layer-forecast.md#the-rule) · [All reproduction commands](../../results/chua-layer-forecast/README.md) · [Interactive E06 example](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=E06&shift=100#explore)
 
+[Search by desired properties](../../results/chua-design/README.md) · [Estimate widths](../../results/chua-width/README.md) · [Check parameter tolerances](../../results/chua-robust/README.md) · [Identify a circuit from voltage](../../results/chua-signal/README.md)
+
 ## One forecast from scratch
 
 Start on the outward section $x=1$ at $\beta=14.227785$ with $(\alpha,m_0,m_1)=(9,-8/7,-5/7)$ and $\gamma=0$. Look for four maxima of $x$ per period near the trial coordinates $(y,z)=(0.044048,-0.153682)$. The code uses only these inputs and the requested change in the circuit.

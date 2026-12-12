@@ -21,6 +21,8 @@ The starting slice is $(\alpha,m_0,m_1)=(9,-8/7,-5/7)$ with $\gamma=0$. All offs
 | [peak_windows.csv](peak_windows.csv) | Numerical continuation of the 115 separate peak-search examples. Decimal output precision does not establish accuracy. |
 | [challenge.json](challenge.json), [peak-event.json](peak-event.json) | Five additional signed words, all 49 base results, the original search failure and a validated disappearance of a maximum. |
 
+For inverse questions, [choose settings by constraints](../chua-design/README.md) or [predict and verify a window width](../chua-width/README.md). The numerical tables below retain their original status. The new proofs start from the interior orbits.
+
 ## Start with one orbit
 
 Run from the repository root on Linux with Python 3.12. Keep assertions enabled.

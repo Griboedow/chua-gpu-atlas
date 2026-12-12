@@ -1,0 +1,102 @@
+{
+  "source_sha256": "a3c79cd7dda92071297d069293a23c5dfe9173b930f2b1d6d2eb44ca6d5246b0",
+  "slices_per_pixel": 24,
+  "bits": 96,
+  "clock_cells": 110,
+  "span_tests": [
+    {
+      "clock_indices": [
+        600,
+        630
+      ],
+      "positive_column": 690,
+      "negative_column": 704,
+      "verified_strict_lower_V": "8.90",
+      "smallest_computed_lower_endpoint_V": "[9.11622637510 +/- 3.00e-12]",
+      "cell_of_smallest_lower_endpoint": 629
+    },
+    {
+      "clock_indices": [
+        630,
+        650
+      ],
+      "positive_column": 689,
+      "negative_column": 703,
+      "verified_strict_lower_V": "8.70",
+      "smallest_computed_lower_endpoint_V": "[8.74715068936 +/- 3.48e-12]",
+      "cell_of_smallest_lower_endpoint": 649
+    },
+    {
+      "clock_indices": [
+        650,
+        670
+      ],
+      "positive_column": 688,
+      "negative_column": 702,
+      "verified_strict_lower_V": "8.00",
+      "smallest_computed_lower_endpoint_V": "[8.09995815158 +/- 1.10e-12]",
+      "cell_of_smallest_lower_endpoint": 669
+    },
+    {
+      "clock_indices": [
+        670,
+        690
+      ],
+      "positive_column": 687,
+      "negative_column": 701,
+      "verified_strict_lower_V": "7.20",
+      "smallest_computed_lower_endpoint_V": "[7.28679183871 +/- 4.47e-12]",
+      "cell_of_smallest_lower_endpoint": 689
+    },
+    {
+      "clock_indices": [
+        690,
+        700
+      ],
+      "positive_column": 687,
+      "negative_column": 701,
+      "verified_strict_lower_V": "6.75",
+      "smallest_computed_lower_endpoint_V": "[6.82585044205 +/- 1.89e-12]",
+      "cell_of_smallest_lower_endpoint": 699
+    },
+    {
+      "clock_indices": [
+        700,
+        710
+      ],
+      "positive_column": 686,
+      "negative_column": 701,
+      "verified_strict_lower_V": "6.30",
+      "smallest_computed_lower_endpoint_V": "[6.35611303896 +/- 2.89e-12]",
+      "cell_of_smallest_lower_endpoint": 709
+    }
+  ],
+  "sample_gap_upper": "0.011",
+  "sampled_span_upper_V_with_interpolation": "6.154",
+  "numerical_controls": [
+    {
+      "panel": "a",
+      "clock_per_column": 0.058013053,
+      "receiver_span": 10.5084,
+      "display_height": 12,
+      "fraction_within_three_pixels": 0.9298,
+      "rms_pixel_distance": 1.5534
+    },
+    {
+      "panel": "b",
+      "clock_per_column": 0.067637745,
+      "receiver_span": 12.9455,
+      "display_height": 6,
+      "fraction_within_three_pixels": 0.5067,
+      "rms_pixel_distance": 62.4838
+    },
+    {
+      "panel": "b",
+      "clock_per_column": 0.064348164,
+      "receiver_span": 14.412,
+      "display_height": 6,
+      "fraction_within_three_pixels": 0.4404,
+      "rms_pixel_distance": 79.2159
+    }
+  ]
+}

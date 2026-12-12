@@ -1,20 +1,34 @@
 # Chua’s circuit atlas
 
-Explore the double scroll, find periodic orbits and predict how they change when you adjust the circuit. Start with your own parameters or follow one of 34 reference orbits from a voltage trace to its knot diagram.
+Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit or work backwards from one voltage trace. The same equations predict how a periodic orbit changes as the circuit changes.
 
-[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
+[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
 
 [![A04 in parameter space, its orbit in state space, its 25 voltage peaks and its torus knot](docs/assets/chua-layer-cards/A04.png)](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=A04&shift=100#explore)
+
+## Which 75-peak cycle could you build?
+
+Both cycles below attract on the classical parameter line. The first is an [unknot](results/chua-robust/README.md). The second has a [nontrivial knot](research/chua_layer_atlas/FOX75.md) and its entire window fits **between two consecutive double-precision numbers**.
+
+| Orbit | Peaks | Upward returns | Width in β, rounded |
+|---|---:|---:|---:|
+| P75 | 75 | 15 | 4.395 × 10⁻⁹ |
+| K75 | 75 | 20 | 6.570 × 10⁻⁵⁹ |
+
+[Interval continuation](results/chua-contrast/README.md) proves a factor of **6.69 × 10⁴⁹** to three significant figures. [Predict a width from inside the window](results/chua-width/README.md), then [select a setting](results/chua-design/README.md) with a guaranteed tolerance. Just below their respective windows, [one orbit loses symmetry and the other doubles its period](results/chua-contrast/README.md#what-is-born-at-the-lower-endpoint). These results describe local attraction. Reaching the orbit from a particular starting state is a separate problem.
 
 ## Where to start
 
 | What do you have? | What you can do |
 |---|---|
+| A desired orbit | [Filter by peaks, returns, knot, symmetry and tolerances](results/chua-design/README.md). [Why is the minimum three peaks?](results/chua-census/README.md) |
+| One voltage trace | [Infer circuit parameters](results/chua-signal/README.md), [compare families](results/chua-genealogy/README.md) or [test a published experiment](results/chua-lab/README.md). |
 | Circuit parameters and an initial state | [Plot a trajectory, inspect equilibria and estimate a period](docs/chua-simulator.md). Try three starts at the same settings. |
 | A periodic orbit or a trial crossing | [Recover the orbit](research/chua_layer_atlas/README.md#one-forecast-from-scratch), check its stability and identify its knot. |
 | A planned change to the circuit | [Predict the new β and period](docs/chua-layer-forecast.md) for a chosen branch. [Check the error](results/chua-layer-forecast/README.md#high-precision-forecasts). |
-| Just a peak count or a waveform | [Find candidates](results/chua-peak-search/README.md), [reconstruct the state](docs/chua-voltage-reconstruction.md) or [read a knot from voltage ranks](research/chua_layer_atlas/VOLTAGE.md). |
 | A question about a picture or a proof | [Read a card](docs/chua-layer-cards.md#reading-a-card) · [Look up a term](docs/terminology.md) · [Check the evidence](docs/research-guide.md) |
+
+The [search index](results/chua-design/README.md) combines 538 records from three studies. All 34 illustrated orbits and 389 word predictions have four-parameter tolerance proofs. The 115 peak-search examples have [verified widths](results/chua-width/README.md). Overlapping records are retained so each study can be reproduced.
 
 ## From one orbit to a layer
 

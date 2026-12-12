@@ -7,9 +7,9 @@ from pathlib import Path
 from flint import arb, arb_mat, ctx
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "chua_word_prediction"))
+from isotopy import certify_polygon, prepare, prove, vector
 from lift import solve
 
-from isotopy import certify_polygon, prepare, prove, vector
 from validate import normalized
 
 
@@ -26,6 +26,8 @@ class TestIsotopy(unittest.TestCase):
             _, cells = prepare(twice, 1, 128)
             with self.assertRaisesRegex(ValueError, "unresolved pair"):
                 prove(cells, twice)
+            with self.assertRaisesRegex(ValueError, "unresolved pair"):
+                prove(cells, twice, physical_cones=True)
 
     def test_symmetric_marker(self):
         row = solve("CRL", "S08")

@@ -1,0 +1,18 @@
+{
+  "P75": {
+    "closure": -1,
+    "beta": "[14.306350307321768417369793879554 +/- 3.38e-31]",
+    "minus_unit_margin_beta_derivative": "[227514479.28762999058 +/- 3.26e-12]",
+    "beta_derivative_in_squared_amplitude": "[-5.4344608340490465467 +/- 4.74e-20]",
+    "criticality": "supercritical",
+    "event": "symmetry breaking"
+  },
+  "K75": {
+    "closure": 1,
+    "beta": "[14.288889742239560032792848835649476224586201468335606890668796709140014549929411 +/- 3.65e-79]",
+    "minus_unit_margin_beta_derivative": "[1.5221513710551731471e+58 +/- 4.17e+38]",
+    "beta_derivative_in_squared_amplitude": "[-4.5428168173655228479e+25 +/- 7.93e+3]",
+    "criticality": "supercritical",
+    "event": "period doubling"
+  }
+}

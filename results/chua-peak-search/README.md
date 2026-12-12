@@ -2,7 +2,7 @@
 
 [peaks.jsonl](peaks.jsonl) gives one verified parameter for every integer **K from 3 to 110**, plus **127, 129, 131, 137, 151, 173 and 201**. Here K counts local maxima of x in the least full period. The 115 records use distinct values of β. All have α = 9, m₀ = −8/7, m₁ = −5/7 and γ = 0.
 
-The result gives an existence witness for each listed K. A specified K can admit several windows. The search makes no completeness claim, and the unsuccessful trials at K = 1 and 2 leave those counts open. The intervals used to check the individual parameters do not estimate the widths of the windows.
+The result gives an existence witness for each listed K. A specified K can admit several windows. A separate [interval exclusion](../chua-census/README.md) proves that no stable one- or two-peak cycle occurs at 14 ≤ β ≤ 14.7 on this slice. Combined with the witnesses, the attainable counts through 110 on this segment are exactly 3 through 110. [Check window widths](../chua-width/README.md) or [search the combined index](../chua-design/README.md).
 
 ## Verify the archived parameters
 

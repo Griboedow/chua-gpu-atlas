@@ -8,6 +8,14 @@
 
 [Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
 
+## Find a circuit or identify one
+
+| Start with | Use |
+|---|---|
+| An orbit you want | [Inverse design](chua-design/README.md) · [Parameter tolerances](chua-robust/README.md) |
+| A stability question | [Width from one marker](chua-width/README.md) · [Two 75-peak windows](chua-contrast/README.md) · [Minimum peak count](chua-census/README.md) |
+| A voltage trace | [Estimate the parameters](chua-signal/README.md) · [Compare families](chua-genealogy/README.md) · [Test experimental plots](chua-lab/README.md) |
+
 ## Orbit prediction
 
 The starting slice has α = 9, m₀ = −8/7, m₁ = −5/7 and γ = 0. Each example has its own β. A **marker** selects a point in a window by fixing a return multiplier. The forecast changes (α, m₀, m₁) by (0.006, −0.00035, 0.00027) and predicts the new β and period at that marker.
