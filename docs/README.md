@@ -21,6 +21,7 @@
 
 ## Periodic windows and parameter space
 
+- [Predicting knots and peak counts from a word](chua-word-prediction.md) · [Verified parameters by peak count](../results/chua-peak-search/README.md).
 - [Local passage times outside three periodic windows](chua-fold-passage.md) · [Recovering the state from one voltage channel](chua-voltage-reconstruction.md).
 - [Atlas and family catalogue](chua-refined-atlas.md), [34 illustrated family cards](chua-layer-cards.md), [orbit and waveform gallery](chua-family-gallery.md).
 - [Branch bifurcations](chua-layer-bifurcations.md), [early census](chua-layer-census.md), [overlapping families](chua-overlap-geometry.md).

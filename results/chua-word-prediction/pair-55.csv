@@ -1,0 +1,3 @@
+chart,word,peaks,upward_returns,symmetric,lobes,outer_visits,radius,knot,beta,period,interval,y_order,y_code,orbit_1,orbit_2,views,jones,comparison
+S08,CRLRRRRRRRRRRRRRRRRRRR,55,11,False,2,44,0.5,unknot,14.306359368190912181547260090018020172,118.85269120350426134602033643441262994,passed,True,CRLRRRRRRRRRRRRRRRRRRR,unknot,unknot,3/1,1,agree
+S08,CRLRRRLRLRLRLRLRLRLRLR,55,11,False,2,44,0.5,"T(5,-11)",14.307905795069507193942732058375955604,119.12144919981918291196169984191508688,passed,True,CRLRRRLRLRLRLRLRLRLRLR,"T(5,-11)","T(5,-11)",3/1,x^-40 + x^-44 + x^-48 - x^-64 - x^-68,agree
