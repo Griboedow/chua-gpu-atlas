@@ -1,0 +1,27 @@
+{
+  "beta_slice": {
+    "charts": 116,
+    "phase_only": 193,
+    "unordered_pairs": 6670,
+    "strict_containments": [
+      [
+        "K61",
+        "K5"
+      ]
+    ]
+  },
+  "selected_members": {
+    "pairs": 144453,
+    "separated": 138819,
+    "same": 17,
+    "inverse": 0,
+    "undecided": 5617
+  },
+  "up_to_inversion": {
+    "pairs": 144453,
+    "separated": 138811,
+    "same": 17,
+    "inverse": 2,
+    "undecided": 5623
+  }
+}

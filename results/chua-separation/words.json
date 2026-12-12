@@ -1,0 +1,7833 @@
+{
+  "A01": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2187,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "9d5711e7d1b8a2663ab6f5720d6c253b7232c69ccae735e4b9dcc82cbd71001f",
+    "projection": 3
+  },
+  "A02": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1751,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "e981cdaadb42440365b25d82b0fdb5c8f90c9741ae4261915a06f17b390abd7d",
+    "projection": 3
+  },
+  "A03": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1312,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "A04": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2188,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        14,
+        -1
+      ]
+    ],
+    "sha256": "5e8a3b8b7e3f23bc51443145909ed68e69cb4dd3c71a4bafd8e215484e4b0b41",
+    "projection": 3
+  },
+  "A05": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 24,
+    "orbit_edges": 2629,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        -20,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -8,
+        1
+      ]
+    ],
+    "sha256": "6609e5c15f9dc2b133db74c2f0d295ecc39778f1a32626bfc4e08f3e9a911a69",
+    "projection": 3
+  },
+  "A06": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1749,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "E01": {
+    "word": "LLLLLLLRRRRRRR",
+    "outward": "LLLLLLLRRRRRRR",
+    "J": 14,
+    "orbit_edges": 1314,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 7,
+    "right": 7,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "df17c0aa291f6ffb242cbefb2ba1d9b21353624d70c31dd4eb6d01d898f28240",
+    "projection": 3
+  },
+  "E02": {
+    "word": "LLLRRRR",
+    "outward": "LLLRRRR",
+    "J": 7,
+    "orbit_edges": 666,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 3,
+    "right": 4,
+    "coefficients": null
+  },
+  "E03": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "coefficients_from": "E05_CRL"
+  },
+  "E04": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "E05": {
+    "word": "LLLLRRRR",
+    "outward": "LLLLRRRR",
+    "J": 8,
+    "orbit_edges": 748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 4,
+    "right": 4,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "385bb0aedef60bf045e83080f3e373525df70e85dc9d4279d0ad9cf4e9330ef0",
+    "projection": 3
+  },
+  "E06": {
+    "word": "LLLL",
+    "outward": "LLLL",
+    "J": 4,
+    "orbit_edges": 384,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 0,
+    "coefficients": null
+  },
+  "E07": {
+    "word": "LLLLRRR",
+    "outward": "LLLLRRR",
+    "J": 7,
+    "orbit_edges": 668,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 3,
+    "coefficients": null
+  },
+  "E08": {
+    "word": "LLLLLRRRRR",
+    "outward": "LLLLLRRRRR",
+    "J": 10,
+    "orbit_edges": 984,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 5,
+    "right": 5,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "2a91685bf1daa2738cbcdf4d7a23da89990e4e6997d3db6858ed311ce3b4d026",
+    "projection": 3
+  },
+  "E09": {
+    "word": "LLLLLRRRRR",
+    "outward": "LLLLLRRRRR",
+    "J": 10,
+    "orbit_edges": 1138,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 5,
+    "right": 5,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "517d4de158e8ca88bf1ff446eadb8af7b891c72d9d53ad301e1448c8a429d1c6",
+    "projection": 3
+  },
+  "E10": {
+    "word": "LLLLRRRR",
+    "outward": "LLLLRRRR",
+    "J": 8,
+    "orbit_edges": 796,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 4,
+    "right": 4,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "dcb7fc29cd4b0641b1cca1f10482edfeddf7d3ae77c6c4c7677ae19dfd4609c6",
+    "projection": 3
+  },
+  "E11": {
+    "word": "LLLLLLRRRRRR",
+    "outward": "LLLLLLRRRRRR",
+    "J": 12,
+    "orbit_edges": 1234,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "6ce2e5d1bb60d449fe6ed0d3685638a87a6f88872333c9b56c0749dfedcd4cf6",
+    "projection": 3
+  },
+  "E12": {
+    "word": "LLLLLRRRRR",
+    "outward": "LLLLLRRRRR",
+    "J": 10,
+    "orbit_edges": 982,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 5,
+    "right": 5,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "a97c0f31984a4ef5b743b02a9c0f9d1e88b13d1587c33be84f4d220a0bd2a110",
+    "projection": 3
+  },
+  "E13": {
+    "word": "LLLLLLRRRRRR",
+    "outward": "LLLLLLRRRRRR",
+    "J": 12,
+    "orbit_edges": 1164,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "e75bf2fa196aa9975bb108c739530658e158ce97129c0c91cc7a538cae213d52",
+    "projection": 3
+  },
+  "P55": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 44,
+    "orbit_edges": 4810,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 22,
+    "right": 22,
+    "coefficients": null
+  },
+  "P65": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 52,
+    "orbit_edges": 5682,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 26,
+    "right": 26,
+    "coefficients": null
+  },
+  "P75": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 60,
+    "orbit_edges": 6554,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 30,
+    "right": 30,
+    "coefficients": null
+  },
+  "P85": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 68,
+    "orbit_edges": 7426,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 34,
+    "right": 34,
+    "coefficients": null
+  },
+  "S01": {
+    "word": "LLLLLRRRRR",
+    "outward": "LLLLLRRRRR",
+    "J": 10,
+    "orbit_edges": 952,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 5,
+    "right": 5,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "74288b9681e444e2c2326549882d24bfd8a4ae70a16840a1b86e4f86cc2dd7c2",
+    "projection": 3
+  },
+  "S02": {
+    "word": "LLLLLLRRRRRR",
+    "outward": "LLLLLLRRRRRR",
+    "J": 12,
+    "orbit_edges": 1138,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "5c7e84ca16ce02ede413fccd17ea2a4c26cb98a44488c8431dccc02592ae554d",
+    "projection": 3
+  },
+  "S03": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2196,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S04": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1316,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "coefficients_from": "S08_CRL"
+  },
+  "S05": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2186,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S06": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3060,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S07": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3938,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S08": {
+    "word": "LLRR",
+    "outward": "LLRR",
+    "J": 4,
+    "orbit_edges": 442,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 2,
+    "right": 2,
+    "coefficients": null
+  },
+  "S09": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 9,
+    "right": 9,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "coefficients_from": "S11_CRL"
+  },
+  "S10": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "S11": {
+    "word": "LLLRRR",
+    "outward": "LLLRRR",
+    "J": 6,
+    "orbit_edges": 584,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 3,
+    "right": 3,
+    "coefficients": null
+  },
+  "S08_CRL": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1316,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "4d39628249320097b42053055a3b6b942d3313ae454e408951a9b9c0258f583c",
+    "projection": 3
+  },
+  "S11_CRL": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 9,
+    "right": 9,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "0e52f5688c7673f385968c2cf1fba4b8694d5c26c46a748449891ad5a4757028",
+    "projection": 3
+  },
+  "E05_CRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "93f9bcfa02658e1110521db9c7aa930135414314fd73f40db10fcc195037bf1d",
+    "projection": 3
+  },
+  "S08_CRLL": {
+    "word": "LLRRLLRR",
+    "outward": "LLRRLLRR",
+    "J": 8,
+    "orbit_edges": 882,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 4,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "1cd494d0b2fdfc5cc222a0bd59a12bcb407a6fd44556a142ababe9cc9b42c395",
+    "projection": 3
+  },
+  "S11_CRLL": {
+    "word": "LLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRR",
+    "J": 12,
+    "orbit_edges": 1166,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "cfaa1a6bbe60106e19dbce47852cf75225998afcc0ef8547424d0b2eb130603b",
+    "projection": 3
+  },
+  "E05_CRLL": {
+    "word": "LLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRR",
+    "J": 16,
+    "orbit_edges": 1498,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "4805f37b96ea851fb327bfeba7587c3bab58a21fe63e8b43dbd53cdab9c493a6",
+    "projection": 3
+  },
+  "S08_CRLR": {
+    "word": "LLRRLLRR",
+    "outward": "LLRRLLRR",
+    "J": 8,
+    "orbit_edges": 875,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 4,
+    "coefficients": null
+  },
+  "S11_CRLR": {
+    "word": "LLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRR",
+    "J": 12,
+    "orbit_edges": 1166,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "E05_CRLR": {
+    "word": "LLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRR",
+    "J": 16,
+    "orbit_edges": 1494,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S08_CRLLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2214,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "39c83c230788271c38e050a47dd79b7b5c96070bcb3a0f28a7fcf9d481191452",
+    "projection": 3
+  },
+  "S11_CRLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 15,
+    "right": 15,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "82c9ada58f7aa406e146a15a1168a06ae832f8b1376bd1b300adb30905c20d5f",
+    "projection": 3
+  },
+  "E05_CRLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3746,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "ca140cea0874ad2bca6dbec5dd1743ba73d8a39c6228aee9af43cd92984a3a8a",
+    "projection": 3
+  },
+  "S08_CRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2196,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2186,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLL": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1331,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "31ffe4c4f4347395c1a8156d046408a228e0086c83ae98477a14a91f48a2ac1e",
+    "projection": 3
+  },
+  "S11_CRLLLL": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1749,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "f18939ee1e358d408e107370ced099c9321b66dc7bdf6db7dcbdaa9289adeae5",
+    "projection": 3
+  },
+  "E05_CRLLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2249,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "bcf7fe40f68a84b12f6fcc4aa680f068ec3b3b3e957f1f992a998bffbd80009e",
+    "projection": 3
+  },
+  "S08_CRLLLR": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1321,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "S11_CRLLLR": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1750,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "E05_CRLLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2245,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "S08_CRLLRL": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1317,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "S11_CRLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1750,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "E05_CRLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2245,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "S08_CRLLRR": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1317,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "S11_CRLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1749,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "E05_CRLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "S08_CRLRRR": {
+    "word": "LLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRR",
+    "J": 12,
+    "orbit_edges": 1312,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "S11_CRLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRR",
+    "J": 18,
+    "orbit_edges": 1749,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "E05_CRLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 24,
+    "orbit_edges": 2242,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "S08_CRLLLLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3110,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "8a661abcd549303af3f97d532bd064f07f3f32379562cd9005e573e9ed59a938",
+    "projection": 3
+  },
+  "S11_CRLLLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4082,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "d0da620748417dbe3750a71181de158241a61c40e7b4efa8249afd340ff3bb23",
+    "projection": 3
+  },
+  "E05_CRLLLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "2f9108109abd023b9bdd3f55e55410a7417f4e4b85ab060b0a872a0e81787312",
+    "projection": 3
+  },
+  "S08_CRLLLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3092,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLLLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4082,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLLLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5240,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLLLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3084,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "42bf1998caf652450d8b7bae78653d7062a0aed22f2967676d52755d101bd6c4",
+    "projection": 3
+  },
+  "S11_CRLLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4086,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "1d078385404ff832a8be0cc0901d096960a7f6b1a39c5b367ed35f75a0a65089",
+    "projection": 3
+  },
+  "E05_CRLLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5242,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "a45b5c8b534fd58d1564fc0dec4ea5c82d56a6bd3c32901599a51b1b73e432a0",
+    "projection": 3
+  },
+  "S08_CRLLLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3080,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4080,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5238,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3070,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4086,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5234,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3080,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4082,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5242,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3072,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4084,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5236,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3066,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4082,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5232,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3060,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "S11_CRLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4080,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5232,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLLLLLL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1779,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "8bdf3cd96038efe6401704ab075d01e33802d77433fd3a78ccbcd7a099838ac0",
+    "projection": 3
+  },
+  "S11_CRLLLLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2333,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "b34fcf3ae410254e79e7570088ef8c270eb4d8c39c26e44266fa12b753f73285",
+    "projection": 3
+  },
+  "E05_CRLLLLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 3001,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "01b17350799a6a9d5de5a929b4275e621eb153491ae08d9c9d427b6e52cd1a8c",
+    "projection": 3
+  },
+  "S08_CRLLLLLR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1770,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2333,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2996,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLLRL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1767,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2334,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2996,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLLRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1767,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2331,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2994,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLRLL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1764,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "a9206905ba6dc519971570ac682ca74561c4cda13ce5d91bab15bdc2ff3285ce",
+    "projection": 3
+  },
+  "S11_CRLLLRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "8b9d2ace38092227ea849843a59e4d4d24435611b91d7223103dfd1a9efeb859",
+    "projection": 3
+  },
+  "E05_CRLLLRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2996,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "fe04e411aa206e4b62dff45644612bb2e5a07f84b1575a063565bb3d7ab4e104",
+    "projection": 3
+  },
+  "S08_CRLLLRLR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1758,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2334,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2993,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLRRL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1764,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2333,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2996,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLRRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1759,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2993,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLRLRL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1757,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2334,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2993,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLRLRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1753,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2334,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2992,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLRRLR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1755,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2333,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2992,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLRRRL": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1757,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2333,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2993,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLRRRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1754,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2992,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLRRLRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1752,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLRRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2331,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLRRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2992,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLRRRLR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1752,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": null
+  },
+  "S11_CRLRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2989,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLRRRRR": {
+    "word": "LLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRR",
+    "J": 16,
+    "orbit_edges": 1751,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 8,
+    "right": 8,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "coefficients_from": "A02"
+  },
+  "S11_CRLRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 24,
+    "orbit_edges": 2332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": null
+  },
+  "E05_CRLRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 32,
+    "orbit_edges": 2990,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "S08_CRLLLLLLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 4006,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "91e1fb95256769d6f66816847dc564556b2970f84d9ef1ea814191a44143cbac",
+    "projection": 3
+  },
+  "S11_CRLLLLLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "8d1a854d767602923d4bf056ab7a1d60524ba17f07d37e4cdb3e44fc865e4079",
+    "projection": 3
+  },
+  "E05_CRLLLLLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6754,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "0d206224d7d3217519efa2831436ebc2b3461559de2a8f686b498e52f170c47d",
+    "projection": 3
+  },
+  "S08_CRLLLLLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3988,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3982,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "ea806f73d2e2d5560933a74f39bbe775ce425968c05e335622cee00359c4e5dd",
+    "projection": 3
+  },
+  "S11_CRLLLLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "296d923929056897d2711188583df87572b130feef9ff720c821fca17ea7b886",
+    "projection": 3
+  },
+  "E05_CRLLLLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "sha256": "a0cab27ba1fdb826e13ec3d7858dcffef45da1fb2ac6ce070afc4f5c84d808b7",
+    "projection": 3
+  },
+  "S08_CRLLLLLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3982,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5246,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3978,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3966,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3978,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3968,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3960,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3960,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "268f5531749160c5bdcd2e15c237392b4b1de4f349e13974d3310a284d872063",
+    "projection": 3
+  },
+  "S11_CRLLLRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5254,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "c490152869e6e3f86c40c7f5a7cca8e0aeb4238e0eeb261f543958650df256c3",
+    "projection": 3
+  },
+  "E05_CRLLLRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": [
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -6,
+        -2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    "sha256": "ebef17cfc80616f19ec81114366edff72405aa81e3148dd1f1b41ec677f27ac2",
+    "projection": 3
+  },
+  "S08_CRLLLRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3956,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3976,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3958,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3960,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3956,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3946,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5254,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6728,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3952,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3948,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6732,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3958,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3954,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3948,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3944,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5252,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6732,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3948,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6734,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3946,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLLRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5246,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLLRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6732,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3942,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLRRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5250,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6726,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3942,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLRRLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5246,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6728,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3942,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLRRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6726,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3938,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5248,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6728,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLLLLLLLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2227,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "4838b90819b10d6f607caa5dbb26dbbd7884dee5e9a6a99544c2b8aaab0f7523",
+    "projection": 3
+  },
+  "S11_CRLLLLLLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "9c1915139ea21860dabe5c5f83fbc3e7c106b6732edfc1d778c7f8ca17e67904",
+    "projection": 3
+  },
+  "E05_CRLLLLLLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3753,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "22f1bb1ba91f00fc440d0b9b202202587617a7209ccc77a7460f09ad734dcd07",
+    "projection": 3
+  },
+  "S08_CRLLLLLLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2218,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLLLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2215,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLLLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2215,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3746,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLLRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2213,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "0240519745a60587f57e970473a4f4a8ccd83b52b4a28427742d66f94d801809",
+    "projection": 3
+  },
+  "S11_CRLLLLLRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "fc80b3e54f93cac92fd86499a3323396a779fb3ee4ba3dad07965d716bcc8987",
+    "projection": 3
+  },
+  "E05_CRLLLLLRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3747,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        -8,
+        -1
+      ],
+      [
+        -6,
+        1
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "sha256": "0f18d9b8944fc924824c264cec24c5a1fda11e8011a2737e46288fb0781071db",
+    "projection": 3
+  },
+  "S08_CRLLLLLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2207,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2213,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2208,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2214,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3746,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2205,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2205,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2202,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2212,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3746,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2204,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2205,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLLRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2203,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2913,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRLLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2201,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2920,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRLLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2199,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRLRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2203,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        -14,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -4,
+        1
+      ]
+    ],
+    "sha256": "eb6d13202ef04b21cd762d498bffa928d4cdd3526ea0361a31a96e0e83277b3a",
+    "projection": 3
+  },
+  "S11_CRLLLRLRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": [
+      [
+        -14,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -4,
+        1
+      ]
+    ],
+    "sha256": "39b46aeb2d100765a0a7ba2e1b5dbdbd6f4a83c0a6c4d535fa78c63f0697df43",
+    "projection": 3
+  },
+  "E05_CRLLLRLRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        -14,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -4,
+        1
+      ]
+    ],
+    "sha256": "aae9eb03cf487734451865ca039509e9e5d8d07ed39c0b8f1516c78570e478c4",
+    "projection": 3
+  },
+  "S08_CRLLLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2195,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2200,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2196,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2204,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3743,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2201,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2198,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRLL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2203,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRLL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRLL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2195,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2197,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLLRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2197,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLLRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2913,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLLRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRLRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2194,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        -1
+      ]
+    ],
+    "sha256": "d761ef7f90d4a17923bdb2643415274ef4a1ac1bc94b552d9574a643e9c60fee",
+    "projection": 3
+  },
+  "S11_CRLLRLRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": [
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        -1
+      ]
+    ],
+    "sha256": "b0b3a87cc5b73e47b8daaa4d6021fec096fc52e125db872eb2b6b5f7cc6dd5d7",
+    "projection": 3
+  },
+  "E05_CRLLRLRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        -1
+      ]
+    ],
+    "sha256": "c1238559e3349b6c468eb55c85862f5b76c72de3702a8565c31a7542d0b17784",
+    "projection": 3
+  },
+  "S08_CRLLRLRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2192,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRLRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRLRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRLRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2191,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRLRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2193,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRLRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRLRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRLRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2190,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRLLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2199,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRLLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRLLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRLLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2198,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRLLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRLLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2192,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRLRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2198,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRLRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRLRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3744,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRLRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2193,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRLRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRLRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRLLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2195,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRLLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRLLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRLRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2195,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRLRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2919,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRLRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2192,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2917,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2190,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRRRL": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2193,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRRRL": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRRRL": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3741,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLLRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2192,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLLRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLLRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3740,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRLRLRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2187,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLRRLRLRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRLRLRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3738,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRLRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2191,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLRRLRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRLRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3738,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRLRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2189,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLRRLRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2914,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRLRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3739,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2188,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        -14,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -10,
+        -1
+      ],
+      [
+        -8,
+        1
+      ],
+      [
+        -4,
+        1
+      ]
+    ],
+    "coefficients_from": "A04"
+  },
+  "S11_CRLRRRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2916,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3737,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2190,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3737,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRR",
+    "J": 20,
+    "orbit_edges": 2187,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 10,
+    "right": 10,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "coefficients_from": "A01"
+  },
+  "S11_CRLRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 30,
+    "orbit_edges": 2915,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 40,
+    "orbit_edges": 3738,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 44,
+    "orbit_edges": 4810,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 22,
+    "right": 22,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 66,
+    "orbit_edges": 6414,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 33,
+    "right": 33,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 88,
+    "orbit_edges": 8224,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 44,
+    "right": 44,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 24,
+    "orbit_edges": 2623,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "d605bc5ffc896fe946158b95a0f2bf220a6f8f1034dff403950f022fec9c93d6",
+    "projection": 3
+  },
+  "S11_CRLRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 36,
+    "orbit_edges": 3498,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 48,
+    "orbit_edges": 4486,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 24,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 52,
+    "orbit_edges": 5682,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 26,
+    "right": 26,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 78,
+    "orbit_edges": 7578,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 39,
+    "right": 39,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 104,
+    "orbit_edges": 9720,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 52,
+    "right": 52,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3059,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 14,
+    "right": 14,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "1026c397b680e5a8e37ced2fb1fa76045d5370b9fbbf0133f9a76fdef2881120",
+    "projection": 3
+  },
+  "S11_CRLRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4081,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5234,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 60,
+    "orbit_edges": 6554,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 30,
+    "right": 30,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 90,
+    "orbit_edges": 8742,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 45,
+    "right": 45,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 120,
+    "orbit_edges": 11216,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 60,
+    "right": 60,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 32,
+    "orbit_edges": 3495,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "244c860df4b5af67c1576d6830a1cb4f470e5d591918c4532f7d7e825eef44b1",
+    "projection": 3
+  },
+  "S11_CRLRRRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 48,
+    "orbit_edges": 4662,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 24,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 64,
+    "orbit_edges": 5982,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 32,
+    "right": 32,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 68,
+    "orbit_edges": 7426,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 34,
+    "right": 34,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 102,
+    "orbit_edges": 9906,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 51,
+    "right": 51,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 136,
+    "orbit_edges": 12712,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 68,
+    "right": 68,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3931,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 18,
+    "right": 18,
+    "coefficients": [
+      [
+        0,
+        1
+      ]
+    ],
+    "sha256": "ee13e29ee1d938af3f048254486b9f7a5c630b2406a4a0584710fdbaf0332408",
+    "projection": 3
+  },
+  "S11_CRLRRRRRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5244,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6730,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 76,
+    "orbit_edges": 8298,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 38,
+    "right": 38,
+    "coefficients": null
+  },
+  "S11_CRLRRRRRRRRRRRRRRRR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 114,
+    "orbit_edges": 11070,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 57,
+    "right": 57,
+    "coefficients": null
+  },
+  "E05_CRLRRRRRRRRRRRRRRRR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 152,
+    "orbit_edges": 14208,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 76,
+    "right": 76,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 24,
+    "orbit_edges": 2629,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 12,
+    "coefficients": [
+      [
+        -20,
+        -1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -8,
+        1
+      ]
+    ],
+    "sha256": "6609e5c15f9dc2b133db74c2f0d295ecc39778f1a32626bfc4e08f3e9a911a69",
+    "projection": 3
+  },
+  "S11_CRLRRRLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 36,
+    "orbit_edges": 3499,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 48,
+    "orbit_edges": 4484,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 24,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 28,
+    "orbit_edges": 3066,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 14,
+    "right": 14,
+    "coefficients": [
+      [
+        -28,
+        -1
+      ],
+      [
+        -16,
+        1
+      ],
+      [
+        -12,
+        1
+      ]
+    ],
+    "sha256": "387483ff107422f6b9735227f4d9c9bbf599147d0d925d0efbb6179ae603150c",
+    "projection": 3
+  },
+  "S11_CRLRRRLRLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 42,
+    "orbit_edges": 4083,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 21,
+    "right": 21,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 56,
+    "orbit_edges": 5231,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 28,
+    "right": 28,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 32,
+    "orbit_edges": 3505,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 16,
+    "coefficients": [
+      [
+        -36,
+        -1
+      ],
+      [
+        -32,
+        -1
+      ],
+      [
+        -30,
+        1
+      ],
+      [
+        -28,
+        -1
+      ],
+      [
+        -26,
+        1
+      ],
+      [
+        -22,
+        1
+      ],
+      [
+        -18,
+        1
+      ]
+    ],
+    "sha256": "2f647a5383e12c0d3a82a875c3e13e9657ab72dfb60f5531caf497ee249c4437",
+    "projection": 3
+  },
+  "S11_CRLRRRLRLRLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 48,
+    "orbit_edges": 4667,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 24,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLRLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 64,
+    "orbit_edges": 5978,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 32,
+    "right": 32,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 36,
+    "orbit_edges": 3942,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 18,
+    "right": 18,
+    "coefficients": [
+      [
+        -46,
+        -1
+      ],
+      [
+        -42,
+        -1
+      ],
+      [
+        -40,
+        1
+      ],
+      [
+        -38,
+        -1
+      ],
+      [
+        -36,
+        1
+      ],
+      [
+        -34,
+        -1
+      ],
+      [
+        -32,
+        1
+      ],
+      [
+        -28,
+        1
+      ],
+      [
+        -24,
+        1
+      ]
+    ],
+    "sha256": "27fe8ae63beb789c0a3351c98ccef2682fe8155835a1393b3b751c1e1ffc61d1",
+    "projection": 3
+  },
+  "S11_CRLRRRLRLRLRLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 54,
+    "orbit_edges": 5251,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLRLRLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 72,
+    "orbit_edges": 6725,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLRLRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 40,
+    "orbit_edges": 4380,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 20,
+    "coefficients": [
+      [
+        -56,
+        -1
+      ],
+      [
+        -52,
+        -1
+      ],
+      [
+        -40,
+        1
+      ],
+      [
+        -36,
+        1
+      ],
+      [
+        -32,
+        1
+      ]
+    ],
+    "sha256": "0b6e66e6a51eeaac62ba71dabc26626c6bf9766bf315ab5cb9c018b0691f9ff8",
+    "projection": 3
+  },
+  "S11_CRLRRRLRLRLRLRLRLRLR": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 60,
+    "orbit_edges": 5835,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 30,
+    "right": 30,
+    "coefficients": null
+  },
+  "E05_CRLRRRLRLRLRLRLRLRLR": {
+    "word": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "outward": "LLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRR",
+    "J": 80,
+    "orbit_edges": 7472,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 40,
+    "right": 40,
+    "coefficients": null
+  },
+  "S08_CRLRRRRRRRRRRRRRRRRRRR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 44,
+    "orbit_edges": 4803,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 22,
+    "right": 22,
+    "coefficients": null
+  },
+  "S08_CRLRRRLRLRLRLRLRLRLRLR": {
+    "word": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "outward": "LLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRR",
+    "J": 44,
+    "orbit_edges": 4818,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 22,
+    "right": 22,
+    "coefficients": [
+      [
+        -68,
+        -1
+      ],
+      [
+        -64,
+        -1
+      ],
+      [
+        -48,
+        1
+      ],
+      [
+        -44,
+        1
+      ],
+      [
+        -40,
+        1
+      ]
+    ],
+    "sha256": "0783d9b8542dd6996bcbc701069c2d8a74ffdca5be97b6d3317dc8de03c0d8c5",
+    "projection": 3
+  },
+  "K3": {
+    "word": "RRR",
+    "outward": "RRR",
+    "J": 3,
+    "orbit_edges": 359,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 0,
+    "right": 3,
+    "coefficients": null
+  },
+  "K4": {
+    "word": "RRRR",
+    "outward": "RRRR",
+    "J": 4,
+    "orbit_edges": 384,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 0,
+    "right": 4,
+    "coefficients": null
+  },
+  "K5": {
+    "word": "LLLRRR",
+    "outward": "LLLRRR",
+    "J": 6,
+    "orbit_edges": 584,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 3,
+    "right": 3,
+    "coefficients": null
+  },
+  "K6": {
+    "word": "LLLLRRR",
+    "outward": "LLLLRRR",
+    "J": 7,
+    "orbit_edges": 668,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 3,
+    "coefficients": null
+  },
+  "K7": {
+    "word": "LLLLRRRR",
+    "outward": "LLLLRRRR",
+    "J": 8,
+    "orbit_edges": 748,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 4,
+    "right": 4,
+    "coefficients": null
+  },
+  "K8": {
+    "word": "LLLLLRRR",
+    "outward": "LLLLLRRR",
+    "J": 8,
+    "orbit_edges": 817,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 5,
+    "right": 3,
+    "coefficients": null
+  },
+  "K9": {
+    "word": "RRRRRRRRR",
+    "outward": "RRRRRRRRR",
+    "J": 9,
+    "orbit_edges": 859,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 0,
+    "right": 9,
+    "coefficients": null
+  },
+  "K10": {
+    "word": "LLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRR",
+    "J": 12,
+    "orbit_edges": 1166,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "K11": {
+    "word": "LLLLLRRRRR",
+    "outward": "LLLLLRRRRR",
+    "J": 10,
+    "orbit_edges": 1100,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 5,
+    "right": 5,
+    "coefficients": null
+  },
+  "K12": {
+    "word": "LLLLRRRRRRRRR",
+    "outward": "LLLLRRRRRRRRR",
+    "J": 13,
+    "orbit_edges": 1231,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 9,
+    "coefficients": null
+  },
+  "K13": {
+    "word": "LLLLLLLRRRRRRR",
+    "outward": "LLLLLLLRRRRRRR",
+    "J": 14,
+    "orbit_edges": 1324,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 7,
+    "right": 7,
+    "coefficients": null
+  },
+  "K14": {
+    "word": "LLLLLRRRRRRRR",
+    "outward": "LLLLLRRRRRRRR",
+    "J": 13,
+    "orbit_edges": 1270,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 5,
+    "right": 8,
+    "coefficients": null
+  },
+  "K15": {
+    "word": "LLLLLLRRRRRR",
+    "outward": "LLLLLLRRRRRR",
+    "J": 12,
+    "orbit_edges": 1448,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 6,
+    "right": 6,
+    "coefficients": null
+  },
+  "K16": {
+    "word": "LLLLLLLRRRRRRRRR",
+    "outward": "LLLLLLLRRRRRRRRR",
+    "J": 16,
+    "orbit_edges": 1618,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 7,
+    "right": 9,
+    "coefficients": null
+  },
+  "K17": {
+    "word": "LLLLLRRRRRLLLLRRRR",
+    "outward": "LLLLLRRRRRLLLLRRRR",
+    "J": 18,
+    "orbit_edges": 1827,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 9,
+    "coefficients": null
+  },
+  "K18": {
+    "word": "LLLLLLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLRRRRRR",
+    "J": 17,
+    "orbit_edges": 1649,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 11,
+    "right": 6,
+    "coefficients": null
+  },
+  "K19": {
+    "word": "LLLRRRRRRRRRRRRRRR",
+    "outward": "LLLRRRRRRRRRRRRRRR",
+    "J": 18,
+    "orbit_edges": 1790,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 3,
+    "right": 15,
+    "coefficients": null
+  },
+  "K20": {
+    "word": "LLLLRRRRRRRRRRRRRRRR",
+    "outward": "LLLLRRRRRRRRRRRRRRRR",
+    "J": 20,
+    "orbit_edges": 1924,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 4,
+    "right": 16,
+    "coefficients": null
+  },
+  "K21": {
+    "word": "LLLLLRRRRRLLLRRRRLLLRRR",
+    "outward": "LLLLLRRRRRLLLRRRRLLLRRR",
+    "J": 23,
+    "orbit_edges": 2312,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 11,
+    "right": 12,
+    "coefficients": null
+  },
+  "K22": {
+    "word": "LLLRRLLRRRRRLLRRRRRRR",
+    "outward": "LLLRRLLRRRRRLLRRRRRRR",
+    "J": 21,
+    "orbit_edges": 2173,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 7,
+    "right": 14,
+    "coefficients": null
+  },
+  "K23": {
+    "word": "LLLLLLLRRRRRRRRRRLLLLLRRR",
+    "outward": "LLLLLLLRRRRRRRRRRLLLLLRRR",
+    "J": 25,
+    "orbit_edges": 2384,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 13,
+    "coefficients": null
+  },
+  "K24": {
+    "word": "LLLRRRLLLRRRLLLRRRRRRRRRRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRRRRRRRRRR",
+    "J": 27,
+    "orbit_edges": 2606,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 9,
+    "right": 18,
+    "coefficients": null
+  },
+  "K25": {
+    "word": "LLLLLLRRRRLLLLRRRRRRLLLLRRRR",
+    "outward": "LLLLLLRRRRLLLLRRRRRRLLLLRRRR",
+    "J": 28,
+    "orbit_edges": 2638,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "K26": {
+    "word": "LLLLLLLLLLRRRRRRLLRRRRRRR",
+    "outward": "LLLLLLLLLLRRRRRRLLRRRRRRR",
+    "J": 25,
+    "orbit_edges": 2496,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 13,
+    "coefficients": null
+  },
+  "K27": {
+    "word": "LLLLLLLRRLLLLRRRRRRLLLLRRR",
+    "outward": "LLLLLLLRRLLLLRRRRRRLLLLRRR",
+    "J": 26,
+    "orbit_edges": 2730,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 15,
+    "right": 11,
+    "coefficients": null
+  },
+  "K28": {
+    "word": "LLLLLLRRRLLRRRRLLRRLLLRRLLLRR",
+    "outward": "LLLLLLRRRLLRRRRLLRRLLLRRLLLRR",
+    "J": 29,
+    "orbit_edges": 2982,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 13,
+    "coefficients": null
+  },
+  "K29": {
+    "word": "LLLLLLLLLLLLLLRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLRRRRRRRRRRRRRR",
+    "J": 28,
+    "orbit_edges": 2654,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 14,
+    "right": 14,
+    "coefficients": null
+  },
+  "K30": {
+    "word": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "outward": "LLLRRRLLLRRRLLLRRRLLLRRRLLLRRRLLLRRR",
+    "J": 36,
+    "orbit_edges": 3499,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 18,
+    "right": 18,
+    "coefficients": null
+  },
+  "K31": {
+    "word": "LLLLLLLLLLLLLLLRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLRRRRRRRRRRRRRRR",
+    "J": 30,
+    "orbit_edges": 2880,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 15,
+    "right": 15,
+    "coefficients": null
+  },
+  "K32": {
+    "word": "LLLLLLLLLRRLLLRRLLLLLLLRRRRRRR",
+    "outward": "LLLLLLLLLRRLLLRRLLLLLLLRRRRRRR",
+    "J": 30,
+    "orbit_edges": 3136,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 19,
+    "right": 11,
+    "coefficients": null
+  },
+  "K33": {
+    "word": "LLLLLLRRRLLRRLLLRRRRRRLLLRRLLRRR",
+    "outward": "LLLLLLRRRLLRRLLLRRRRRRLLLRRLLRRR",
+    "J": 32,
+    "orbit_edges": 3292,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 16,
+    "right": 16,
+    "coefficients": null
+  },
+  "K34": {
+    "word": "LLLLLLLLLLLLLLLLRRRRRRLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRRRRLLLLRRRRRR",
+    "J": 32,
+    "orbit_edges": 3136,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 12,
+    "coefficients": null
+  },
+  "K35": {
+    "word": "LLLLLLLLLLLLRRRRRRLLLLLLLRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRRLLLLLLLRRRRRRRRRRRR",
+    "J": 37,
+    "orbit_edges": 3551,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 19,
+    "right": 18,
+    "coefficients": null
+  },
+  "K36": {
+    "word": "LLLLLLLLLRRRLLLLLLLRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLRRRLLLLLLLRRRRRRRRRRRRRRR",
+    "J": 34,
+    "orbit_edges": 3418,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 16,
+    "right": 18,
+    "coefficients": null
+  },
+  "K37": {
+    "word": "LLLLLLLLLRRRRLLLLLLLRRRRRRRRRLLLLRRRRRRR",
+    "outward": "LLLLLLLLLRRRRLLLLLLLRRRRRRRRRLLLLRRRRRRR",
+    "J": 40,
+    "orbit_edges": 3862,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 20,
+    "right": 20,
+    "coefficients": null
+  },
+  "K38": {
+    "word": "LLLLLLLLLRRRRLLLRRRLLLRRRLLLRRLLLLLRRR",
+    "outward": "LLLLLLLLLRRRRLLLRRRLLLRRRLLLRRLLLLLRRR",
+    "J": 38,
+    "orbit_edges": 3918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 23,
+    "right": 15,
+    "coefficients": null
+  },
+  "K39": {
+    "word": "LLLLLRRRLLLRRRLLLRRRRRLLLLRRLLLRRLLLRRRR",
+    "outward": "LLLLLRRRLLLRRRLLLRRRRRLLLLRRLLLRRLLLRRRR",
+    "J": 40,
+    "orbit_edges": 4056,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 21,
+    "right": 19,
+    "coefficients": null
+  },
+  "K40": {
+    "word": "LLLLLLLLLLRRLLRRRRLLLLLLRRRRRRRLLLLLLRRRRR",
+    "outward": "LLLLLLLLLLRRLLRRRRLLLLLLRRRRRRRLLLLLLRRRRR",
+    "J": 42,
+    "orbit_edges": 4177,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 18,
+    "coefficients": null
+  },
+  "K41": {
+    "word": "LLLLLLLRRRLLLLLLLRRRLLLRRRRRRRLLLRRRRRRRLLLRRR",
+    "outward": "LLLLLLLRRRLLLLLLLRRRLLLRRRRRRRLLLRRRRRRRLLLRRR",
+    "J": 46,
+    "orbit_edges": 4504,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 23,
+    "right": 23,
+    "coefficients": null
+  },
+  "K42": {
+    "word": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "J": 41,
+    "orbit_edges": 3919,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 12,
+    "right": 29,
+    "coefficients": null
+  },
+  "K43": {
+    "word": "LLLLLLLRRRRLLLLLLRRRRLLRRRRRRRLLLLRRRRRRLLLLRR",
+    "outward": "LLLLLLLRRRRLLLLLLRRRRLLRRRRRRRLLLLRRRRRRLLLLRR",
+    "J": 46,
+    "orbit_edges": 4458,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 23,
+    "right": 23,
+    "coefficients": null
+  },
+  "K44": {
+    "word": "LLLLLLLLLLLLLLLLRRRRRRRRRLLLLLLLLRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRRRRRRRLLLLLLLLRRRRRRRRRR",
+    "J": 43,
+    "orbit_edges": 4191,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 24,
+    "right": 19,
+    "coefficients": null
+  },
+  "K45": {
+    "word": "LLLLLLLLLRRLLRRRLLLLLLLLRRRRRRRRRLLRRLLLRRRRRRRR",
+    "outward": "LLLLLLLLLRRLLRRRLLLLLLLLRRRRRRRRRLLRRLLLRRRRRRRR",
+    "J": 48,
+    "orbit_edges": 4834,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 24,
+    "right": 24,
+    "coefficients": null
+  },
+  "K46": {
+    "word": "LLLLLLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "J": 45,
+    "orbit_edges": 4344,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 19,
+    "right": 26,
+    "coefficients": null
+  },
+  "K47": {
+    "word": "LLLLLLLLLRRRLLLLLLLLRRRLLLRRRRRRRRRLLLRRRRRRRRLLLRRR",
+    "outward": "LLLLLLLLLRRRLLLLLLLLRRRLLLRRRRRRRRRLLLRRRRRRRRLLLRRR",
+    "J": 52,
+    "orbit_edges": 5024,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 26,
+    "right": 26,
+    "coefficients": null
+  },
+  "K48": {
+    "word": "LLLLLLLLRRRLLLRRRRRRRRRRLLRRLLLLLRRRRRRRLLLRRRRRR",
+    "outward": "LLLLLLLLRRRLLLRRRRRRRRRRLLRRLLLLLRRRRRRRLLLRRRRRR",
+    "J": 49,
+    "orbit_edges": 4928,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 21,
+    "right": 28,
+    "coefficients": null
+  },
+  "K49": {
+    "word": "LLLLLLRRLLLLLRRRRRRLLLLRRRRRRLLRRRRRLLLLLLRRRR",
+    "outward": "LLLLLLRRLLLLLRRRRRRLLLLRRRRRRLLRRRRRLLLLLLRRRR",
+    "J": 46,
+    "orbit_edges": 4736,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 23,
+    "right": 23,
+    "coefficients": null
+  },
+  "K50": {
+    "word": "LLLLLLRRRLLLLRRRRLLLLRRRRLLRRLLLLLRRRRRLLLLRRRRLLLLLRR",
+    "outward": "LLLLLLRRRLLLLRRRRLLLLRRRRLLRRLLLLLRRRRRLLLLRRRRLLLLLRR",
+    "J": 54,
+    "orbit_edges": 5253,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 30,
+    "right": 24,
+    "coefficients": null
+  },
+  "K51": {
+    "word": "LLLLLRRRRLLLLRRRRLLLLLRRRRLLLRRRRRLLLLRRRRLLLLRRRRRLLLLRRR",
+    "outward": "LLLLLRRRRLLLLRRRRLLLLLRRRRLLLRRRRRLLLLRRRRLLLLRRRRRLLLLRRR",
+    "J": 58,
+    "orbit_edges": 5532,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 29,
+    "right": 29,
+    "coefficients": null
+  },
+  "K52": {
+    "word": "LLLLLRRRRRLLLLLRRRRRRRRRLLLLRRRRRRRRRRRRRRRLLLRRRRR",
+    "outward": "LLLLLRRRRRLLLLLRRRRRRRRRLLLLRRRRRRRRRRRRRRRLLLRRRRR",
+    "J": 51,
+    "orbit_edges": 5173,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 17,
+    "right": 34,
+    "coefficients": null
+  },
+  "K53": {
+    "word": "LLLLLLLLLLLLLRRRRRLLLLRRRLLRRRRRRRRRRRRRLLLLLRRRRLLLRR",
+    "outward": "LLLLLLLLLLLLLRRRRRLLLLRRRLLRRRRRRRRRRRRRLLLLLRRRRLLLRR",
+    "J": 54,
+    "orbit_edges": 5332,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 27,
+    "right": 27,
+    "coefficients": null
+  },
+  "K54": {
+    "word": "LLLLLLLLLLLLLRRRRLLLLLLRRRRRLLLLLRRRRRRRRRRLLLLLRRRRRRR",
+    "outward": "LLLLLLLLLLLLLRRRRLLLLLLRRRRRLLLLLRRRRRRRRRRLLLLLRRRRRRR",
+    "J": 55,
+    "orbit_edges": 5476,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 29,
+    "right": 26,
+    "coefficients": null
+  },
+  "K55": {
+    "word": "LLLLLLLLRRRRRRRRRRRLLLLLLRRRRRRRRRRRRRRRLLLLLLRRRRRR",
+    "outward": "LLLLLLLLRRRRRRRRRRRLLLLLLRRRRRRRRRRRRRRRLLLLLLRRRRRR",
+    "J": 52,
+    "orbit_edges": 5077,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 32,
+    "coefficients": null
+  },
+  "K56": {
+    "word": "LLLLLLLLLLLLLLRRRRRRRRRRLLLRRRRRRRLLLLLLLLRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLRRRRRRRRRRLLLRRRRRRRLLLLLLLLRRRRRRRRRRR",
+    "J": 53,
+    "orbit_edges": 5264,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 25,
+    "right": 28,
+    "coefficients": null
+  },
+  "K57": {
+    "word": "LLLLLLLLLLLLLLRRRRRLLRRRRRRRRRRLLLLLLLLLLLLRRRLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLLRRRRRLLRRRRRRRRRRLLLLLLLLLLLLRRRLLLLLLRRRRRR",
+    "J": 58,
+    "orbit_edges": 5802,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 34,
+    "right": 24,
+    "coefficients": null
+  },
+  "K58": {
+    "word": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRLLLLLRRRRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRLLLLLRRRRRRRR",
+    "J": 59,
+    "orbit_edges": 5784,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 22,
+    "right": 37,
+    "coefficients": null
+  },
+  "K59": {
+    "word": "LLLLLLLRRRLLLRRRLLLLLLLRRRRRLLLLLLRRLLRRLLRRRRRRLLLLLRRRLLRR",
+    "outward": "LLLLLLLRRRLLLRRRLLLLLLLRRRRRLLLLLLRRLLRRLLRRRRRRLLLLLRRRLLRR",
+    "J": 60,
+    "orbit_edges": 6168,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 34,
+    "right": 26,
+    "coefficients": null
+  },
+  "K60": {
+    "word": "LLLLLLLLLLLLLRRRRLLLRRRRRRRLLRRRRRRRRLLLLRRRLLLRRRRRRLLLLLLLRRRR",
+    "outward": "LLLLLLLLLLLLLRRRRLLLRRRRRRRLLRRRRRRRRLLLLRRRLLLRRRRRRLLLLLLLRRRR",
+    "J": 64,
+    "orbit_edges": 6209,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 32,
+    "right": 32,
+    "coefficients": null
+  },
+  "K61": {
+    "word": "LLLLLLLLLLLLLRRRLLLRRRRRRRLLLLLLRRRRRRRRRRRRRLLLRRRLLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLRRRLLLRRRRRRRLLLLLLRRRRRRRRRRRRRLLLRRRLLLLLLLRRRRRR",
+    "J": 64,
+    "orbit_edges": 6408,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 32,
+    "right": 32,
+    "coefficients": null
+  },
+  "K62": {
+    "word": "LLLLLLLLLLLLLLLLRRRLLLRRRLLLLRRRRRLLLLRRRRRRLLLRRRRRLLRRRRLLLRRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRLLLRRRLLLLRRRRRLLLLRRRRRRLLLRRRRRLLRRRRLLLRRRR",
+    "J": 65,
+    "orbit_edges": 6553,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 35,
+    "right": 30,
+    "coefficients": null
+  },
+  "K63": {
+    "word": "LLLLLLLLLLLLLLLLLLRRRRLLLRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLRRRRLLLRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRRRRRRRRR",
+    "J": 65,
+    "orbit_edges": 6438,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 34,
+    "right": 31,
+    "coefficients": null
+  },
+  "K64": {
+    "word": "LLLLLLLLLLRRRRLLRRRRRRLLLRRLLLLLRRRRRRRRRLLLLRRRRRLLLRRRRRRRRLLLLRRR",
+    "outward": "LLLLLLLLLLRRRRLLRRRRRRLLLRRLLLLLRRRRRRRRRLLLLRRRRRLLLRRRRRRRRLLLLRRR",
+    "J": 68,
+    "orbit_edges": 6594,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 31,
+    "right": 37,
+    "coefficients": null
+  },
+  "K65": {
+    "word": "LLLLLLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRRLLRRRRRRRRRLLLRRRRRRRR",
+    "outward": "LLLLLLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRLLLLRRRRRLLRRRRRRRRRLLLRRRRRRRR",
+    "J": 68,
+    "orbit_edges": 6728,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 30,
+    "right": 38,
+    "coefficients": null
+  },
+  "K66": {
+    "word": "LLLLLRRRRLLRRLLRRLLRRRRRRRRRRLLLLRRRRRRLLLLRRLLLRRRRLLRRRLLLLRRRRLLLLRR",
+    "outward": "LLLLLRRRRLLRRLLRRLLRRRRRRRRRRLLLLRRRRRRLLLLRRLLLRRRRLLRRRLLLLRRRRLLLLRR",
+    "J": 71,
+    "orbit_edges": 7033,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 32,
+    "right": 39,
+    "coefficients": null
+  },
+  "K67": {
+    "word": "LLLLLLLLLLLLLRRRRRRRLLLRRRRRRRLLLLLLRRRRRRRRRRRRRLLLLLLLRRRLLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLRRRRRRRLLLRRRRRRRLLLLLLRRRRRRRRRRRRRLLLLLLLRRRLLLLLLLRRRRRR",
+    "J": 72,
+    "orbit_edges": 7010,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "K68": {
+    "word": "LLLLLLLLLLLRRLLLLRRRRRLLLLRRRLLRRRRLLLLLLLRRRRRRRLLLRRRRRRRLLLRRRRRRR",
+    "outward": "LLLLLLLLLLLRRLLLLRRRRRLLLLRRRLLRRRRLLLLLLLRRRRRRRLLLRRRRRRRLLLRRRRRRR",
+    "J": 69,
+    "orbit_edges": 7049,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 34,
+    "right": 35,
+    "coefficients": null
+  },
+  "K69": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLRRRRRRRLLLLLRRRRRRRRRLLRRLLRRRRRRRRRRRRLLLRRRLLRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLRRRRRRRLLLLLRRRRRRRRRLLRRLLRRRRRRRRRRRRLLLRRRLLRR",
+    "J": 70,
+    "orbit_edges": 6905,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 35,
+    "right": 35,
+    "coefficients": null
+  },
+  "K70": {
+    "word": "LLLLLLLLRRRRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLRRRRRRRRRRR",
+    "outward": "LLLLLLLLRRRRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLRRRRRRRRRRR",
+    "J": 70,
+    "orbit_edges": 6721,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 20,
+    "right": 50,
+    "coefficients": null
+  },
+  "K71": {
+    "word": "LLLLLLLLLLRRRRRRLLLLLRRRRRRRRLLLLLLLRRRRRRRRRRLLLLLLRRRRRLLLLLLLLRRRRRRR",
+    "outward": "LLLLLLLLLLRRRRRRLLLLLRRRRRRRRLLLLLLLRRRRRRRRRRLLLLLLRRRRRLLLLLLLLRRRRRRR",
+    "J": 72,
+    "orbit_edges": 7022,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 36,
+    "right": 36,
+    "coefficients": null
+  },
+  "K72": {
+    "word": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLRRRRLLLLLLLLLLRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRRRRRRRRRRRRRRLLLLLLLRRRRLLLLLLLLLLRRRRRRRRRRRRRRRRRR",
+    "J": 69,
+    "orbit_edges": 6700,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 29,
+    "right": 40,
+    "coefficients": null
+  },
+  "K73": {
+    "word": "LLLLLLLLRRRRRRRLLLRRRRLLLRRRLLLLRRRLLRRRLLRRRRRRRRLLLRRRLLLLLLRRRLLLRRLLLRRRR",
+    "outward": "LLLLLLLLRRRRRRRLLLRRRRLLLRRRLLLLRRRLLRRRLLRRRRRRRRLLLRRRLLLLLLRRRLLLRRLLLRRRR",
+    "J": 77,
+    "orbit_edges": 7717,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 37,
+    "right": 40,
+    "coefficients": null
+  },
+  "K74": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLRRRRRLLLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLRRRRRLLLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "J": 72,
+    "orbit_edges": 6869,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 40,
+    "right": 32,
+    "coefficients": null
+  },
+  "K75": {
+    "word": "LLLLLLRRLLRRLLLLLRRRLLLLRRRLLLLLRRRRRLLLLLLRRRLLLLLLRRRRRRLLLLLLRRRRRRLLLRRRRR",
+    "outward": "LLLLLLRRLLRRLLLLLRRRLLLLRRRLLLLLRRRRRLLLLLLRRRLLLLLLRRRRRRLLLLLLRRRRRRLLLRRRRR",
+    "J": 78,
+    "orbit_edges": 7833,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 43,
+    "right": 35,
+    "coefficients": null
+  },
+  "K76": {
+    "word": "LLLLLLLLLLRRRRLLLLLLRRRRRRRLLLLLLRRRRRRRLLLRRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLRRRRLLLLLLRRRRRRRLLLLLLRRRRRRRLLLRRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "J": 80,
+    "orbit_edges": 7724,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 31,
+    "right": 49,
+    "coefficients": null
+  },
+  "K77": {
+    "word": "LLLLLLLLLLLLLLRRRRRRRRRRRRRLLLLLLLLLLRRRRRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLRRRRRRRRRRRRRLLLLLLLLLLRRRRRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRR",
+    "J": 74,
+    "orbit_edges": 7146,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 37,
+    "right": 37,
+    "coefficients": null
+  },
+  "K78": {
+    "word": "LLLLLLLLLRRRLLLLLRRRRRRRRLLLLLLLRRRRRRRLLLLLRRRLLRRRLLLLLLLRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLRRRLLLLLRRRRRRRRLLLLLLLRRRRRRRLLLLLRRRLLRRRLLLLLLLRRRRRRRRRRRRRRRR",
+    "J": 75,
+    "orbit_edges": 7671,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 35,
+    "right": 40,
+    "coefficients": null
+  },
+  "K79": {
+    "word": "LLLLLLLLLLLLLLLLRRRRRRLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRLLLLLLRRRRRLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRRRRLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRLLLLLLRRRRRLLLLLRRRRRR",
+    "J": 76,
+    "orbit_edges": 7662,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 38,
+    "right": 38,
+    "coefficients": null
+  },
+  "K80": {
+    "word": "LLLLRRLLLLRRRRRRLLRRRRRRLLLLRRRRRRLLLLRRRRRRRLLRRLLLRRRRLLLRRRRLLLRRRRLLLRRLLLLRRRRRR",
+    "outward": "LLLLRRLLLLRRRRRRLLRRRRRRLLLLRRRRRRLLLLRRRRRRRLLRRLLLRRRRLLLRRRRLLLRRRRLLLRRLLLLRRRRRR",
+    "J": 85,
+    "orbit_edges": 8428,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 36,
+    "right": 49,
+    "coefficients": null
+  },
+  "K81": {
+    "word": "LLLLLLLLLLRRRRRRRRLLLRRRLLLLLLLLRRRRRRLLLLLLLRRRRLLLLRRRRLLLLLLRRRRRRRRRLLLLRRRRLLLRRRRRR",
+    "outward": "LLLLLLLLLLRRRRRRRRLLLRRRLLLLLLLLRRRRRRLLLLLLLRRRRLLLLRRRRLLLLLLRRRRRRRRRLLLLRRRRLLLRRRRRR",
+    "J": 89,
+    "orbit_edges": 8503,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 45,
+    "right": 44,
+    "coefficients": null
+  },
+  "K82": {
+    "word": "LLLLLLLLLLLLLLLLLLLRRRRLLLLRRRRRRRRRLLLLLLLLLLLLLLLLLRRRLLLLLLLLLLLLLRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLRRRRLLLLRRRRRRRRRLLLLLLLLLLLLLLLLLRRRLLLLLLLLLLLLLRRRRRRRRR",
+    "J": 78,
+    "orbit_edges": 7672,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 53,
+    "right": 25,
+    "coefficients": null
+  },
+  "K83": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLRRRRRRRR",
+    "J": 80,
+    "orbit_edges": 7780,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 40,
+    "right": 40,
+    "coefficients": null
+  },
+  "K84": {
+    "word": "LLLLLLLLLLLLRRRRRLLLLLRRRRRRRLLLRRRLLLRRRRRRLLLRRRLLLRRRLLLLLLRRRRRRRRRRLLLLLLLLLLLRRRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRLLLLLRRRRRRRLLLRRRLLLRRRRRRLLLRRRLLLRRRLLLLLLRRRRRRRRRRLLLLLLLLLLLRRRRRRR",
+    "J": 90,
+    "orbit_edges": 8918,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 46,
+    "right": 44,
+    "coefficients": null
+  },
+  "K85": {
+    "word": "LLLLLLLLLLLLRRRLLLRRRRRLLRRRRRLLLLLLLLLRRRLLLRRRRRRRRRRRRLLLRRRLLLLLRRLLLLLRRRRRRRRRLLLRRR",
+    "outward": "LLLLLLLLLLLLRRRLLLRRRRRLLRRRRRLLLLLLLLLRRRLLLRRRRRRRRRRRRLLLRRRLLLLLRRLLLLLRRRRRRRRRLLLRRR",
+    "J": 90,
+    "orbit_edges": 9088,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 45,
+    "right": 45,
+    "coefficients": null
+  },
+  "K86": {
+    "word": "LLLLLLLLLLLRRRLLLRRRLLLRRLLLLLLLRRLLLLRRRRRRLLLLLLLLLLRRRRRRLLLRRLLLLLLRRRRRRRRRRRLLRR",
+    "outward": "LLLLLLLLLLLRRRLLLRRRLLLRRLLLLLLLRRLLLLRRRRRRLLLLLLLLLLRRRRRRLLLRRLLLLLLRRRRRRRRRRRLLRR",
+    "J": 86,
+    "orbit_edges": 8777,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 49,
+    "right": 37,
+    "coefficients": null
+  },
+  "K87": {
+    "word": "LLLLLLLLLLLRRRLLLRRRRRRRRRLLLLLLLRRRLLLLLLRRRLLLRRRRRRRRRRRLLLRRRLLLLLLLLLRRRRRRRLLLRRRRRRLLLRRR",
+    "outward": "LLLLLLLLLLLRRRLLLRRRRRRRRRLLLLLLLRRRLLLLLLRRRLLLRRRRRRRRRRRLLLRRRLLLLLLLLLRRRRRRRLLLRRRRRRLLLRRR",
+    "J": 96,
+    "orbit_edges": 9320,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 48,
+    "right": 48,
+    "coefficients": null
+  },
+  "K88": {
+    "word": "LLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLRRRRRRLLLRRRLLLLLRRRLLLLLLLLRRRRRLLRRLLLRRRRRRRRRLLLRRRRR",
+    "outward": "LLLLLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLRRRRRRLLLRRRLLLLLRRRLLLLLLLLRRRRRLLRRLLLRRRRRRRRRLLLRRRRR",
+    "J": 91,
+    "orbit_edges": 8967,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 42,
+    "right": 49,
+    "coefficients": null
+  },
+  "K89": {
+    "word": "LLLLLLLLLLLLLRRRLLLLLLLLLLLRRRRRRRRRLLLLLLRRRRRRRRRRRRRLLLRRRRRRRRRRRLLLLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLRRRLLLLLLLLLLLRRRRRRRRRLLLLLLRRRRRRRRRRRRRLLLRRRRRRRRRRRLLLLLLLLLRRRRRR",
+    "J": 84,
+    "orbit_edges": 8464,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 42,
+    "right": 42,
+    "coefficients": null
+  },
+  "K90": {
+    "word": "LLLLLLLLRRRRRLLLLRRLLRRRRRLLLLRRRRLLLLLLLRRRRRLLLRRRRRRRRRLLLLLLLRRRRRRLLLRRRRRRLLLLLLRRLLLRRRRRR",
+    "outward": "LLLLLLLLRRRRRLLLLRRLLRRRRRLLLLRRRRLLLLLLLRRRRRLLLRRRRRRRRRLLLLLLLRRRRRRLLLRRRRRRLLLLLLRRLLLRRRRRR",
+    "J": 97,
+    "orbit_edges": 9375,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 47,
+    "right": 50,
+    "coefficients": null
+  },
+  "K91": {
+    "word": "LLLLLLLLRRLLLLRRRRRRRLLLLLLLRRLLLLLLRRLLLLLLLLRRRRRRRRLLRRRRLLLLLLLRRRRRRRLLRRRRRRLLRRRRRRRR",
+    "outward": "LLLLLLLLRRLLLLRRRRRRRLLLLLLLRRLLLLLLRRLLLLLLLLRRRRRRRRLLRRRRLLLLLLLRRRRRRRLLRRRRRRLLRRRRRRRR",
+    "J": 92,
+    "orbit_edges": 9262,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 46,
+    "right": 46,
+    "coefficients": null
+  },
+  "K92": {
+    "word": "LLLLLLLLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRRRLLRRRRR",
+    "outward": "LLLLLLLLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRRRLLRRRRR",
+    "J": 92,
+    "orbit_edges": 9090,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 33,
+    "right": 59,
+    "coefficients": null
+  },
+  "K93": {
+    "word": "LLLLLLLLLRRRRRRLLLRRLLLRRRRRRLLLLRRRRRLLLLRRLLLLLLRRRRRRRRRLLLLLLRRRLLRRRLLLLLLRRRRLLLLLRRRRLLRRRRRR",
+    "outward": "LLLLLLLLLRRRRRRLLLRRLLLRRRRRRLLLLRRRRRLLLLRRLLLLLLRRRRRRRRRLLLLLLRRRLLRRRLLLLLLRRRRLLLLLRRRRLLRRRRRR",
+    "J": 100,
+    "orbit_edges": 9720,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 50,
+    "right": 50,
+    "coefficients": null
+  },
+  "K94": {
+    "word": "LLLLLLLLLLLLLLLLRRRRRRRRRLLLRRRRLLLRRRRRLLLLRRLLRRLLLLRRRRLLLRRRRRLLRRRRRRRRLLLLLLLRRRLLLLLRRRLLLRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRRRRRRRLLLRRRRLLLRRRRRLLLLRRLLRRLLLLRRRRLLLRRRRRLLRRRRRRRRLLLLLLLRRRLLLLLRRRLLLRRR",
+    "J": 100,
+    "orbit_edges": 9834,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 52,
+    "right": 48,
+    "coefficients": null
+  },
+  "K95": {
+    "word": "LLLLLLLLLLLLLLLLLLLLRRRRRLLLLLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLRRRRRLLLLLLLLLRRRRRLLLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRRRRRRLLLLLRRRRRR",
+    "J": 90,
+    "orbit_edges": 8866,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 45,
+    "right": 45,
+    "coefficients": null
+  },
+  "K96": {
+    "word": "LLLLLLLLRRRRRRRLLLRRRLLLRRRRRRRRRLLLLLLLRRRLLLRRRLLRRLLRRLLRRRRRRRRRLLLRRLLRRRRLLRRLLRRLLRR",
+    "outward": "LLLLLLLLRRRRRRRLLLRRRLLLRRRRRRRRRLLLLLLLRRRLLLRRRLLRRLLRRLLRRRRRRRRRLLLRRLLRRRRLLRRLLRRLLRR",
+    "J": 91,
+    "orbit_edges": 9358,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 41,
+    "right": 50,
+    "coefficients": null
+  },
+  "K97": {
+    "word": "LLLLLLLLLRRLLRRRLLLLRRRRLLLRRLLLLLRRRRLLLLLLRRRRLLLLRRRRRRRRRLLRRLLLRRRRLLLLRRRLLRRRRRLLLLRRRRRRLLLLRRRR",
+    "outward": "LLLLLLLLLRRLLRRRLLLLRRRRLLLRRLLLLLRRRRLLLLLLRRRRLLLLRRRRRRRRRLLRRLLLRRRRLLLLRRRLLRRRRRLLLLRRRRRRLLLLRRRR",
+    "J": 104,
+    "orbit_edges": 10140,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 52,
+    "right": 52,
+    "coefficients": null
+  },
+  "K98": {
+    "word": "LLLLLLLLRRRLLLRRRRRRRRRRLLRRLLLLRRRLLLRRRRRRRLLLLLLRRLLRRRLLLLLLLRRLLLLLRRRRLLRRRRRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLRRRLLLRRRRRRRRRRLLRRLLLLRRRLLLRRRRRRRLLLLLLRRLLRRRLLLLLLLRRLLLLLRRRRLLRRRRRRRRRRRRRRRRRR",
+    "J": 96,
+    "orbit_edges": 9813,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 42,
+    "right": 54,
+    "coefficients": null
+  },
+  "K99": {
+    "word": "LLLLLLLLLLLLLLLLLLRRRRRRRRRRLLLLLRRRRRRRLLLLLRRRRLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRRRLLLLLLLRRRRRLLLLRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLRRRRRRRRRRLLLLLRRRRRRRLLLLLRRRRLLLLRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRRRLLLLLLLRRRRRLLLLRRRR",
+    "J": 106,
+    "orbit_edges": 10466,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 53,
+    "right": 53,
+    "coefficients": null
+  },
+  "K100": {
+    "word": "LLLLLLLLLRRRLLLLLRRRRRRRRRRRRRLLLLLLRRRRRRRRLLLLLLLLLRRRRRRRRLLLLLLRRRRRRLLLLLLLLRRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLRRRLLLLLRRRRRRRRRRRRRLLLLLLRRRRRRRRLLLLLLLLLRRRRRRRRLLLLLLRRRRRRLLLLLLLLRRRRRRRRRRRRRR",
+    "J": 95,
+    "orbit_edges": 9360,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 43,
+    "right": 52,
+    "coefficients": null
+  },
+  "K101": {
+    "word": "LLLLLLLLLLLLRRRRLLLRRRRRLLLLLLRRRRLLLLLRRRRRRRRRRRLLLLRRRRRRRRRRRRLLLLRRRLLLLLRRRRRRLLLLRRRRRLLLLLLLLLLLRRRR",
+    "outward": "LLLLLLLLLLLLRRRRLLLRRRRRLLLLLLRRRRLLLLLRRRRRRRRRRRLLLLRRRRRRRRRRRRLLLLRRRLLLLLRRRRRRLLLLRRRRRLLLLLLLLLLLRRRR",
+    "J": 108,
+    "orbit_edges": 10594,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 54,
+    "right": 54,
+    "coefficients": null
+  },
+  "K102": {
+    "word": "LLLLLLLLLLLLRRLLLLLLRRRRRLLRRRRRRRRRRRLLLLRRRRLLLLRRRRRRRRLLLLRRRRRRRLLLRRLLLRRLLLLLLLLLLLRRRRLLLLLLRRRRRR",
+    "outward": "LLLLLLLLLLLLRRLLLLLLRRRRRLLRRRRRRRRRRRLLLLRRRRLLLLRRRRRRRRLLLLRRRRRRRLLLRRLLLRRLLLLLLLLLLLRRRRLLLLLLRRRRRR",
+    "J": 106,
+    "orbit_edges": 10581,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 55,
+    "right": 51,
+    "coefficients": null
+  },
+  "K103": {
+    "word": "LLLLLLLLRRRRRRRLLRRRLLLLLRRRRRRRLLLLRRRRRRRLLLLLLLLRRRRRRRRLLLLLLLRRLLLRRRRRLLLLLLLRRRRLLLLLLLRRRRRRRR",
+    "outward": "LLLLLLLLRRRRRRRLLRRRLLLLLRRRRRRRLLLLRRRRRRRLLLLLLLLRRRRRRRRLLLLLLLRRLLLRRRRRLLLLLLLRRRRLLLLLLLRRRRRRRR",
+    "J": 102,
+    "orbit_edges": 10158,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 51,
+    "right": 51,
+    "coefficients": null
+  },
+  "K104": {
+    "word": "LLLLLLLLLLLLLLRRRRRRRRRRLLLLLLRRRLLLRRRLLLRRLLLLLLRRRRRRLLLRRRLLLRRRLLLRRRRRLLLRRRLLLRRRLLLLLLLLLRRRLLLLLLLLRRRR",
+    "outward": "LLLLLLLLLLLLLLRRRRRRRRRRLLLLLLRRRLLLRRRLLLRRLLLLLLRRRRRRLLLRRRLLLRRRLLLRRRRRLLLRRRLLLRRRLLLLLLLLLRRRLLLLLLLLRRRR",
+    "J": 112,
+    "orbit_edges": 10996,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 64,
+    "right": 48,
+    "coefficients": null
+  },
+  "K105": {
+    "word": "LLLLLLLLRRLLLLLLLRRRLLLLLLRRLLLLLLLRRLLRRLLRRRRLLLLLRRRRRRRRLLRRRRRRRLLLRRRRRRLLRRRRRRRLLRRLLRRLLLLRRRRR",
+    "outward": "LLLLLLLLRRLLLLLLLRRRLLLLLLRRLLLLLLLRRLLRRLLRRRRLLLLLRRRRRRRRLLRRRRRRRLLLRRRRRRLLRRRRRRRLLRRLLRRLLLLRRRRR",
+    "J": 104,
+    "orbit_edges": 10812,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 52,
+    "right": 52,
+    "coefficients": null
+  },
+  "K106": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRRRRLLLRRRLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLLLRRRLLLLLRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRRRRLLLRRRLLLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLLLLLRRRLLLLLRRRRRRRRR",
+    "J": 101,
+    "orbit_edges": 9973,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 59,
+    "right": 42,
+    "coefficients": null
+  },
+  "K107": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRLLLLLLLLLLLLRRRRRRRRRRRLLLLRRRRRRRRRRRRRRRRRRRRLLLLLLRRRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRLLLLLLLLLLLLRRRRRRRRRRRLLLLRRRRRRRRRRRRRRRRRRRRLLLLLLRRRRRRRRRRRRR",
+    "J": 103,
+    "orbit_edges": 10069,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 51,
+    "right": 52,
+    "coefficients": null
+  },
+  "K108": {
+    "word": "LLLLLLLLRRRRLLLLRRLLRRRLLRRRLLLRRRLLRRLLRRLLLLRRRLLLLRRRRLLLRRRRLLLRRRRRLLLLRRRRLLLLLLRRRRRRLLLLLRRLLLRRRRLLRRRRRRR",
+    "outward": "LLLLLLLLRRRRLLLLRRLLRRRLLRRRLLLRRRLLRRLLRRLLLLRRRLLLLRRRRLLLRRRRLLLRRRRRLLLLRRRRLLLLLLRRRRRRLLLLLRRLLLRRRRLLRRRRRRR",
+    "J": 115,
+    "orbit_edges": 11472,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 57,
+    "right": 58,
+    "coefficients": null
+  },
+  "K109": {
+    "word": "LLLLLLLLLLLRRRRRRRRRRRLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLRRRRRRRRRRRLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLLLRRRRRRRRRRR",
+    "J": 106,
+    "orbit_edges": 10177,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 32,
+    "right": 74,
+    "coefficients": null
+  },
+  "K110": {
+    "word": "LLLLLLLRRRRRLLLRRRRRRLLLLLRRRRRRLLRRRLLLLLLRRLLLRRLLLLLRRRRRRRRRRLLRRRRRLLLRRRRRLLLLLRRLLLLLRRRRRRRLLLLLLRR",
+    "outward": "LLLLLLLRRRRRLLLRRRRRRLLLLLRRRRRRLLRRRLLLLLLRRLLLRRLLLLLRRRRRRRRRRLLRRRRRLLLRRRRRLLLLLRRLLLLLRRRRRRRLLLLLLRR",
+    "J": 107,
+    "orbit_edges": 10988,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 52,
+    "right": 55,
+    "coefficients": null
+  },
+  "K127": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRLLLRRRRRRRRRRRRRLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLLLLLLLRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRLLLRRRRRRRRRRRRRLLLLLLLLLLLLLLLLLLLLLLLRRRLLLLLLLLLLLLLLRRRRRRR",
+    "J": 122,
+    "orbit_edges": 11899,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 72,
+    "right": 50,
+    "coefficients": null
+  },
+  "K129": {
+    "word": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRLLLLLLLRRRRRRRRRRLLLLLLLLRRRRRLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRLLLLRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRLLLLLLLRRRRRRRRRRLLLLLLLLRRRRRLLLLRRRRRRRRRRRRRRRRRRRRLLLLLRRRRLLLLRRRRRRRRRR",
+    "J": 127,
+    "orbit_edges": 12698,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 49,
+    "right": 78,
+    "coefficients": null
+  },
+  "K131": {
+    "word": "LLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRLLLLLLLLLLRRRRRRLLLLRRRLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRRRLLLLLLRRRRLLLRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRLLLLLLLLLLRRRRRRLLLLRRRLLLLLLLLLRRRRRRRRRRRRRRRRRRRRRRRRLLLLLLLLRRRRRRRRRRLLLLLLRRRRLLLRRRRRRRRR",
+    "J": 128,
+    "orbit_edges": 12628,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 64,
+    "right": 64,
+    "coefficients": null
+  },
+  "K137": {
+    "word": "LLLLLLLLLLRRLLRRRRRRLLLLRRRRLLLLRRRRLLLRRRRRRRLLLLLLRRLLLLLRRRRRRLLRRRLLLLLLLLLRRRRLLLLRRRRLLLLLLLLLLRRRRRRLLRRRRRRLLRRLLLRRRRRRRRRLLRRRRLLLLRRRR",
+    "outward": "LLLLLLLLLLRRLLRRRRRRLLLLRRRRLLLLRRRRLLLRRRRRRRLLLLLLRRLLLLLRRRRRRLLRRRLLLLLLLLLRRRRLLLLRRRRLLLLLLLLLLRRRRRRLLRRRRRRLLRRLLLRRRRRRRRRLLRRRRLLLLRRRR",
+    "J": 145,
+    "orbit_edges": 14325,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": false,
+    "left": 72,
+    "right": 73,
+    "coefficients": null
+  },
+  "K151": {
+    "word": "LLLLLLLLLRRRRRRRRLLLRRRRLLLLRRRRLLLRRLLLRRRRLLLLRRRLLLLLLLLRRRLLRRRLLLLRRRLLLLRRRLLRRRRRRRRRLLLLLLLLRRRLLLLRRRRLLLLRRRLLRRRLLLLRRRRLLLRRRRRRRRLLLRRLLLRRRRLLLRRRRLLLRR",
+    "outward": "LLLLLLLLLRRRRRRRRLLLRRRRLLLLRRRRLLLRRLLLRRRRLLLLRRRLLLLLLLLRRRLLRRRLLLLRRRLLLLRRRLLRRRRRRRRRLLLLLLLLRRRLLLLRRRRLLLLRRRLLRRRLLLLRRRRLLLRRRRRRRRLLLRRLLLRRRRLLLRRRRLLLRR",
+    "J": 166,
+    "orbit_edges": 16256,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 83,
+    "right": 83,
+    "coefficients": null
+  },
+  "K173": {
+    "word": "LLLLLLLLLLLLLLLRRRLLLLLLLLLLRRRLLLLLLLLRRRRLLLLLLRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRRLLLLRRRLLLRRRRRRRRRRRRRRRLLLRRRRRRRRRRLLLRRRRRRRRLLLLRRRRRRLLLLLLLLLLRRRRRRRRRRRRRLLLLLLLLLLRRRRLLLRRR",
+    "outward": "LLLLLLLLLLLLLLLRRRLLLLLLLLLLRRRLLLLLLLLRRRRLLLLLLRRRRRRRRRRLLLLLLLLLLLLLRRRRRRRRRRLLLLRRRLLLRRRRRRRRRRRRRRRLLLRRRRRRRRRRLLLRRRRRRRRLLLLRRRRRRLLLLLLLLLLRRRRRRRRRRRRRLLLLLLLLLLRRRRLLLRRR",
+    "J": 184,
+    "orbit_edges": 18020,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 92,
+    "right": 92,
+    "coefficients": null
+  },
+  "K201": {
+    "word": "LLLLLLLLLLLLLLLLRRRLLRRRRLLLLLRRRRLLLRRRRRRRLLLLLLLLRRRRLLLLLLRRRLLLLRRRRRRRRRLLRRLLRRRRRRRRRRLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLRRLLLLRRRRRLLLLRRRLLLLLLLRRRRRRRRLLLLRRRRRRLLLRRRRLLLLLLLLLRRLLRRLLLLLLLLLLRRRRRRRRRRR",
+    "outward": "LLLLLLLLLLLLLLLLRRRLLRRRRLLLLLRRRRLLLRRRRRRRLLLLLLLLRRRRLLLLLLRRRLLLLRRRRRRRRRLLRRLLRRRRRRRRRRLLLLLLLLLLLRRRRRRRRRRRRRRRRLLLRRLLLLRRRRRLLLLRRRLLLLLLLRRRRRRRRLLLLRRRRRRLLLRRRRLLLLLLLLLRRLLRRLLLLLLLLLLRRRRRRRRRRR",
+    "J": 210,
+    "orbit_edges": 20646,
+    "obstacle_edges": 162,
+    "view": 0,
+    "symmetric": true,
+    "left": 105,
+    "right": 105,
+    "coefficients": null
+  }
+}

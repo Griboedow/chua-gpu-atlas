@@ -37,7 +37,7 @@ The three questions concern different obstacles to finding and counting motions:
 | The desired motion exists, but the chosen initial state approaches an equilibrium. | Certified basin-boundary crossings and an excitation infimum on one ray. | Bracket an initial state that reaches the hidden cycle; anticipate a long transient close to the boundary. |
 | A finite list cannot decide whether a finite maximum exists. | A tangency certificate, uniform hiddenness and a localized parameter-theorem application. | Reduce the infinite-count claim to explicit inequalities and an identifiable analytic argument. |
 
-The last result concerns infinitely many attracting cycles **at the same parameter value**. It is stronger than finding successively longer cycles at different parameter values. Neither statement determines the number of globally disconnected layer surfaces. The original 32 sampled sheets remain a finite catalogue under its stated family convention.
+The last result concerns infinitely many attracting cycles **at the same parameter value**. It is stronger than finding successively longer cycles at different parameter values. This hidden-cycle family has α above 13, outside the [global classification box](../results/chua-global/README.md). Its component count does not follow from the crossing theorem. The original 32 sampled sheets remain a finite catalogue under its stated family convention.
 
 For verification, the [review guide](chua-review-guide.md) maps each conclusion to its assumptions, data fields, producing routines and failure conditions. The figures below distinguish measured orbits, interval bounds and consequences of the imported theorem.
 
@@ -166,7 +166,7 @@ every point sufficiently close to any equilibrium converges to an equilibrium. E
 
 The parameter Newhouse–Robinson theorem, localized to the certified return branches, supplies nearby individual β values with infinitely many simultaneous periodic sinks. Their flow suspensions are geometrically distinct attracting cycles. Uniform equilibrium exclusion makes all of them hidden. The [full proof and numerical controls](chua-hidden-infinity-certificate.md) separate the interval hypotheses, analytic localization and imported theorem.
 
-This establishes an absence of any finite upper bound on simultaneous hidden periodic attractors in the stated ideal model. It does not identify a decimal β∞, give the number at β*, imply robustness of infinitely many sinks under component tolerances, or prove a hidden chaotic attractor. Infinitely many attracting cycles also do not determine the number of globally disconnected family sheets.
+This establishes an absence of any finite upper bound on simultaneous hidden periodic attractors in the stated ideal model. It does not identify a decimal β∞, give the number at β*, imply robustness of infinitely many sinks under component tolerances, or prove a hidden chaotic attractor. This argument does not count global components for the hidden-cycle family.
 
 More precisely, the conclusion has the quantifier order
 

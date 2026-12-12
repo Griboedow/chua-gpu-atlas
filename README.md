@@ -2,9 +2,15 @@
 
 Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit or work backwards from one voltage trace. The same equations predict how a periodic orbit changes as the circuit changes.
 
-[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
+[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Compare layers](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) · [Measure width](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#global-width) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
 
 [![A04 in parameter space, its orbit in state space, its 25 voltage peaks and its torus knot](docs/assets/chua-layer-cards/A04.png)](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=A04&shift=100#explore)
+
+## How many layers are there?
+
+**Countably infinitely many**, even after pairing cycles related by central inversion. [The proof](results/chua-infinite-components/README.md) applies to strictly attracting periodic orbits in the [four-parameter box](results/chua-global/README.md). To follow a layer, count outward crossings of the two outer equilibrium levels. This integer $J$ survives diode grazing. [The order of the crossings gives a topological invariant from voltage alone](results/chua-infinite-components/WORD.md). At fixed $J$ the entire problem fits into a [finite graph](results/chua-global/CLASSIFICATION.md) because the least period satisfies $T<64J$. The interval procedure eventually recovers this partition, with no known general test for the last refinement.
+
+[Compare two records](results/chua-global/README.md) to see why all 115 peak-search examples are globally distinct. Or [follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence the [width in β](results/chua-infinite-components/SCALING.md) scales as the square of the distance from a homoclinic tangency.
 
 ## Which 75-peak cycle could you build?
 
@@ -38,7 +44,7 @@ A periodic orbit traces a closed curve in the three coordinates of the circuit. 
 2. **Join the flights.** Between switches the circuit has an explicit affine flow. Match each flight to the next and close the last one. The times give the period. The joined arcs give the waveform, stability and [knot diagram](research/chua_layer_atlas/ISOTOPY.md).
 3. **Predict the change.** Fix a return multiplier to pick a point inside the window. Differentiate the matching equations to follow that point. [The same rule](docs/chua-layer-forecast.md#the-rule) applies to regular branches outside the illustrated catalogue.
 
-The [coverage theorem](docs/chua-layer-forecast.md#coverage-theorem-and-its-limits) gives a refining search for primitive hyperbolic attracting cycles with transverse crossings and simple voltage extrema in a [specified box](docs/chua-orbit-bounds.md). No final search level or global classification of layers is known.
+The [coverage theorem](docs/chua-layer-forecast.md#coverage-theorem-and-its-limits) gives a refining search for primitive hyperbolic attracting cycles with transverse crossings and simple voltage extrema in a [specified box](docs/chua-orbit-bounds.md). The [global construction](results/chua-global/CLASSIFICATION.md) also handles grazings and changes of peak count. The search has no known final level.
 
 ## A test with 85 peaks
 

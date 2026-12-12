@@ -26,6 +26,8 @@ The **knot type** of a primitive periodic orbit is its ambient-isotopy class as 
 
 A **stability region** is a set of parameter values where a specified periodic-orbit branch is attracting. A **periodic window** is an interval of periodic attraction on a specified one-dimensional parameter section. The **stability interval of the symmetric cycle** ends when that cycle loses stability; attracting asymmetric or period-doubled branches can continue beyond it.
 
+A [**global layer**](../results/chua-global/README.md) is a connected component of the space of parameter values together with a primitive strict periodic sink up to phase in a specified box. Identifying centrally inverted partners is an optional additional quotient. A fixed parameter line may cut one component in several [overlapping windows](../results/chua-global-width/README.md).
+
 **Layer** is the atlas's visual shorthand for the stability region associated with a continued periodic-orbit family. It is not an additional dynamical invariant. A displayed **sheet** is a surface interpolating selected orbit representatives or bifurcation points, as specified in its caption. Its graphical thickness is not the stability width, and an interpolated mesh does not certify the unsampled interior or global topology.
 
 A **catalogue entry** identifies a reference orbit under the stated normalization, symmetry and continuation convention. Numerically traced branch relationships can associate several descendants with one entry. Two inversion-related cycles count as distinct coexisting attractors, even when the catalogue groups them in one family. The 32 original mesh entries and 34 extended reference entries therefore do not constitute a proof of the number of globally distinct families.

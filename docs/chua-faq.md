@@ -108,6 +108,14 @@ The two transverse Floquet multipliers describe how nearby displacements change 
 
 A **window** is an interval of periodic attraction along a line in parameter space. A **layer** shows samples of a family’s stability region as other parameters vary. A **sheet** joins selected samples. To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. The thickness of the drawing has no numerical meaning.
 
+### How do I tell whether two cycles are on the same layer?
+
+Count outward crossings of the levels $x=\pm(1-h_0/h_1)$ in the [atlas box](../results/chua-global/README.md). Different counts or different cyclic order rule out a connection through strictly attracting cycles. The [linking word can be read directly from one voltage trace](../results/chua-infinite-components/WORD.md) over a full least period. Matching counts and order leave more to check. [Compare two orbit IDs](../results/chua-global/README.md) or inspect a [certified connecting path](../results/chua-global-width/README.md).
+
+### Is the width determined by peak count?
+
+No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency.
+
 ## Knots and links
 
 ### Do 25 peaks identify a particular knot?
@@ -144,6 +152,6 @@ Check the error bound for that individual test. The [high-precision comparison](
 
 ### Does the atlas cover every orbit?
 
-The [34 cards](chua-layer-cards.md) illustrate a general method. The classical parameter line has [infinitely many attracting windows](chua-infinity-certificate.md). For a [specified parameter box](chua-orbit-bounds.md), a refining search eventually covers each attracting cycle satisfying the [regularity conditions](chua-layer-forecast.md#coverage-theorem-and-its-limits). There is no known last search level. How all layers connect globally remains open.
+The [34 cards](chua-layer-cards.md) illustrate a general method. The classical parameter line has [infinitely many attracting windows](chua-infinity-certificate.md). For a [specified parameter box](chua-orbit-bounds.md), a refining search eventually covers each attracting cycle satisfying the [regularity conditions](chua-layer-forecast.md#coverage-theorem-and-its-limits). There is no known last search level. The [global classification](../results/chua-global/CLASSIFICATION.md) gives a finite graph per outward crossing count. There are [countably infinitely many layers](../results/chua-infinite-components/README.md) over all counts. A practical decision procedure for every pair remains open.
 
 [Atlas overview](../README.md) · [Research reports](README.md) · [Definitions](terminology.md) · [Code](../research/README.md) · [Data](../results/README.md)

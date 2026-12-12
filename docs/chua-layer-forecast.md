@@ -1,5 +1,7 @@
 # Predicting periodic windows and knots in Chua’s circuit
 
+For global continuation including grazings, see the [classification](../results/chua-global/README.md). For widths use [the general integral](../results/chua-global-width/README.md) or the [115 verified windows](../results/chua-width/README.md).
+
 Given a branch of periodic orbits, how does its position in parameter space change when the diode slopes change? The same equations that close the orbit predict the new setting of $\beta$ and the time spent between successive diode switches.
 
 [Try the interactive example](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Run the solver](../results/chua-layer-forecast/README.md) · [Jump to the checks](#what-was-checked)

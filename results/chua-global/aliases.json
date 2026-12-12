@@ -1,0 +1,154 @@
+[
+  {
+    "card": "A01",
+    "word": "S08_CRLRRRRRRR",
+    "sign": 1,
+    "beta": "14.306469688212615262974087002764873714",
+    "flights": 40,
+    "seed_sha256": "92840f2fd3e98e487221783a088cc9c03a643691b70502a2c9e030da6c95530e"
+  },
+  {
+    "card": "A02",
+    "word": "S08_CRLRRRRR",
+    "sign": -1,
+    "beta": "14.306671387553320138103274807475225456",
+    "flights": 32,
+    "seed_sha256": "edb62e7f2b061a738be325b0db0714f23005142f15a5251f7df71422048cf806"
+  },
+  {
+    "card": "A03",
+    "word": "S08_CRLRRR",
+    "sign": 1,
+    "beta": "14.307278441505988374157885691209218679",
+    "flights": 24,
+    "seed_sha256": "422f4d8161ad78d950b1edcf23f537453ddcc3d056bd8d743c71050fd8c02bbf"
+  },
+  {
+    "card": "A04",
+    "word": "S08_CRLRRRLRLR",
+    "sign": -1,
+    "beta": "14.307688607423528768269227796661275846",
+    "flights": 40,
+    "seed_sha256": "0a328b7afa167f73d2cb6bc30c9441fd2be9f5f9ada6bf4e6995d57d20708e93"
+  },
+  {
+    "card": "A05",
+    "word": "S08_CRLRRRLRLRLR",
+    "sign": 1,
+    "beta": "14.308089972413135073665481146047204795",
+    "flights": 48,
+    "seed_sha256": "9025353589ef5d9fe8c13799e14a3459cf010c21da7103b8316b5e850eb43dd2"
+  },
+  {
+    "card": "A06",
+    "word": "S11_CRLRRR",
+    "sign": 1,
+    "beta": "14.351235590544329562606724385503194203",
+    "flights": 24,
+    "seed_sha256": "123fe77ebfbe7ff8909f2854c5a106e33309bc5fc3bd003be9c985c936c379c1"
+  },
+  {
+    "card": "E03",
+    "word": "E05_CRL",
+    "sign": 1,
+    "beta": "14.202784958928385918931165594713770131",
+    "flights": 12,
+    "seed_sha256": "716c00dd3a97078bd218227d3c63b0389a67bb21e2f54c3e6918c51e1d7986aa"
+  },
+  {
+    "card": "E04",
+    "word": "E05_CRLRR",
+    "sign": 1,
+    "beta": "14.203256816468645903237725606737589503",
+    "flights": 20,
+    "seed_sha256": "ba583a7d62746c5d4938bd35cb5fef4f7a91f4604681b3b019d7d82bc613d300"
+  },
+  {
+    "card": "P55",
+    "word": "S08_CRLRRRRRRRR",
+    "sign": 1,
+    "beta": "14.306295566125215382367085499430242530",
+    "flights": 44,
+    "seed_sha256": "65f2764a70e36072dd2e2e86d0099bc5e694ceb11c3804bf1e31d49a3ac7786c"
+  },
+  {
+    "card": "P65",
+    "word": "S08_CRLRRRRRRRRRR",
+    "sign": 1,
+    "beta": "14.306335387797506061821590991671887056",
+    "flights": 52,
+    "seed_sha256": "eb54d582bbf08817f038d616c4cfff8da18999f8af3be647dc1111584b433569"
+  },
+  {
+    "card": "P75",
+    "word": "S08_CRLRRRRRRRRRRRR",
+    "sign": 1,
+    "beta": "14.306350311442041568376450118381417601",
+    "flights": 60,
+    "seed_sha256": "9a39c037fd6b5328269849d8dcd62d8df9c21297c94386731d6928ecf935a93d"
+  },
+  {
+    "card": "P85",
+    "word": "S08_CRLRRRRRRRRRRRRRR",
+    "sign": 1,
+    "beta": "14.306355853111487543450416395384448917",
+    "flights": 68,
+    "seed_sha256": "695d2e11404e30f45e4686d5bf626ea546a07b03a8eb70c5cad766d5b0944d77"
+  },
+  {
+    "card": "S03",
+    "word": "S08_CRLLR",
+    "sign": 1,
+    "beta": "14.302519712466688097544541906915959565",
+    "flights": 20,
+    "seed_sha256": "fef12a26a45d4cc9f9c924e45bf7cc89ab9485205589ac2e7b818514442530fe"
+  },
+  {
+    "card": "S04",
+    "word": "S08_CRL",
+    "sign": 1,
+    "beta": "14.303733801459488334355386589526665680",
+    "flights": 12,
+    "seed_sha256": "4942fa14529590c85f49c46793fb18e76f045f5bb9e3986c6bc46042d20352c3"
+  },
+  {
+    "card": "S05",
+    "word": "S08_CRLRR",
+    "sign": 1,
+    "beta": "14.305276563609310933000285408619471646",
+    "flights": 20,
+    "seed_sha256": "921008ee9a953444fb2c25fc3daa08daf8ae6b15808e1cbebc321da9748de655"
+  },
+  {
+    "card": "S06",
+    "word": "S08_CRLRRRR",
+    "sign": 1,
+    "beta": "14.305925899394959772783235343269729417",
+    "flights": 28,
+    "seed_sha256": "27e8727c352fea1f0f1f7e16a5c498bf7a0e282eb172918dcbd686d95b7d4aa9"
+  },
+  {
+    "card": "S07",
+    "word": "S08_CRLRRRRRR",
+    "sign": 1,
+    "beta": "14.306191209199803436896791413800935993",
+    "flights": 36,
+    "seed_sha256": "5016715676d72e1c2723e2e1a96acf5f4970070f9702b7c1b8df0cf4a3b275c9"
+  },
+  {
+    "card": "S09",
+    "word": "S11_CRL",
+    "sign": 1,
+    "beta": "14.349913696448763016882597475426335641",
+    "flights": 12,
+    "seed_sha256": "7efa3decea1d60bfbdc20e115642a220689040be5e5ce96e1dd879600203b1a0"
+  },
+  {
+    "card": "S10",
+    "word": "S11_CRLRR",
+    "sign": 1,
+    "beta": "14.350518061155955210852787785696516400",
+    "flights": 20,
+    "seed_sha256": "3b213feb7d906c1c2c7301b61d3e0f080f74426ed5ae5a477e2f8f02bfba89e8"
+  }
+]

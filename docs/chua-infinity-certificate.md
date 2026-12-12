@@ -1,5 +1,7 @@
 # Infinitely many attracting windows in the Chua transect
 
+The [component theorem](../results/chua-infinite-components/README.md) uses this tangency to separate infinitely many global layers. The [width law](../results/chua-infinite-components/SCALING.md) gives the leading coefficient for a sequence converging to it.
+
 ## Abstract
 
 The fixed transect **α = 9, m₀ = −8/7, m₁ = −5/7** contains infinitely many parameter intervals supporting attracting periodic orbits of increasing return period. They accumulate at a parameter β∗ enclosed by

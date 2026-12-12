@@ -1,5 +1,7 @@
 # Study outline and verification scope
 
+[Global layers](../results/chua-global/README.md) collects the [period bound](../results/chua-rotation/README.md), [graph construction](../results/chua-global/CLASSIFICATION.md), [finite comparisons](../results/chua-separation/README.md) and [width predictions](../results/chua-global-width/README.md).
+
 **Given a circuit and an orbit branch, what can we predict?** The [layer forecast](chua-layer-forecast.md) joins successive flights between diode switches to recover a periodic orbit. Its period, stability, waveform and knot diagram follow from those flights. On a regular branch the same equations predict how the orbit moves when the circuit changes.
 
 1. [Run one example](../results/chua-layer-forecast/README.md#start-with-one-orbit) from a trial point on a switching section.

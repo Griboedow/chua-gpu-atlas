@@ -1,5 +1,7 @@
 # A local basin boundary and infinite periodic coexistence in the Chua system
 
+The [global component theorem](../results/chua-infinite-components/README.md) separates simultaneously attracting cycles into infinitely many layers at suitable parameters. The [E09 example](../results/chua-global-width/README.md) shows that two distinct coexisting cycles can also belong to a single layer.
+
 ## Abstract
 
 We address two questions left open by the earlier atlas reports. At (α, β, m₀, m₁) = (8.4, 12, −0.95, −0.05), we certify a local surface separating convergence to the equilibrium from convergence to a hidden periodic attractor. The proof covers continua of initial states, including trajectories that encounter different diode itineraries. On the classical slice α = 9, m₀ = −8/7, m₁ = −5/7, a localization argument completes the application of the parameter Newhouse–Robinson theorem to the previously certified quadratic homoclinic tangency. Consequently, some parameter values arbitrarily close to that tangency support infinitely many simultaneous attracting periodic orbits.
