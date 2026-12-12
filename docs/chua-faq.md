@@ -120,6 +120,10 @@ Use the [exact β lookup](https://griboedow.github.io/research/chua-gpu-atlas/re
 
 For a chosen window, `short_beta` uses the fewest fractional decimal places that work. For maximum tolerance to β drift, use `center_beta` with its verified `center_radius`. The state listed in the design record is a solver seed at the original marker. For changes to several settings use a joint tolerance or [recompute the window](../results/chua-classical/README.md). Rounding all parameters independently can move an entire window past the new β.
 
+### Will a fixed β work when the other controls vary?
+
+It works on a control set with continuous single windows exactly when the largest lower endpoint stays below the smallest upper endpoint, provided the set is compact and nonempty. The difference is the [common width](../results/chua-global/SCAN.md#how-much-must-i-retune). For every one of the 380 layers with a full parameter chart, two allowed settings already force a retuning of more than 0.03913 in β. [Select S08](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html?layer=S08#windows) and open the second setting to see the shift.
+
 ### Is the width determined by peak count?
 
 No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency. [Choose a peak count](../results/chua-finite-width/README.md#select-a-peak-count-and-compare-widths) to predict one or two such windows.
@@ -137,6 +141,10 @@ At a period doubling, use the [turn of the transverse direction](../results/chua
 ### How can I identify a knot from my orbit?
 
 First verify a full cycle. The [polygon calculation](../research/chua_layer_atlas/ISOTOPY.md) checks that the exact curve can be deformed into a polygon without crossings in space. Its planar diagram records which strand passes over the other. The diagram specifies the knot even when software cannot supply a short name.
+
+### When do two records have the same knot?
+
+In the [541-record comparison](../results/chua-peak-knots/README.md), compare two integers. Take the odd part of $|\Delta(2)|$ for the Alexander polynomial and the coefficient of $h^3$ in the Jones polynomial $V(e^h)$. Matching both is necessary and sufficient on this sample, including the inverted partners. The second number changes sign under inversion. For arbitrary knots these invariants can coincide. Even within the atlas [K13 and K15](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html?a=K13&b=K15#global) have the same knot on different layers.
 
 ### Can one voltage channel be enough?
 

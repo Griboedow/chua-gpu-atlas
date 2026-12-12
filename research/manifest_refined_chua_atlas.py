@@ -200,6 +200,7 @@ def main():
         'research/chua_classical/', 'results/chua-classical/',
         'research/chua_last_cards/', 'results/chua-last-cards/',
         'research/chua_doubled/', 'results/chua-doubled/',
+        'research/chua_peak_knots/', 'results/chua-peak-knots/',
         'research/chua_quartet/', 'results/chua-quartet/',
         'research/chua_self/', 'results/chua-self/',
         'research/chua_symmetric/', 'results/chua-symmetric/',

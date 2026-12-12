@@ -58,6 +58,13 @@ def build():
     layers = layer_windows(read)
     peak_knots = read("chua-extended-knots/peaks.json")
     diagrams = read("chua-extended-knots/jones.json")
+    extra_knots = read("chua-peak-knots/diagrams.json")
+    if (
+        len(extra_knots) != 106
+        or extra_knots.keys() & peak_knots.keys()
+        or len({r["alexander_2_odd"] for r in extra_knots.values()}) != 106
+    ):
+        raise ValueError("inconsistent new diagrams")
     if set(peak_knots) != {key for key in diagrams if key.startswith("K")}:
         raise ValueError("incomplete named peak witnesses")
     fox = read("chua-contrast/fox75.json")
@@ -127,8 +134,23 @@ def build():
                 if proof["sha256"] != diagrams[key]["sha256"] or not proof["signature"]:
                     raise ValueError("inconsistent knot proof " + key)
                 d.update(knot=proof["knot"], topology="certified")
-            if key == "K75":
-                d.update(knot="nontrivial (Fox 5)", topology="nontrivial")
+            elif key in extra_knots:
+                proof = extra_knots.pop(key)
+                if (
+                    not proof["signature"]
+                    or len(proof["pd_sha256"]) != 64
+                    or (key == "K75" and proof["determinant"] != 475)
+                ):
+                    raise ValueError("invalid diagram " + key)
+                d.update(
+                    determinant=proof["determinant"],
+                    alexander_2_odd=proof["alexander_2_odd"],
+                    diagram_sha256=proof["pd_sha256"],
+                )
+                if proof["knot"] == "nontrivial":
+                    d.update(knot=None, topology="nontrivial")
+                else:
+                    d.update(knot=proof["knot"], topology="certified")
         row = layers.pop(key)
         attach_window(d, row)
         margin = clearance(
@@ -199,6 +221,7 @@ def build():
         layers
         or words
         or peak_knots
+        or extra_knots
         or len(result) != 538
         or len({d["id"] for d in result}) != len(result)
     ):

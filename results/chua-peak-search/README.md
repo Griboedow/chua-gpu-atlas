@@ -4,6 +4,8 @@
 
 The result gives an existence witness for each listed K. A specified K can admit several windows. A separate [interval exclusion](../chua-census/README.md) proves that no stable one- or two-peak cycle occurs at 14 ≤ β ≤ 14.7 on this slice. Combined with the witnesses, the attainable counts through 110 on this segment are exactly 3 through 110. [Check window widths](../chua-width/README.md) or [search the combined index](../chua-design/README.md).
 
+All 115 witnesses have [certified knot diagrams](../chua-peak-knots/README.md). Together they give 108 knot types even after identifying mirror images. Their [stability intervals](../chua-global/SCAN.md) include 94 with no binary64 value of β inside.
+
 ## Verify the archived parameters
 
 Run from the repository root with Python 3.12 and python-flint 0.9.0. Keep assertions enabled. Replay needs no compiled search library.

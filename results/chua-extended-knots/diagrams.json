@@ -1,0 +1,4457 @@
+{
+  "A01": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 260,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9d5711e7d1b8a2663ab6f5720d6c253b7232c69ccae735e4b9dcc82cbd71001f",
+    "sign": 1
+  },
+  "A02": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 155,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e981cdaadb42440365b25d82b0fdb5c8f90c9741ae4261915a06f17b390abd7d",
+    "sign": -1
+  },
+  "A03": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 100,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6782caa1ea5d2188df20ef50ba79806efc6c7a3e08e88c4d3e2f658dbcaebef0",
+    "sign": 1
+  },
+  "A04": {
+    "knot": "T(2,5)",
+    "projection": 3,
+    "crossings": 256,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevf-p",
+    "sha256": "5e8a3b8b7e3f23bc51443145909ed68e69cb4dd3c71a4bafd8e215484e4b0b41",
+    "sign": -1
+  },
+  "A05": {
+    "knot": "T(3,-5)",
+    "projection": 3,
+    "crossings": 373,
+    "reduced_crossings": 10,
+    "signature": "kabcdefgahcdifjbhiejglnZaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -2,
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -2
+    ],
+    "conjugator": [
+      -1,
+      -2
+    ],
+    "sha256": "6609e5c15f9dc2b133db74c2f0d295ecc39778f1a32626bfc4e08f3e9a911a69",
+    "sign": 1
+  },
+  "A06": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 178,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b3f511eb4ba20fa71c156c78ffcf669e4ec113111382729389360f6a37c69989",
+    "sign": 1
+  },
+  "E01": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 22,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "df17c0aa291f6ffb242cbefb2ba1d9b21353624d70c31dd4eb6d01d898f28240",
+    "sign": 1
+  },
+  "E02": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 5,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ec48477caa70857d45cb26b2ba9b636c649765a2f07fed2dfe6fde4c6d6c742d",
+    "sign": -1
+  },
+  "E03": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 94,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "93f9bcfa02658e1110521db9c7aa930135414314fd73f40db10fcc195037bf1d",
+    "sign": 1
+  },
+  "E04": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 454,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "dc90044214e25efa3f7a20a628fd541880fdb04fdfb24c8c88c525d1067f8287",
+    "sign": 1
+  },
+  "E05": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 6,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "385bb0aedef60bf045e83080f3e373525df70e85dc9d4279d0ad9cf4e9330ef0",
+    "sign": 1
+  },
+  "E05_CRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 94,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "93f9bcfa02658e1110521db9c7aa930135414314fd73f40db10fcc195037bf1d",
+    "sign": 1
+  },
+  "E05_CRLL": {
+    "knot": "unknot",
+    "projection": 1,
+    "crossings": 33,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4805f37b96ea851fb327bfeba7587c3bab58a21fe63e8b43dbd53cdab9c493a6",
+    "sign": 1
+  },
+  "E05_CRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ca140cea0874ad2bca6dbec5dd1743ba73d8a39c6228aee9af43cd92984a3a8a",
+    "sign": 1
+  },
+  "E05_CRLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 78,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "bcf7fe40f68a84b12f6fcc4aa680f068ec3b3b3e957f1f992a998bffbd80009e",
+    "sign": 1
+  },
+  "E05_CRLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 438,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2f9108109abd023b9bdd3f55e55410a7417f4e4b85ab060b0a872a0e81787312",
+    "sign": 1
+  },
+  "E05_CRLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 141,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "01b17350799a6a9d5de5a929b4275e621eb153491ae08d9c9d427b6e52cd1a8c",
+    "sign": 1
+  },
+  "E05_CRLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 738,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0d206224d7d3217519efa2831436ebc2b3461559de2a8f686b498e52f170c47d",
+    "sign": 1
+  },
+  "E05_CRLLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 226,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "22f1bb1ba91f00fc440d0b9b202202587617a7209ccc77a7460f09ad734dcd07",
+    "sign": 1
+  },
+  "E05_CRLLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 214,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "866f6a48492680a6ad699c18bcde62d4eb6f7d69d51bbd237d2ba26fae828a7b",
+    "sign": 1
+  },
+  "E05_CRLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 738,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f9f973d879c7b169a5f74ee2bcc4ea0a9328c0720787a103b44b6e6c86ed0389",
+    "sign": 1
+  },
+  "E05_CRLLLLLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 228,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ce394babffbcdc77890e85ad9c2c08ff46c653c1ee8b9a6ee42ccc6bb4ab2928",
+    "sign": 1
+  },
+  "E05_CRLLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 222,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7aee97b4a34452d3bb9e02a5abab0098d8938d34c904d377fbe1ea4a4b269102",
+    "sign": 1
+  },
+  "E05_CRLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 137,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "88b76b484225e54c16091049ef317ae2a10004b6c1640ca9a79d15725da118e9",
+    "sign": 1
+  },
+  "E05_CRLLLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 762,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "a0cab27ba1fdb826e13ec3d7858dcffef45da1fb2ac6ce070afc4f5c84d808b7",
+    "sign": 1
+  },
+  "E05_CRLLLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 216,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "0f18d9b8944fc924824c264cec24c5a1fda11e8011a2737e46288fb0781071db",
+    "sign": 1
+  },
+  "E05_CRLLLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 236,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "570f3346da2ba5f43c1f664ea10a0eb03730f485a8438f3a33358b29b8a77f6e",
+    "sign": 1
+  },
+  "E05_CRLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 758,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a133611eb0014f2231cb2814f6177131564611afb3c294dcf840218db8e19566",
+    "sign": 1
+  },
+  "E05_CRLLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 216,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "08a021ce211a7a8ba34b0f2249c37e8f0b9682e68cefed373e186e89a91fd876",
+    "sign": 1
+  },
+  "E05_CRLLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 248,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2cc7dcfd46091c8857f0716c2639fa471494ea377b4f20b387fca18821839dad",
+    "sign": 1
+  },
+  "E05_CRLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 450,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8cbdd671e9c3a1e9a5a1b586025c4eaff856eae744ff71ef3fe57fe57d07749b",
+    "sign": 1
+  },
+  "E05_CRLLLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 141,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "57331756a1ae25baa570de276c7458ff5fc1476f2f9d3dcf84d7aa57195dcf08",
+    "sign": 1
+  },
+  "E05_CRLLLLRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 710,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "c2ddfa99c579d8b766383b74edbdbb97d7794acfca9af30f23073409a00c2428",
+    "sign": 1
+  },
+  "E05_CRLLLLRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c6cd98510cfe38c23912e7acec24d417177291d022483222ad09f4e0d9864177",
+    "sign": 1
+  },
+  "E05_CRLLLLRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ea363253b3ca063534326b42549c5ab6510ca7e9379d4545c3533f1999b5e228",
+    "sign": 1
+  },
+  "E05_CRLLLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 822,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "2875276057e14a4e5958d0513fe553e17ae826056f8558ddb5cc9e7f06bf977b",
+    "sign": 1
+  },
+  "E05_CRLLLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 222,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ed2e0c6be57e42f9c85088bb03d648d2281ab26c1bfd51f7a7a63a16bf0d3737",
+    "sign": 1
+  },
+  "E05_CRLLLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 258,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "30d6079eb5b03ddff8ca9eaee15ea95e1567e3d0c4e54f6316ab046d49cf9531",
+    "sign": 1
+  },
+  "E05_CRLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 153,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f469cbda7b2859767d7fd5cb183a740546364f13ee1e4fe30106864366724bef",
+    "sign": 1
+  },
+  "E05_CRLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 786,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8e8206f76213c6e575b95d08ba311250d4dc66ca8f0b34378675f9d05343d1f4",
+    "sign": 1
+  },
+  "E05_CRLLLLRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 222,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "5184cd34e6b8e30084aced52ea90e21ce181dbc94063b904d46f3dab1363bfd1",
+    "sign": 1
+  },
+  "E05_CRLLLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 260,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c8a17cad3629016e73427bc5d3955ce95b690cb869cedb1ed9ffa45bc2f6727f",
+    "sign": 1
+  },
+  "E05_CRLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 918,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2f8ee4877ebdeff34273404dfaa46461e6db12ec78cf5fc6121d600687728f49",
+    "sign": 1
+  },
+  "E05_CRLLLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6719118ff345cfd18b2872dae7099c088d44827a81c22ced71ab5090c808c08b",
+    "sign": 1
+  },
+  "E05_CRLLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 294,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "908d7bf702efa256cf01cf1a1446a498ef0433abfea0485a6596475aa73a7110",
+    "sign": 1
+  },
+  "E05_CRLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 76,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c04d1f12f7b5fad02dd358add375fc5fbbc1ae46f60637afe733901de78989d5",
+    "sign": 1
+  },
+  "E05_CRLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 486,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "a45b5c8b534fd58d1564fc0dec4ea5c82d56a6bd3c32901599a51b1b73e432a0",
+    "sign": 1
+  },
+  "E05_CRLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 147,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "fe04e411aa206e4b62dff45644612bb2e5a07f84b1575a063565bb3d7ab4e104",
+    "sign": 1
+  },
+  "E05_CRLLLRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 790,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "3149844e748361fece00fcc3f8d18c387efa3c4b07ee13bc595c4beb5580cc3d",
+    "sign": 1
+  },
+  "E05_CRLLLRLLRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 246,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "d016d163fbb724687e7f66f89a95e645072dd74ad1dead5a9549932a3c998f59",
+    "sign": 1
+  },
+  "E05_CRLLLRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 254,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "864e4e69c45ce5acfa173d5390f4321990bc26dd193baa1a93e4bf33b0439441",
+    "sign": 1
+  },
+  "E05_CRLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 173,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c1d57192846ce26bd35d4972c0a5fb0bcb834f151fd18f8d7aaefe7594cc6151",
+    "sign": 1
+  },
+  "E05_CRLLLRLRL": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 774,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "ebef17cfc80616f19ec81114366edff72405aa81e3148dd1f1b41ec677f27ac2",
+    "sign": 1
+  },
+  "E05_CRLLLRLRLL": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 230,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "aae9eb03cf487734451865ca039509e9e5d8d07ed39c0b8f1516c78570e478c4",
+    "sign": 1
+  },
+  "E05_CRLLLRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 292,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "7e31b618a27636002069c28d6aa2b8f417e47085fdbca084b69e313d3d34debe",
+    "sign": 1
+  },
+  "E05_CRLLLRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 926,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "6d04ba141231bed8fe23075838f777d33fa4609e648549e0fecb840e9555daba",
+    "sign": 1
+  },
+  "E05_CRLLLRLRRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 242,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "bf4dd523b7138ec45ce75eeccaca357a4c470437543008f2366113b421e324ec",
+    "sign": 1
+  },
+  "E05_CRLLLRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 326,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "e171448046321f46f548b42df01eaedc15de27e16f772ece1cfb9ed0032afbe4",
+    "sign": 1
+  },
+  "E05_CRLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 546,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8cc9f06c16c5f97f4f27e5ab58d9c20b3f0341ff1c3ffd453ae9f64ef51b75cd",
+    "sign": 1
+  },
+  "E05_CRLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 141,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2e58246ee8a7ad007debfb71792ea56078fb8018756c56d342e1da92f8fc32aa",
+    "sign": 1
+  },
+  "E05_CRLLLRRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 726,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "ba8f5b5b74b5c390bd41824a4b5451fac2b4527b1df7a3e1116f8dca6876a39d",
+    "sign": 1
+  },
+  "E05_CRLLLRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 224,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f205349eb505b3300df398a8552eaef8ebc1de54bae38b0947d25ee7dca72a69",
+    "sign": 1
+  },
+  "E05_CRLLLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 906,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "27dc63f5c515206d7b5c37a5df98a47c0781cfae2e41880a82750d153ade2af8",
+    "sign": 1
+  },
+  "E05_CRLLLRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 252,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2e72c8afa94f9969465e8e249317d7397ebf134042656bf4dc2d7f8cef56259a",
+    "sign": 1
+  },
+  "E05_CRLLLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 260,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cdc2583995520da4cef75d54c144b455a6d1bf10b0c6713c6da186e0bd7a7942",
+    "sign": 1
+  },
+  "E05_CRLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 177,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "37e9c7467fa8ec6157d1bd1f7bbf2263228643391f31c6991b42bf8303163e59",
+    "sign": 1
+  },
+  "E05_CRLLLRRRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 830,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "d640308e0cb145897c6772bfc76c21fc5b3afbdc152466d6765ce3aac246b9aa",
+    "sign": 1
+  },
+  "E05_CRLLLRRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 228,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "d895d92a7780ee34e962fdffbf57190f7dc916d4a2afc7c407a9c7cc957a41a5",
+    "sign": 1
+  },
+  "E05_CRLLLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 348,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "9cefee4730443d63ecf8b492dd69c467c88f2920a61b90e8ced39a031d812929",
+    "sign": 1
+  },
+  "E05_CRLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1166,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a1478e84e0b63fc3887d4efed8a6efde9c16d61cfdbabcdfcfdec3424e63862c",
+    "sign": 1
+  },
+  "E05_CRLLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 268,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "920dac0ea0d8035262a8f5da31f94aceb01c6f804a75ef989b3abce6c19c9aab",
+    "sign": 1
+  },
+  "E05_CRLLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 364,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "40c8a8456d080fec31507384f1fe7413985124c9e8f6b5922b7729601f9b393c",
+    "sign": 1
+  },
+  "E05_CRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 262,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8a39ec166afce44189f6f8f48801af5c93b193c790a45c4d99b9a9c9e651476a",
+    "sign": 1
+  },
+  "E05_CRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 94,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9a1fcac37508cf318afeb2b8217b1f9668c0997948be02af3116979b8ee6bc1a",
+    "sign": 1
+  },
+  "E05_CRLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 594,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "6806fe4ee5c79b34a3d6d48c252d13b4047963b969c4f66c51dc6b7d05887c45",
+    "sign": 1
+  },
+  "E05_CRLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 153,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "33ba18cd410a9b7fd24d8a841e5011b87d31e1acd0c0defd733f7b87f32cad83",
+    "sign": 1
+  },
+  "E05_CRLLRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 1,
+    "crossings": 902,
+    "reduced_crossings": 10,
+    "signature": "kabcdeabcdefghijfghijvvvb-paa",
+    "cut": 1,
+    "sha256": "0f0e3450dedc239a3a23b066478dd38c2df107a280dce178d41b7b573aa1b826",
+    "sign": 1
+  },
+  "E05_CRLLRLRLRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 280,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "c1238559e3349b6c468eb55c85862f5b76c72de3702a8565c31a7542d0b17784",
+    "sign": 1
+  },
+  "E05_CRLLRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 280,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "690b1995f7cb1eaf246dec79242f185a9d74964a083937c6d3e1f90a6dcaae71",
+    "sign": 1
+  },
+  "E05_CRLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 183,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e7aa665c77878bbe21ceaa6e56c9f4931115d40cc4ce7e13e556e79c4afb7af4",
+    "sign": 1
+  },
+  "E05_CRLLRLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 882,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8e5934d5d63db3b9ae0e0e0518f5ae436867c5c75d0ed89337762bd3788d0894",
+    "sign": 1
+  },
+  "E05_CRLLRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 320,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "f668b97323232dee5779c2bfb80e9a294c4c5cc0d2eb673d54ef66e29e577a2d",
+    "sign": 1
+  },
+  "E05_CRLLRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1330,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "6dd6b4f3e55a1348f5bd7723d73477655a06e45313cc12c9f98d7b19ee7375f7",
+    "sign": 1
+  },
+  "E05_CRLLRLRRRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 326,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "b5f2f630fc9918d39a40f3d385e02bfd94fadc5577157ebf8664e3731d2aad45",
+    "sign": 1
+  },
+  "E05_CRLLRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 404,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f658b023766f410de26feb862ba5a42671d54ecd6d976c6cc4629b42b78ffb98",
+    "sign": 1
+  },
+  "E05_CRLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 96,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cc4ad1cf2240ecbf7aaa2485cb96c74b774782a777dfb8053aeaf7bab1727de8",
+    "sign": 1
+  },
+  "E05_CRLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 518,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "646e8484f4e0356b6afcbc50241eb34e0d10a6ae16faa1a90fa402e2912d2181",
+    "sign": 1
+  },
+  "E05_CRLLRRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 818,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "3217729036203610b109864f6653e909dee7f7bb5c2d3fbd256ec1c00b63c595",
+    "sign": 1
+  },
+  "E05_CRLLRRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 258,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "121f6020729f9b820bbf2dae801aa2cb437534c50a501305441c37c340ecf938",
+    "sign": 1
+  },
+  "E05_CRLLRRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 256,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "bb22efb1eb461b07c6e5bf2229308e1831e4f7125b27df33035ace945d7778c7",
+    "sign": 1
+  },
+  "E05_CRLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 201,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "62635e638f9dcf3da5065a13fa1b4623aed9ab049c2cb92c34220bfc281329bf",
+    "sign": 1
+  },
+  "E05_CRLLRRLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 894,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "5fb922b7493b93249b58ff01acc2eb58c77bb53955e98c2e463d3927c3c57b15",
+    "sign": 1
+  },
+  "E05_CRLLRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 334,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "df64526e62632679611ceb72ae9bd5572ea16db2a286d50a3c662d2add051981",
+    "sign": 1
+  },
+  "E05_CRLLRRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 974,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "2b3f64d1385c3080810ed65d509a57cd667f811bacf6b104e25b2b46c1ce4f9e",
+    "sign": 1
+  },
+  "E05_CRLLRRLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 266,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "bd663786edd4cf2680c3861b3468ba683a839c73c1e188f74a53e900e9d0604b",
+    "sign": 1
+  },
+  "E05_CRLLRRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 382,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "d21b0c914b6861b18a2aa089533eb99b862115e37ac3973ee5cb07248594285a",
+    "sign": 1
+  },
+  "E05_CRLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 742,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5726a7637cb8a33d01d36d0419258420f9a46085291be5407d23b6550c55779a",
+    "sign": 1
+  },
+  "E05_CRLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 159,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "819c9037ac0fa5406a6db36ecac3b0d01b3ddbf0fbe0da2b73dba08db627d32e",
+    "sign": 1
+  },
+  "E05_CRLLRRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 252,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e34f25dccc5abc39460570ba88f4387d40f947a1d5ee0a4379e105e1fda2def3",
+    "sign": 1
+  },
+  "E05_CRLLRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1246,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "48c286f43875e997063e19da0bba1f79fab9d4ad9c0079e4adb343321b98e50c",
+    "sign": 1
+  },
+  "E05_CRLLRRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 332,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "abdac1d58797d88e31502f4734311b90c1f78ff7b6e0218da387965b5dda47d5",
+    "sign": 1
+  },
+  "E05_CRLLRRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 342,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cadd31b276ceeeea6881c3788022a3d209aa7668a27ab8ba5db6b05113653062",
+    "sign": 1
+  },
+  "E05_CRLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 249,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ffcfdde4bd35d72ead9ef043dcb6ca77edf2fdc8397f00d11a3e75fa79a10714",
+    "sign": 1
+  },
+  "E05_CRLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 986,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "08f11274b25ef07253f8a7abaa6d76a33e1f0899ce6dda982a5c173d39e02009",
+    "sign": 1
+  },
+  "E05_CRLLRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 406,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "caee08740d3ca3d9b8e51c161b7b4b0f87b4dafa4f81beeea2ac9b6c959254ff",
+    "sign": 1
+  },
+  "E05_CRLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1506,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7650ac1e9f69d36b5524c93c54c07f573cb72f7db070fed8c4c7b40c5d38014a",
+    "sign": 1
+  },
+  "E05_CRLLRRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 364,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4d2f4d6acc5f69dc658b2d456aefdaca51bbfea4cebb5758487e459bebed7052",
+    "sign": 1
+  },
+  "E05_CRLLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 484,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d434cf475c49c4b9a954b404ea0b112cc1b05eacdabbe94856ae57393dfde09c",
+    "sign": 1
+  },
+  "E05_CRLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 69,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "21a8e35c1c9f2fe8511bddf941e161a9c514ba367b6c2e50467a3dce9930645d",
+    "sign": 1
+  },
+  "E05_CRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 454,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "dc90044214e25efa3f7a20a628fd541880fdb04fdfb24c8c88c525d1067f8287",
+    "sign": 1
+  },
+  "E05_CRLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 830,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "8841d280eecdbc0b487e731911d9804c029183d2ba078ddeea752c7291d8fbf4",
+    "sign": 1
+  },
+  "E05_CRLRRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 1,
+    "crossings": 1262,
+    "reduced_crossings": 10,
+    "signature": "kabcdeabcdefghijfghijvvvb-paa",
+    "cut": 1,
+    "sha256": "c7cd56e2b500efed7402605225592eba88c903b2404df369aa43fac95d246992",
+    "sign": 1
+  },
+  "E05_CRLRRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 454,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ea03978c94982f6e38f5c9a00a1105b47b1b9dc3d2879d8e38fbab9bf59a1f47",
+    "sign": 1
+  },
+  "E05_CRLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 235,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "761cb54b0c90161166d530aec09dc5e05f9e4846734184c0c6a9774daa86a16d",
+    "sign": 1
+  },
+  "E05_CRLRRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 366,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c70de3c06e5418b9fd95491b26bc6039fd59a72593e2fe6da559b17f38690f1d",
+    "sign": 1
+  },
+  "E05_CRLRRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1474,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "e7e9be86e46e08090fc64c3499d6a31445d069dd005efbb2b52b22db2aa704f1",
+    "sign": 1
+  },
+  "E05_CRLRRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 438,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "bbc3da70c35acaedcca3e3554055312bef8008aec6ef7648428d71f59b7d6777",
+    "sign": 1
+  },
+  "E05_CRLRRR": {
+    "knot": "unknot",
+    "projection": 1,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "eea111fa65772749d92a9af4b5c5f66cbfa8a3032283f1b42fea9da175d68765",
+    "sign": 1
+  },
+  "E05_CRLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 371,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "489a9aa1731f577882f97f7300a7ef73ba306bd2bd1c9e4df55196104586c168",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 632,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "b8b87bbbe40b889e81077537834fedddbc4eb98e148f8242c7828b2121c6cc52",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLRLR": {
+    "knot": "T(3,-5)",
+    "projection": 3,
+    "crossings": 973,
+    "reduced_crossings": 10,
+    "signature": "kabcdefghbijghaicdefjRYSaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -1,
+      -1
+    ],
+    "conjugator": [
+      1
+    ],
+    "sha256": "42ce916d12c40ebefb43e057704d32add3cb23de24c893d48d8b4d9884c9ae16",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLRLRLR": {
+    "knot": "T(3,-7)",
+    "projection": 3,
+    "crossings": 1386,
+    "reduced_crossings": 14,
+    "signature": "oabcdefgahijklmngbhijkcdlmefnRunndaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -1
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2
+    ],
+    "sha256": "aef7c47053e16ba3b035c56e0b860a7422b470225067d51ffb1f4289fbaf346d",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLRLRLRLR": {
+    "knot": "T(4,-7)",
+    "projection": 3,
+    "crossings": 1841,
+    "reduced_crossings": 21,
+    "signature": "vabcdefghijklmnbopqfrhstklaouqgristjmncdeupxMXPSzfaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -3,
+      -1,
+      -2,
+      -1,
+      -3,
+      -1
+    ],
+    "conjugator": [
+      -2,
+      -3
+    ],
+    "sha256": "700af51f4dd4a85142cec9e863ad25a0bb936f2199065cdcad332bd9dc913144",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLRLRLRLRLR": {
+    "knot": "T(4,-9)",
+    "projection": 1,
+    "crossings": 2864,
+    "reduced_crossings": 27,
+    "signature": "BabcdefghijklmanodepqrstuvwlcoxqyhkzAuvwmbnxpfgyrsijzAtxzC0gNkhlaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -3,
+      -3,
+      -2,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -2,
+      -2,
+      -2,
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -3,
+      -2,
+      -1,
+      -3,
+      -1,
+      -2,
+      -1,
+      -3
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -1,
+      -3,
+      -2
+    ],
+    "sha256": "1a76dace21649272ce4da8096eef808785a260269f2a18a7bd8ccce018235d98",
+    "sign": 1
+  },
+  "E05_CRLRRRLRLRLRLRLRLRLR": {
+    "knot": "T(5,-9)",
+    "projection": 2,
+    "crossings": 1145,
+    "reduced_crossings": 36,
+    "signature": "KabcdefghijklmnopqrsctuviwkxoyzpABajwCyzqDEFsdeftGvHIhClmnxADEJbGuHIgrFJBVW6KC0LlwYAdaaaaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -3,
+      -4,
+      -4,
+      -3,
+      -2,
+      -1,
+      -1,
+      -1,
+      -2,
+      -3,
+      -2,
+      -3,
+      -2,
+      -2,
+      -1,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2,
+      -4,
+      -3,
+      -3,
+      -3,
+      -4,
+      -3,
+      -2,
+      -2,
+      -3,
+      -2,
+      -4,
+      -3,
+      -3
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -3,
+      -4,
+      -4,
+      -3,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -2,
+      -3
+    ],
+    "sha256": "c841b60c7b81b636cb533fe0fac51e89cb57edee6f619d11177b2d918c900261",
+    "sign": 1
+  },
+  "E05_CRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1030,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c9b95439516baa5a15d47305fba0da08672cdbb85711daa11e004281cc1b9ae9",
+    "sign": 1
+  },
+  "E05_CRLRRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1674,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "8a3fadeefc917b47997f79a46f5370832409dfb77df93fefc4f296c0cb8eee5b",
+    "sign": 1
+  },
+  "E05_CRLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 353,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b0bc0a65cab0b62a2c680c67c3ff5a4ba7f23a60d63be56475d10d3a0d07fb76",
+    "sign": 1
+  },
+  "E05_CRLRRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 606,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "8a22bf6132ca2bd3cda117e521e9b1d23f08319b739e640079e48dd8d5344024",
+    "sign": 1
+  },
+  "E05_CRLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1846,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7771b4b37714bb2f34a41d703b43a69b16a2786b8ccd322e423c5f91ea24c4a6",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 586,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5decebd8b161216e4e51e65fcad88a5ed32ec4f79b85323b252176575262583a",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 2926,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6de5523e542b6b9d27699b0fd2163f5337981523006a2d0760446e93fddc28e9",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 873,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e555f7d73ff5d0df83277fe5d1b001dcf0066f83d2a1bb2c8367f2e588ff4f2e",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 4254,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "deef25f23de93c5725be8e2efe73adac0e9e798d39a575fca9618209a8b85c77",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1020,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a3934f14957dded3d2ecddb2450960365f9d4941f5d04e04ac98b04dc52355f5",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 5858,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7bde58ff9737ae741cbc15ee72ad2c0a63051efd984d9c01b3ba5a0af0f2f339",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1661,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "67518728c767be267ffd9318d48a1caf58f0e66e5848ee13a920ae715c60f25f",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 7714,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1b27da2b6dfb41887fd38d389e80edd2392eb14d53fc42b8cc345a06d0625f18",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 2150,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "95ae094ae0f024b5bae941c01cefa91a08a0c8285f11daaa0be341c78c10a48f",
+    "sign": 1
+  },
+  "E05_CRLRRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 9842,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "78f9e60f93626cee6ec76b2e4c990d548edc2e0b07df25b2e5a32523cb82bdcc",
+    "sign": 1
+  },
+  "E06": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 3,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8d8a3ec011df27a1c2250b274b09ba6aa92d7c569d94669994b56483cdbfd842",
+    "sign": -1
+  },
+  "E07": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 5,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7282b3ea8ffc18d3c204a5280785c1cf166cc33760e7ab53610ef61a1c8e896d",
+    "sign": 1
+  },
+  "E08": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 28,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "2a91685bf1daa2738cbcdf4d7a23da89990e4e6997d3db6858ed311ce3b4d026",
+    "sign": 1
+  },
+  "E09": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 52,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "517d4de158e8ca88bf1ff446eadb8af7b891c72d9d53ad301e1448c8a429d1c6",
+    "sign": 1
+  },
+  "E10": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 14,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "dcb7fc29cd4b0641b1cca1f10482edfeddf7d3ae77c6c4c7677ae19dfd4609c6",
+    "sign": 1
+  },
+  "E11": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 34,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "6ce2e5d1bb60d449fe6ed0d3685638a87a6f88872333c9b56c0749dfedcd4cf6",
+    "sign": 1
+  },
+  "E12": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 24,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "a97c0f31984a4ef5b743b02a9c0f9d1e88b13d1587c33be84f4d220a0bd2a110",
+    "sign": 1
+  },
+  "E13": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 26,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "e75bf2fa196aa9975bb108c739530658e158ce97129c0c91cc7a538cae213d52",
+    "sign": 1
+  },
+  "P55": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1140,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "25307a668421cf702a5ea6477deda466614eed2a1d72faf3ed0603d623ad2b13",
+    "sign": 1
+  },
+  "P65": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1780,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c219d30a57ac5c76d49ac3602efcabb7a4d2d2ed29fa5cd40432e067cd65c4dc",
+    "sign": 1
+  },
+  "P75": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 2280,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "51ccdd3a63503e9a03ce13291c3993c68020030844d067889947209c7ff8208e",
+    "sign": 1
+  },
+  "P85": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 3028,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c68497e1f1c2ce9c89eaa3f19fa572d9991079be6ba8087eb25acc590713bf80",
+    "sign": 1
+  },
+  "S01": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 14,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "74288b9681e444e2c2326549882d24bfd8a4ae70a16840a1b86e4f86cc2dd7c2",
+    "sign": 1
+  },
+  "S02": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 20,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "5c7e84ca16ce02ede413fccd17ea2a4c26cb98a44488c8431dccc02592ae554d",
+    "sign": 1
+  },
+  "S03": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 232,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c7c9615d93ca40d460d02757299e1ef84ea004b822973222f07144ea7cd691c6",
+    "sign": 1
+  },
+  "S04": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 80,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4d39628249320097b42053055a3b6b942d3313ae454e408951a9b9c0258f583c",
+    "sign": 1
+  },
+  "S05": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6dbe9ad7d0fd07d1e7b796d9825d0963eb7b9f5e0bba58d5183e5bd54f0df90a",
+    "sign": 1
+  },
+  "S06": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 480,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a6d9f5fc13fe66986c31cf7805adad0f9b97cb192ae129995c718cf70d50bfa4",
+    "sign": 1
+  },
+  "S07": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 776,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b9a20ddd06f6eb7c127905fea168df3b84fbc3808617922228425b6f0510db2d",
+    "sign": 1
+  },
+  "S08": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 8,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ab29c59a1866606532e0d04c8e75accbf89064968805ccd40e735612f59afcb3",
+    "sign": 1
+  },
+  "S08_CRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 80,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4d39628249320097b42053055a3b6b942d3313ae454e408951a9b9c0258f583c",
+    "sign": 1
+  },
+  "S08_CRLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 31,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1cd494d0b2fdfc5cc222a0bd59a12bcb407a6fd44556a142ababe9cc9b42c395",
+    "sign": 1
+  },
+  "S08_CRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 208,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "39c83c230788271c38e050a47dd79b7b5c96070bcb3a0f28a7fcf9d481191452",
+    "sign": 1
+  },
+  "S08_CRLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 72,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "31ffe4c4f4347395c1a8156d046408a228e0086c83ae98477a14a91f48a2ac1e",
+    "sign": 1
+  },
+  "S08_CRLLLLL": {
+    "knot": "unknot",
+    "projection": 0,
+    "crossings": 488,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8a661abcd549303af3f97d532bd064f07f3f32379562cd9005e573e9ed59a938",
+    "sign": 1
+  },
+  "S08_CRLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 155,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8bdf3cd96038efe6401704ab075d01e33802d77433fd3a78ccbcd7a099838ac0",
+    "sign": 1
+  },
+  "S08_CRLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 936,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "91e1fb95256769d6f66816847dc564556b2970f84d9ef1ea814191a44143cbac",
+    "sign": 1
+  },
+  "S08_CRLLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 242,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4838b90819b10d6f607caa5dbb26dbbd7884dee5e9a6a99544c2b8aaab0f7523",
+    "sign": 1
+  },
+  "S08_CRLLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 224,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e0450e6c7faa5b523dffc27e130f0eb2d6f51783447d7f3dfe751b792d53e419",
+    "sign": 1
+  },
+  "S08_CRLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 780,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "81a59df2a12a6686e7bae623e191914f5474d05ce120c62acbcd6c9073a18723",
+    "sign": 1
+  },
+  "S08_CRLLLLLLRL": {
+    "knot": "unknot",
+    "projection": 1,
+    "crossings": 302,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "aa13f3f29cf6f11ca722ae14838fe718950630c0c2bed2ab38f977c9344e14d6",
+    "sign": 1
+  },
+  "S08_CRLLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 234,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5532233d9e375bf5edbbb27614e229e074b53842466765aec1a2a6a177604e7c",
+    "sign": 1
+  },
+  "S08_CRLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 127,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b90ea7b7c48323a8dcd2b2c1e1012e20d2cc46a29651d39af2fd2dd61e756c5f",
+    "sign": 1
+  },
+  "S08_CRLLLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 744,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "ea806f73d2e2d5560933a74f39bbe775ce425968c05e335622cee00359c4e5dd",
+    "sign": 1
+  },
+  "S08_CRLLLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 208,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "0240519745a60587f57e970473a4f4a8ccd83b52b4a28427742d66f94d801809",
+    "sign": 1
+  },
+  "S08_CRLLLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 206,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "b75bd2bc64efc4767545404dcc716aaa162b2d207cf37811fb33d7d88fd920f4",
+    "sign": 1
+  },
+  "S08_CRLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 744,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b20e717e6feb5cd852b10fb6be730da331835d3f53a18ec3e05cd3156ac40c31",
+    "sign": 1
+  },
+  "S08_CRLLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 194,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "30c8984b8263e019a6a9d1a8da6930fee7e36c2268a996fd6e2219e318697fc8",
+    "sign": 1
+  },
+  "S08_CRLLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 206,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "39786a796c113717a33bcc337e563f45771934b30f1d79ce6fdc76bec96897fe",
+    "sign": 1
+  },
+  "S08_CRLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 408,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "63daa04ce1ed9bdb5e6bfa251c35b673fd72723f21cf416053baebbf409247dc",
+    "sign": 1
+  },
+  "S08_CRLLLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 127,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "86b0d59db01f6e4071be028978e8771d7105438d62f801307a94ccab42ccc042",
+    "sign": 1
+  },
+  "S08_CRLLLLRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 692,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "6b3308459f0f1abf52daa15a690259e48ed0df1a5ddef9112d71f54918d6524b",
+    "sign": 1
+  },
+  "S08_CRLLLLRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 208,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3fa02bf3ed715246264c488f50076190972a9d5441d5790bd51975bd073b08fc",
+    "sign": 1
+  },
+  "S08_CRLLLLRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 206,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f16fdbef1844772f5ed3fc72f7c60bf0735801084f828a41013c09421adab775",
+    "sign": 1
+  },
+  "S08_CRLLLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 696,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "76b905a07fec0c5640e6fee168f2610c0e912419c26de2a1d8611d60d0edf9bf",
+    "sign": 1
+  },
+  "S08_CRLLLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 202,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d4f4e89ac63c2e8b5475c96d1b0e64dc4341dcf52121dc13c28e92e81c8356ff",
+    "sign": 1
+  },
+  "S08_CRLLLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 214,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "bac81b89c29087839b950b573a3e3d0ac62cc2ceb0c2210472fa662f09270ca4",
+    "sign": 1
+  },
+  "S08_CRLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 137,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "78bc4f3e30b1a904220550387f06d730a17499164e76c041b066434487cf17a2",
+    "sign": 1
+  },
+  "S08_CRLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 892,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e2648d2881ec9f2c226308a785f66b98599d6b767b1ac1ca9aee9514902a63c2",
+    "sign": 1
+  },
+  "S08_CRLLLLRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 260,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c687bb0fda9b65c79598ce216aaa01df44b5c2be9d45c6d1306b233cc7ce66d2",
+    "sign": 1
+  },
+  "S08_CRLLLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 214,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "1854c5c829706bdcf92151cf464fdba801d51c6e432fcd40961c5600f319f264",
+    "sign": 1
+  },
+  "S08_CRLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 680,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "69a13e46de03b6140ab7058b7ea79f21fadb8c85e4b31d019a754afa80ac6e33",
+    "sign": 1
+  },
+  "S08_CRLLLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 208,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "16afdaaf4cb1f74ccd2656d9bdbe3638374c644e61dfca30aa297a8639b9a062",
+    "sign": 1
+  },
+  "S08_CRLLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 212,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4229688db749109096a2697ab0f4caadfac3bd29c40399e1f95f40c68742bb7d",
+    "sign": 1
+  },
+  "S08_CRLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 74,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d736f71744f8207aac77205ba7dcfb5d81962b55f034374bc0d8786e8457a743",
+    "sign": 1
+  },
+  "S08_CRLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 424,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "42bf1998caf652450d8b7bae78653d7062a0aed22f2967676d52755d101bd6c4",
+    "sign": 1
+  },
+  "S08_CRLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 161,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "a9206905ba6dc519971570ac682ca74561c4cda13ce5d91bab15bdc2ff3285ce",
+    "sign": 1
+  },
+  "S08_CRLLLRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 712,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "d75e854ebdff218753f8ed897827228966bdd500db1f038d7ea1b004a2cb5365",
+    "sign": 1
+  },
+  "S08_CRLLLRLLRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 216,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "e1e09768795562e40eb4d583c706084c6f609dd30943585f4dcd66316c5e511e",
+    "sign": 1
+  },
+  "S08_CRLLLRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 222,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "8a4870b7d29013b258ff9aae2f7665c278b70b4dc5df1d7309b6a7003f3e32d0",
+    "sign": 1
+  },
+  "S08_CRLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 139,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "a1dd972fa1b9be2144bbf5cc2ccfcd6e4842ad268ddeae20ad55a6367f10219f",
+    "sign": 1
+  },
+  "S08_CRLLLRLRL": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 692,
+    "reduced_crossings": 10,
+    "signature": "kabcdeabcdefghijfghijvvvb-paa",
+    "cut": 1,
+    "sha256": "268f5531749160c5bdcd2e15c237392b4b1de4f349e13974d3310a284d872063",
+    "sign": 1
+  },
+  "S08_CRLLLRLRLL": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 214,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "eb6d13202ef04b21cd762d498bffa928d4cdd3526ea0361a31a96e0e83277b3a",
+    "sign": 1
+  },
+  "S08_CRLLLRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 242,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "615b260891736f5cd5b09d295d0327e456924bea2dcdbb5231cf51cdd9d13b5d",
+    "sign": 1
+  },
+  "S08_CRLLLRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 712,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "eab159379fe1ff129688d260d77c1c70f993ced8803bd890025912170e198a0d",
+    "sign": 1
+  },
+  "S08_CRLLLRLRRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c83f51f674daac6d30668fae0ac4719f76e22c82872e433a5cdc79153cbe299a",
+    "sign": 1
+  },
+  "S08_CRLLLRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "b7783db724032ef47acb351f4c5b4018ac65c62eeb3869ac9e07e19c125c65f0",
+    "sign": 1
+  },
+  "S08_CRLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 428,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "fd252eae3401103ffc43c406dcd61d24b24ab7bbfcaf8d3286a7d1b8112f2872",
+    "sign": 1
+  },
+  "S08_CRLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 133,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "373f19da9349c320d6a2e8df58a3170020574480dd5832010c4bda0709da3f3c",
+    "sign": 1
+  },
+  "S08_CRLLLRRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 788,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "e46dfc11554b94c3403e07bc29e9f543706d715d86617785969d4e98009a75b3",
+    "sign": 1
+  },
+  "S08_CRLLLRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 206,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "681809cb9b29c77bc8cd6dadd629c3d2cf26c47cd95c23dc7c3b098ccb863830",
+    "sign": 1
+  },
+  "S08_CRLLLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 720,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "40384dfc57ab0211c4a6c74ca203995332dff88f34c72d03e5226d69ffd5b5c3",
+    "sign": 1
+  },
+  "S08_CRLLLRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 214,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "87133a89e070c48ec84302a037d02ecbeccc199381564c70400c67974ef2d592",
+    "sign": 1
+  },
+  "S08_CRLLLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 244,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "279997a1fbb19079ef06be6de9d1887aa86aed55e2600908d6d8073d3e4ff561",
+    "sign": 1
+  },
+  "S08_CRLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 161,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "548d0d992526032025c67472fea19150aa0af2bac882fcfec98007b79672a6a7",
+    "sign": 1
+  },
+  "S08_CRLLLRRRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 724,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "178a92897703068a1b673c3c8f0c55f6155dceccbe3f411463da390fce225f17",
+    "sign": 1
+  },
+  "S08_CRLLLRRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 234,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "b320db3b3d190594e943b1ce051f294cd7c30fda06d8e114502f551136c7fcb6",
+    "sign": 1
+  },
+  "S08_CRLLLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "b9cdb1adbb290e0ddb0531acf1a0e34c955941c26d63bc48f2bfc27fc5d8f585",
+    "sign": 1
+  },
+  "S08_CRLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 704,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f62607b86b68c11a81be2b9d6976c3e151e153f1d52cd8aa8418b42c63e83fa4",
+    "sign": 1
+  },
+  "S08_CRLLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 212,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "13c690811b4a68ee09d333f12d822f3fff9837912e61b61873dcd66007e1d0ec",
+    "sign": 1
+  },
+  "S08_CRLLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 216,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "45b8ecc40dd0166342200fd3421f0fac20682916c57a3277d51aa128f17c7ece",
+    "sign": 1
+  },
+  "S08_CRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 232,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c7c9615d93ca40d460d02757299e1ef84ea004b822973222f07144ea7cd691c6",
+    "sign": 1
+  },
+  "S08_CRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 80,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4f385201b25752ad6981daac8797668665b838f849d73eaa64885c21b9b66fcf",
+    "sign": 1
+  },
+  "S08_CRLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 440,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "cce31cb56aff7026b5c9d9665af58106119da20b3fe902d3462d5c319fc93e3b",
+    "sign": 1
+  },
+  "S08_CRLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 141,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1642a31036d9339ecd09e7583ac906f43591d469b8eb06f8b7a9b455570338c6",
+    "sign": 1
+  },
+  "S08_CRLLRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 792,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "43412f504454faaedb24bde682c5e26cbc5530afc604a9466c6d86e43bffe379",
+    "sign": 1
+  },
+  "S08_CRLLRLRLRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 230,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "d761ef7f90d4a17923bdb2643415274ef4a1ac1bc94b552d9574a643e9c60fee",
+    "sign": 1
+  },
+  "S08_CRLLRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 232,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "28202d7e89fa4dca88685040ec5b785720b10befb5b6697aa93de0914e600ab3",
+    "sign": 1
+  },
+  "S08_CRLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 167,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5ae420283e1dcabcba06f9439182ad9069a3e8c072d5da2ffaf0a244dee179c3",
+    "sign": 1
+  },
+  "S08_CRLLRLRRL": {
+    "knot": "unknot",
+    "projection": 1,
+    "crossings": 844,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2d3fff325112c81d7f938544f42bf0f8599049968b2b1277cb183da7bc390bad",
+    "sign": 1
+  },
+  "S08_CRLLRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 232,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "44e2035d3d9043f3b1928904c3869b59cb86edac7d8fa04f7ff8d09d83cf2e94",
+    "sign": 1
+  },
+  "S08_CRLLRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 768,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "23ddac44214035302d1e937a7e61dfacae24d29245ad11d14ea03178f02e33d3",
+    "sign": 1
+  },
+  "S08_CRLLRLRRRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "40a00c4b5e3abf33dac5fdb744915c68b76bac2c161737e7adc6778271eca635",
+    "sign": 1
+  },
+  "S08_CRLLRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 238,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6d41ec7cace4e8ec8534a1e0047fbe439477440a3bdc2d310f8f6523b3e58586",
+    "sign": 1
+  },
+  "S08_CRLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 102,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7e967738fdd64166a66f9f012eaf7aaddcd2f6b0264f648d6d7c89b747fc51bf",
+    "sign": 1
+  },
+  "S08_CRLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 472,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "36a694fb8792a100310a473d6bdf224c5e3de35f900360878349e82a5563654e",
+    "sign": 1
+  },
+  "S08_CRLLRRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 748,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "f61e02f729301f8c92f608305c6bf59e53f248e2be56c9ecb0b8622d146d49aa",
+    "sign": 1
+  },
+  "S08_CRLLRRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 236,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2636e936eef5d2d9a3a1b83bb191a202ad617447867572f0047672908e70a207",
+    "sign": 1
+  },
+  "S08_CRLLRRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 248,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "bddf5a6bd56bccb9546de03b60d02ca993b3b20bad5b0cd53084d83a8a000d9e",
+    "sign": 1
+  },
+  "S08_CRLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 159,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "dc4aa35f72f7c927f53943207e3ecc6713cf6243fe2f5fbfca8313349af7b084",
+    "sign": 1
+  },
+  "S08_CRLLRRLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 748,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "e8981119ccebb9b50571c968363000dc1147a9063263eddf5048949851ce894a",
+    "sign": 1
+  },
+  "S08_CRLLRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 242,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "a6d7dcbfe61394d6326bb9f435bf83842e3c8a36e16d1882565f3e9a74bc86a9",
+    "sign": 1
+  },
+  "S08_CRLLRRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 740,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "b1fc570c3d4a5fa05989be33940a40a5b2b3247e1ea114729ae06b4cdc1a67d5",
+    "sign": 1
+  },
+  "S08_CRLLRRLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 236,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "be47b5a0263768023686bd04d588266516f591799332f85114881ba6f22ee6d1",
+    "sign": 1
+  },
+  "S08_CRLLRRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 236,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "f0fcb264668bb486a235a1123b96dde594faccc576bfc6b28c7953284c3abfdc",
+    "sign": 1
+  },
+  "S08_CRLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 484,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9df8b649825d5079c0ec34cd400ea143b127d8a4041141d76e52cf318ef9df08",
+    "sign": 1
+  },
+  "S08_CRLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 141,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4f377e68dec21ea45ffe587766404ae1b402098470afe44d78ca9cd70c2c239a",
+    "sign": 1
+  },
+  "S08_CRLLRRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 228,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cf947a02941d3537661663796ffc80eecdc600819dbef9743f9f55c7204b0985",
+    "sign": 1
+  },
+  "S08_CRLLRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 740,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "4140c3d32d5f2c7691a3b8c04b5fcf1c1a0f8e36d35ac16d2026fcb019bb3d57",
+    "sign": 1
+  },
+  "S08_CRLLRRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 224,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d685c3cf56a23c738d17f2a133080817b68b8f4845d606728cfe96084b561dc0",
+    "sign": 1
+  },
+  "S08_CRLLRRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 230,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3afe950a98f0e66afa84316ee9c0cabcd045f8ca6176973bcfb37810f56c7eab",
+    "sign": 1
+  },
+  "S08_CRLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 147,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "bac52904edb0001ca2ae610ce54c464da822b80693998be222f556dc21da3175",
+    "sign": 1
+  },
+  "S08_CRLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 772,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "12e2ff88aabe4a57c2d425c0cb61b8b678b5ec9b00de329a5352d073ccd1410f",
+    "sign": 1
+  },
+  "S08_CRLLRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 238,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "6feb2d06e62d7eacbce1494c12f2f7a45dd91544a6b01fe84fdc538d29a92e67",
+    "sign": 1
+  },
+  "S08_CRLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 732,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d0173ae61ec19613883e7657c08bd0b04ec96392dcb54a2028518f64a14c9c12",
+    "sign": 1
+  },
+  "S08_CRLLRRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 220,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "eaeebd7e28c351d87b14407e2a00a21f298343cdc8aa24ba7044915332cfac9b",
+    "sign": 1
+  },
+  "S08_CRLLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 236,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f3ffb33198e3a5e5b5b57839f4ab180997adbf9f51406174cc12c9823b7a2520",
+    "sign": 1
+  },
+  "S08_CRLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 35,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e1fe022caae50dc0259e0ca779d4f2f7290e1317ec4e55465521cc17a6e4c6d6",
+    "sign": 1
+  },
+  "S08_CRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6dbe9ad7d0fd07d1e7b796d9825d0963eb7b9f5e0bba58d5183e5bd54f0df90a",
+    "sign": 1
+  },
+  "S08_CRLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 1,
+    "crossings": 492,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "f506ef5c8431421574068d660028bd82a8b3e9178bd89f074192e4a209adacb3",
+    "sign": 1
+  },
+  "S08_CRLRRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 1,
+    "crossings": 816,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "d48600627e6e9541f1446f7a13b67afc7656c111eea18f2d83ac271b3fa410c7",
+    "sign": 1
+  },
+  "S08_CRLRRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 266,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "dd291a0648bc8cb813331ee6bb75574e25b4e2b145a11464388e8fb35d9fdb7a",
+    "sign": 1
+  },
+  "S08_CRLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 163,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "70417271e604b7e68a69e4c6f27f9da9b9956d8ca783cbe046eb189dc99aae91",
+    "sign": 1
+  },
+  "S08_CRLRRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 238,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "cb817187d58b5a0ede3780a5a90eee4cb3d0766ee49e46ad48337f3fbdd49944",
+    "sign": 1
+  },
+  "S08_CRLRRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 800,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "eb52d5c0ab9ecab13eddc0fab98b76a31e3358ba567787d58f386cedac17ee92",
+    "sign": 1
+  },
+  "S08_CRLRRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 240,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2f88795da9a41bb9269282538d390a545d5e6bc5b7c32814a44fc0c71de07ccd",
+    "sign": 1
+  },
+  "S08_CRLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 100,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6782caa1ea5d2188df20ef50ba79806efc6c7a3e08e88c4d3e2f658dbcaebef0",
+    "sign": 1
+  },
+  "S08_CRLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 169,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c7d4c460a75bbe21243f7c14718e1b3a573ef4b264f9e62b71cd614bb2667cef",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 256,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "5e8a3b8b7e3f23bc51443145909ed68e69cb4dd3c71a4bafd8e215484e4b0b41",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLR": {
+    "knot": "T(3,-5)",
+    "projection": 3,
+    "crossings": 373,
+    "reduced_crossings": 10,
+    "signature": "kabcdefgahcdifjbhiejglnZaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -2,
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -2
+    ],
+    "conjugator": [
+      -1,
+      -2
+    ],
+    "sha256": "6609e5c15f9dc2b133db74c2f0d295ecc39778f1a32626bfc4e08f3e9a911a69",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLRLR": {
+    "knot": "T(3,-7)",
+    "projection": 3,
+    "crossings": 476,
+    "reduced_crossings": 14,
+    "signature": "oabcdefghijbcdklijmnakefghlmnRQmTeaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2,
+      -1,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      -1
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2
+    ],
+    "sha256": "387483ff107422f6b9735227f4d9c9bbf599147d0d925d0efbb6179ae603150c",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLRLRLR": {
+    "knot": "T(4,-7)",
+    "projection": 3,
+    "crossings": 639,
+    "reduced_crossings": 21,
+    "signature": "vabcdefghijklmnbopqhrsktmnaoefpqgrujtlcdsuiNCsNmRfaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -2,
+      -1,
+      -3,
+      -1,
+      -2,
+      -2,
+      -3,
+      -3,
+      -2,
+      -3,
+      -2
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -2,
+      -1,
+      -1,
+      -3,
+      -2,
+      -3
+    ],
+    "sha256": "2f647a5383e12c0d3a82a875c3e13e9657ab72dfb60f5531caf497ee249c4437",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLRLRLRLR": {
+    "knot": "T(4,-9)",
+    "projection": 1,
+    "crossings": 844,
+    "reduced_crossings": 27,
+    "signature": "BabcdefghijklmcnopqrstiuvjklwxaqrseyzhtAxbnopdyfgzuvmwANQjDkDSMfaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -3,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2,
+      -1,
+      -3,
+      -3,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -3,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      3
+    ],
+    "sha256": "27fe8ae63beb789c0a3351c98ccef2682fe8155835a1393b3b751c1e1ffc61d1",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLRLRLRLRLR": {
+    "knot": "T(5,-9)",
+    "projection": 2,
+    "crossings": 1279,
+    "reduced_crossings": 36,
+    "signature": "KabcdefghijklmnoapqriskltuvwxyzdABCfgqmDEFwxGbHABIpnDtJzcHICehrjsJuEFvyGopt0t5uQA84mgaaaaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -3,
+      -3,
+      -2,
+      -1,
+      -3,
+      -4,
+      -4,
+      -3,
+      -2,
+      -1,
+      -3,
+      -2,
+      -2,
+      -3,
+      -2,
+      -4,
+      -1,
+      -2,
+      -2,
+      -1,
+      -3,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -3,
+      -3,
+      -3,
+      -2,
+      -1,
+      -3,
+      -2,
+      -4,
+      -3,
+      -4
+    ],
+    "sha256": "0b6e66e6a51eeaac62ba71dabc26626c6bf9766bf315ab5cb9c018b0691f9ff8",
+    "sign": 1
+  },
+  "S08_CRLRRRLRLRLRLRLRLRLRLR": {
+    "knot": "T(5,-11)",
+    "projection": 3,
+    "crossings": 1424,
+    "reduced_crossings": 44,
+    "signature": "SabcdefghijklmnopqcrstuvwxylzAqBaCDseEguFwGhHIiJxKoLAdrDtfEHIMNOkymPQRLpBbCFvGJjMNOzPQRnKpvAjp8WdpUILSlbaaaaaaaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -2,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2,
+      -1,
+      -3,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2,
+      -4,
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -3,
+      -2,
+      -1,
+      -2,
+      -3,
+      -4,
+      -3,
+      -4,
+      -3,
+      -2,
+      -1,
+      -1,
+      -2,
+      -3,
+      -2,
+      -4,
+      -1,
+      -1,
+      -1,
+      -2,
+      -3,
+      -2,
+      -3
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -3
+    ],
+    "sha256": "0783d9b8542dd6996bcbc701069c2d8a74ffdca5be97b6d3317dc8de03c0d8c5",
+    "sign": 1
+  },
+  "S08_CRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 480,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a6d9f5fc13fe66986c31cf7805adad0f9b97cb192ae129995c718cf70d50bfa4",
+    "sign": 1
+  },
+  "S08_CRLRRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 804,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "056e0135c76b877ca33c607f78b2cbf98345043fda3006d71e0d7fda18035921",
+    "sign": 1
+  },
+  "S08_CRLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 155,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "e981cdaadb42440365b25d82b0fdb5c8f90c9741ae4261915a06f17b390abd7d",
+    "sign": 1
+  },
+  "S08_CRLRRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 258,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "ade9c6f46094ae7983856fb51f8870c06c84a977c082576226c7a0ab401b6a8c",
+    "sign": 1
+  },
+  "S08_CRLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 776,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b9a20ddd06f6eb7c127905fea168df3b84fbc3808617922228425b6f0510db2d",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 260,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9d5711e7d1b8a2663ab6f5720d6c253b7232c69ccae735e4b9dcc82cbd71001f",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1140,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "25307a668421cf702a5ea6477deda466614eed2a1d72faf3ed0603d623ad2b13",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 363,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d605bc5ffc896fe946158b95a0f2bf220a6f8f1034dff403950f022fec9c93d6",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1780,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c219d30a57ac5c76d49ac3602efcabb7a4d2d2ed29fa5cd40432e067cd65c4dc",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 496,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1026c397b680e5a8e37ced2fb1fa76045d5370b9fbbf0133f9a76fdef2881120",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 2280,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "51ccdd3a63503e9a03ce13291c3993c68020030844d067889947209c7ff8208e",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 647,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "244c860df4b5af67c1576d6830a1cb4f470e5d591918c4532f7d7e825eef44b1",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 3028,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c68497e1f1c2ce9c89eaa3f19fa572d9991079be6ba8087eb25acc590713bf80",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 822,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ee13e29ee1d938af3f048254486b9f7a5c630b2406a4a0584710fdbaf0332408",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 1,
+    "crossings": 3684,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "61c06c7c04842addbb9d18fb9f6596f4658e29b012890d6313bc4266433b2fa4",
+    "sign": 1
+  },
+  "S08_CRLRRRRRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1238,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "133a66642150740c2d33bc3c98322784d567ed2ea1688f823ad6bd852f1fc2eb",
+    "sign": 1
+  },
+  "S09": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 60,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0e52f5688c7673f385968c2cf1fba4b8694d5c26c46a748449891ad5a4757028",
+    "sign": 1
+  },
+  "S10": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0106e071fd8c0da354747746b3492507f574f0385252edec656299a2da07117b",
+    "sign": 1
+  },
+  "S11": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 4,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f3a28cad21eed4ea45204af6e58cca969c1889ad573e018d7b5e7a2de73c7483",
+    "sign": 1
+  },
+  "S11_CRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 60,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0e52f5688c7673f385968c2cf1fba4b8694d5c26c46a748449891ad5a4757028",
+    "sign": 1
+  },
+  "S11_CRLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 23,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cfaa1a6bbe60106e19dbce47852cf75225998afcc0ef8547424d0b2eb130603b",
+    "sign": 1
+  },
+  "S11_CRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 168,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "82c9ada58f7aa406e146a15a1168a06ae832f8b1376bd1b300adb30905c20d5f",
+    "sign": 1
+  },
+  "S11_CRLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 58,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f18939ee1e358d408e107370ced099c9321b66dc7bdf6db7dcbdaa9289adeae5",
+    "sign": 1
+  },
+  "S11_CRLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 352,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d0da620748417dbe3750a71181de158241a61c40e7b4efa8249afd340ff3bb23",
+    "sign": 1
+  },
+  "S11_CRLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 107,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b34fcf3ae410254e79e7570088ef8c270eb4d8c39c26e44266fa12b753f73285",
+    "sign": 1
+  },
+  "S11_CRLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 592,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8d1a854d767602923d4bf056ab7a1d60524ba17f07d37e4cdb3e44fc865e4079",
+    "sign": 1
+  },
+  "S11_CRLLLLLLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 174,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9c1915139ea21860dabe5c5f83fbc3e7c106b6732edfc1d778c7f8ca17e67904",
+    "sign": 1
+  },
+  "S11_CRLLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 170,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2186ba3dbf4908d2a74456f41d22cf65338feb16515135c77dca9c675b173b4b",
+    "sign": 1
+  },
+  "S11_CRLLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 552,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "41411210e233c36d25391818a2acfe50b1d4bd897f0bce1c3219c6c93fa80a34",
+    "sign": 1
+  },
+  "S11_CRLLLLLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 168,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "fc5c11e0a2ca36474f42143d39e4eff7a169255236d6d9c146a4fcda6cd31aeb",
+    "sign": 1
+  },
+  "S11_CRLLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 182,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "01ed766c48a8283f23dac73054f4e221f0354e7edb44ed2e94c3d81e721f0b2d",
+    "sign": 1
+  },
+  "S11_CRLLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 103,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "157c83c0e2451afee72664dbbf3e7c56d9f0a8c824d40e473b4e760480ea630b",
+    "sign": 1
+  },
+  "S11_CRLLLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 580,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "296d923929056897d2711188583df87572b130feef9ff720c821fca17ea7b886",
+    "sign": 1
+  },
+  "S11_CRLLLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 164,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "fc80b3e54f93cac92fd86499a3323396a779fb3ee4ba3dad07965d716bcc8987",
+    "sign": 1
+  },
+  "S11_CRLLLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 158,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "92a1d0551c5194da212bc986bf08034d2d2aaebf9107c90a1b8d654fa3da894b",
+    "sign": 1
+  },
+  "S11_CRLLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 660,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "fb02a56fe9ded155293f9a3685a26b848401a7751a73e44c74524167effa92fe",
+    "sign": 1
+  },
+  "S11_CRLLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 164,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f1c36f629be63b3295b972c2725142661b164f8cfd07e6a17eb2241eb692cefa",
+    "sign": 1
+  },
+  "S11_CRLLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4570be052083a9ce97d681e1962361f23cb346989236f74f7ed86b52188c16dc",
+    "sign": 1
+  },
+  "S11_CRLLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 360,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c1502ab01f3ec6d026e9d1cf11f7ef1e42e387cef272e34ca253fe401e0a2e0b",
+    "sign": 1
+  },
+  "S11_CRLLLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 109,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "db794130fa2e7a8b8a54251e089765c98973a5af712f4521a446d9b2c26225be",
+    "sign": 1
+  },
+  "S11_CRLLLLRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 572,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "efa82e40fb8d159b586f7ac6183a3ae47a1a6263eeec658ad81233110f60b7dc",
+    "sign": 1
+  },
+  "S11_CRLLLLRLLL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 168,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7b25f4086d2326feab45ac1cc01ce43a8dc5711ad7ac1caf5a23bd0b2b464260",
+    "sign": 1
+  },
+  "S11_CRLLLLRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 170,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1489c15e7e39690abf8c86ddb02b9adee3a34e8834fd6303cc55478d7208f92a",
+    "sign": 1
+  },
+  "S11_CRLLLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 1,
+    "crossings": 580,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "bec7b96616dae05c0f5fafcaf11ed277f357388cec1e63a06669677a92f34316",
+    "sign": 1
+  },
+  "S11_CRLLLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 166,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "650dcd1e0a469792803693f3e520c5f692830058abea138e482d73a371dc3d1f",
+    "sign": 1
+  },
+  "S11_CRLLLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 204,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6ccad6d69b10e53c56d2f4efcc138ce4a386bd8ae1b83376d9a37be666270aad",
+    "sign": 1
+  },
+  "S11_CRLLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 119,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5d7c63d8be05387b3a69c68a1be70e810add1da4eac49bcc7e665fa508b6cfc0",
+    "sign": 1
+  },
+  "S11_CRLLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 608,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c88edbfa190b7e95ca23abb81c8db8c1156bc21605a2f5b84279dc8da32652a4",
+    "sign": 1
+  },
+  "S11_CRLLLLRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 172,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "c4ed3451f83fd4d1a074a790a539234578af4e28f5a4a9ba81e3bb4ad450398f",
+    "sign": 1
+  },
+  "S11_CRLLLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 178,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "562c490ca5162787f004ac2d7b37d4c0810c40f9463e128be0d328c0b5d5a963",
+    "sign": 1
+  },
+  "S11_CRLLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 804,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6aa2def69ed9ef146263b2727010245a961634d784f24f3b9c9dba2e3df30a87",
+    "sign": 1
+  },
+  "S11_CRLLLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 160,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "1bb0efc36a33af9e4827b5b1c0c0b19686969fcbcd4d37d804528657fa277927",
+    "sign": 1
+  },
+  "S11_CRLLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 254,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c9e71bb33c8c3909803bb93269953be6dd4679e8ba802344369f7907e5e36deb",
+    "sign": 1
+  },
+  "S11_CRLLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 54,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d3e547810455130c94baaf6ea0f80e06dafed9c31514e7b3818fc113047fcffa",
+    "sign": 1
+  },
+  "S11_CRLLLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 368,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "1d078385404ff832a8be0cc0901d096960a7f6b1a39c5b367ed35f75a0a65089",
+    "sign": 1
+  },
+  "S11_CRLLLRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 109,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "8b9d2ace38092227ea849843a59e4d4d24435611b91d7223103dfd1a9efeb859",
+    "sign": 1
+  },
+  "S11_CRLLLRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 616,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "0a274feb57e55f7bc14b2e2e4d5e619e1705b72feadb904519422fa92e186c8a",
+    "sign": 1
+  },
+  "S11_CRLLLRLLRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 184,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "d0626a6699921d15e676f7f0dde21ab875c250da631c3d389749dba20b46d9c8",
+    "sign": 1
+  },
+  "S11_CRLLLRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 190,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "75b1e1d6a97ac51c7f0d27cf90d9e516e491ff867cb002b2c5aa15232a615ed2",
+    "sign": 1
+  },
+  "S11_CRLLLRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 101,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "192cb70173938526d77f405461a8d8e4a96ede86abd1282649b445ca74b55529",
+    "sign": 1
+  },
+  "S11_CRLLLRLRL": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 588,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "c490152869e6e3f86c40c7f5a7cca8e0aeb4238e0eeb261f543958650df256c3",
+    "sign": 1
+  },
+  "S11_CRLLLRLRLL": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 170,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "39b46aeb2d100765a0a7ba2e1b5dbdbd6f4a83c0a6c4d535fa78c63f0697df43",
+    "sign": 1
+  },
+  "S11_CRLLLRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 158,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "af7cc37231fa3c61535ec4c9eec050c53357744a90a2f7dbcd07965ed1db9f4f",
+    "sign": 1
+  },
+  "S11_CRLLLRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 732,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "fd59420995716325e95a96275439664e98f7850f30d24375e254fdfb9ff04429",
+    "sign": 1
+  },
+  "S11_CRLLLRLRRL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 180,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "5ac429aa03716e249fbe97342001d95ee5dcf48ded89780de73130e0a325ab7b",
+    "sign": 1
+  },
+  "S11_CRLLLRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 242,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "4380a4aead3da91270a4ac51d12208940c321f089d05f2760efc053a0a60a2d3",
+    "sign": 1
+  },
+  "S11_CRLLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 468,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c2fb4647d452b3e6cab88b8e0dd3288d280f642c6eb01eae34a8ab637edbb7bd",
+    "sign": 1
+  },
+  "S11_CRLLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 101,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cb63363337feac45ff0812f1ef2f82b081bdd9a50cba849878a7d782ef49309f",
+    "sign": 1
+  },
+  "S11_CRLLLRRLL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 572,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "ad40a5ce6b5f020f15a95added73e3d4532182feae42f9ffb1745cb8e583399b",
+    "sign": 1
+  },
+  "S11_CRLLLRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 168,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0c7728aebebaa6b85f3cbaf7c72bdfb9c18cc0cba66663673136356e31c30273",
+    "sign": 1
+  },
+  "S11_CRLLLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 668,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "bcb7f0b0f95c02dec2a7dd79be3da2dac70f51567fa92fbc8398bd5c838833fb",
+    "sign": 1
+  },
+  "S11_CRLLLRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 188,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "417f9d7c218b7d4c6396d424f8b48f7e39ddd99efe70bffe3c4f10cbf6bacf52",
+    "sign": 1
+  },
+  "S11_CRLLLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 210,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "600a9347d1bd0afe0bbf13867cfb37c0fb0050710cf831f4bb4778b6b4865c09",
+    "sign": 1
+  },
+  "S11_CRLLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 155,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ddcef97812f5d4ec243c199a45d292d230e02b40d87687fd155758ffc2beef42",
+    "sign": 1
+  },
+  "S11_CRLLLRRRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 644,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "97419443b515aaed8966688213a83bebbd59c95af04edbf86aad51429ee9f8dd",
+    "sign": 1
+  },
+  "S11_CRLLLRRRLL": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 170,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "bd105feb6e2ce78518264dc79625027b5cd1667d6cc384578d9760f3b3fb2e8d",
+    "sign": 1
+  },
+  "S11_CRLLLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 246,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "d73a42233e5254d2148d1548e8e4c0ad05f4f0c0a8059445a43e469f0ce83a9c",
+    "sign": 1
+  },
+  "S11_CRLLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 960,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "49d28e2e34768f42097eefcd35ad473e421b3ea45d0b6b66666bebe15c7dbb60",
+    "sign": 1
+  },
+  "S11_CRLLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 196,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "41d8274808048b4c17c55ae2e728797906c7ba4a98706ab1451576601999bfae",
+    "sign": 1
+  },
+  "S11_CRLLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 300,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "319cd6bfe4d744b53d90a1375f79782f119b16efec272f94c4641fd086294976",
+    "sign": 1
+  },
+  "S11_CRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 188,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "100107bfa5736bbf4d7e8dd8a738295edb818ecc046b3ab366ea5a09f2ab2add",
+    "sign": 1
+  },
+  "S11_CRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 64,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3d1347746050b845acf8e0682f8c0caee411a93a9d30e0675be1cd6294fb9afb",
+    "sign": 1
+  },
+  "S11_CRLLRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 372,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "5ff31788e05683dea9b5ef3fc4a73d616f74453e657aaa88257996f62f392166",
+    "sign": 1
+  },
+  "S11_CRLLRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 111,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9147543d9ff0bc97bb73fb4d1aa67e69bbf6ed343f3d6c8c974f5ddaf1b4d12f",
+    "sign": 1
+  },
+  "S11_CRLLRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 3,
+    "crossings": 616,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "15d8b85407b3e672cb95977e58de490f5d8aa6d49d75d45a41d89ca82a345336",
+    "sign": 1
+  },
+  "S11_CRLLRLRLRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 178,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "b0b3a87cc5b73e47b8daaa4d6021fec096fc52e125db872eb2b6b5f7cc6dd5d7",
+    "sign": 1
+  },
+  "S11_CRLLRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "4d04c95eb9f6cd519af5fafc87b7cdad318c640c045a915d13e33d1426ce5f71",
+    "sign": 1
+  },
+  "S11_CRLLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 143,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3b35676669b6c45f64cfb0bffee07e6208dbad21ab49dc5e84972c66a9270c60",
+    "sign": 1
+  },
+  "S11_CRLLRLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 668,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "691e6209de985e2611ef2e825547ddd9fb95d13cef8998a12a55e9b395c4318b",
+    "sign": 1
+  },
+  "S11_CRLLRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 200,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "a9652c6b367c092d4451a3b51f5d58946b5d0f391efb04ff3d17518308908b97",
+    "sign": 1
+  },
+  "S11_CRLLRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 952,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "efc910b908f787f50f33c3d80bd1324dc2b47ca2ae6da3f3a8f1db389e639834",
+    "sign": 1
+  },
+  "S11_CRLLRLRRRL": {
+    "knot": "T(2,3)",
+    "projection": 3,
+    "crossings": 178,
+    "reduced_crossings": 3,
+    "signature": "dabcabcv-",
+    "sha256": "32f65c05835f5ecaef383983f198c12744cd94440d5c400cc6e4470f597d4bef",
+    "sign": 1
+  },
+  "S11_CRLLRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 302,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "646335d6d5a9e5876fb18632a56075dccb4c80655aa3274893cd22e53d30a050",
+    "sign": 1
+  },
+  "S11_CRLLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 74,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a210c237f6f31987f0101d05d4c730d8b6e9d61389e63cdc292590b93e758d5d",
+    "sign": 1
+  },
+  "S11_CRLLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 392,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "747adbb25089bd7878345e260e264ec60f8c7f51a42763cb933a6dcf5d13d6a1",
+    "sign": 1
+  },
+  "S11_CRLLRRLLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 628,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "da62c6d85b0bb481c62fcf402b610b23d052bffee6ad242d0df8f8e21945319c",
+    "sign": 1
+  },
+  "S11_CRLLRRLLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 196,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5b8113911ca5d146fe033ee10fe6ad2b156f4b912214fcb1ab54e8d68077c3c1",
+    "sign": 1
+  },
+  "S11_CRLLRRLLRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 202,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "1c32364fbde8d1f750d1ea5daee37ac5beb2da07da811c22188c505ca747a5d8",
+    "sign": 1
+  },
+  "S11_CRLLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 119,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "bd279d7a9bf9202c1415fee2c0d338ce3bd6b3ef0b0c8e206a0123cacf8cae32",
+    "sign": 1
+  },
+  "S11_CRLLRRLRL": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 676,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "e890b139b297fb2665420aee60a9da57716c2c8cdd17bf6ddd5670ef3f52cff1",
+    "sign": 1
+  },
+  "S11_CRLLRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 186,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "61a587e88a144974983f6e97ca047c9dcdaf88f04fbf23c2da2b1faea051588a",
+    "sign": 1
+  },
+  "S11_CRLLRRLRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 764,
+    "reduced_crossings": 6,
+    "signature": "gabcabcdefdefvv-a",
+    "cut": 1,
+    "sha256": "be673086d4cabb0c41380c65a4cd336a30c9594e2cfff1b30518dcfead30701d",
+    "sign": 1
+  },
+  "S11_CRLLRRLRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 202,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "676aa699dbd8dd980d7fe93310d67b0e5955226531709fde0e5e27f1bf8dcf70",
+    "sign": 1
+  },
+  "S11_CRLLRRLRRR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 278,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "aa8c92d7335593679569413a8546e4065a7ccc7576188b72038ef95056ecc033",
+    "sign": 1
+  },
+  "S11_CRLLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 552,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3f5d6cfb2e4186748de120463a12c9504132abdc83152a04cb7a81261b312c49",
+    "sign": 1
+  },
+  "S11_CRLLRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 107,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "fc1046afd75e9dc3873262cc3da8f5bce757c6dc11aae67e79edfe3e442bf9b1",
+    "sign": 1
+  },
+  "S11_CRLLRRRLLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 192,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a6c003fc89e42c770a28aaa188b561f76f5238cc5600ed01f4d1fa6ba347d03c",
+    "sign": 1
+  },
+  "S11_CRLLRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 880,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "5ab05c7c298e4605f6bea28749452dab6c85c4de3ee2090b7df21688397b9ea3",
+    "sign": 1
+  },
+  "S11_CRLLRRRLRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 246,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "31a830fdcc4ab125c71a5ed03e7d5833bcf50e656fc21208cbfff173bf1b8a40",
+    "sign": 1
+  },
+  "S11_CRLLRRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 226,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "d2001390b16dabcb568fe91b470862c566926019ec95d8ff53c50ed371ef6b67",
+    "sign": 1
+  },
+  "S11_CRLLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 191,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "12c6c05000970656d74a4e08764677af420cd7eb056f54c1088c4c1641c56d02",
+    "sign": 1
+  },
+  "S11_CRLLRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 796,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "6c067250fd9cf782238628d81abd0de5ed66d86794d59b90281ffef1331a7f23",
+    "sign": 1
+  },
+  "S11_CRLLRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 292,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "ac11934bd7a0180367dba7c99ea5dc3cfc39b74b057be157e6b2a2e935f742ca",
+    "sign": 1
+  },
+  "S11_CRLLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1144,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "379ca9a5d1548b5156d11e1c1b7c27edfaf021f5c56815408672836e160692f9",
+    "sign": 1
+  },
+  "S11_CRLLRRRRRL": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 238,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9c5fbb79bb6533199af12b3aaf09edf4a0c50ae142f2bc07b297cb20f1bf5853",
+    "sign": 1
+  },
+  "S11_CRLLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 362,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c77b19229d5e55809cde7478161e1f00683aa2b7e3c13223cb4888086494a6d1",
+    "sign": 1
+  },
+  "S11_CRLR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 75,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "467ede9ea8bc35e98b9637270829bf7d8dadd01e4e466037910aefdbea06c775",
+    "sign": 1
+  },
+  "S11_CRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "0106e071fd8c0da354747746b3492507f574f0385252edec656299a2da07117b",
+    "sign": 1
+  },
+  "S11_CRLRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 528,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "68bdfdee632c226048bacfe646672a48715d3a324fb8dddacc67f76bf8e3f179",
+    "sign": 1
+  },
+  "S11_CRLRRLRLR": {
+    "knot": "T(2,-5) # T(2,5)",
+    "projection": 1,
+    "crossings": 772,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbcdefghijaghijRkvbbG-d",
+    "cut": 0,
+    "sha256": "049a9cfe1fafb37049d4646acedc465d97cdeedacf078b05e9283893e4360a48",
+    "sign": 1
+  },
+  "S11_CRLRRLRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 270,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "8db2e1b408435f5c4f673ba0ac7523c8225ffe1f18a272f33a7f0b039e0c9845",
+    "sign": 1
+  },
+  "S11_CRLRRLRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 149,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "f5e0a046237ebb7c0cd073ecb0fe449f336e1c9a00a9f2253c20276eb0a0eeb5",
+    "sign": 1
+  },
+  "S11_CRLRRLRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 224,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "29bf5696cbbad5029ac37a56416d868925397f8f705693945cbc86f15ffab371",
+    "sign": 1
+  },
+  "S11_CRLRRLRRR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1132,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "82cd3f2025b46080cae822aa84386d4b7ab890a346d5278a74f071d1f55eed98",
+    "sign": 1
+  },
+  "S11_CRLRRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 330,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "a37a09b86d6aef296f7a81df7ad4827560b1716bc2737ac0abf16488eb3e7791",
+    "sign": 1
+  },
+  "S11_CRLRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 178,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "b3f511eb4ba20fa71c156c78ffcf669e4ec113111382729389360f6a37c69989",
+    "sign": 1
+  },
+  "S11_CRLRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 399,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "8edac4fc19166c083ebbcb4ab70967a884461bbf99a95633a69d33f186187410",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLR": {
+    "knot": "T(2,-5)",
+    "projection": 3,
+    "crossings": 622,
+    "reduced_crossings": 5,
+    "signature": "fabcdeabcdevfaa",
+    "sha256": "d197b636e4b6b4360e17544aedfe5e2b566867a4c53da4538bebf3d5f3a4d109",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLRLR": {
+    "knot": "T(3,-5)",
+    "projection": 3,
+    "crossings": 1021,
+    "reduced_crossings": 10,
+    "signature": "kabcdefbghefijagcdhijRmnbaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2,
+      -1,
+      -2,
+      -1
+    ],
+    "conjugator": [
+      1
+    ],
+    "sha256": "c62e9f69c91304caf2b20fe4b57ab3dd57b87cd734cbc3581239b55cd3652f86",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLRLRLR": {
+    "knot": "T(3,-7)",
+    "projection": 3,
+    "crossings": 1408,
+    "reduced_crossings": 14,
+    "signature": "oabcdefghiajklefmnibjkcdlmghnRsZmdaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1
+    ],
+    "conjugator": [],
+    "sha256": "a4eab18cef6a8db04fade7511c67d533836274f3605bd2fa0eba3afe5d7a17d0",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLRLRLRLR": {
+    "knot": "T(4,-7)",
+    "projection": 3,
+    "crossings": 1933,
+    "reduced_crossings": 21,
+    "signature": "vabcdefghijkalmfgnojpqcrsdetlunhqbrstmuoipkxrhNXPmaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -3,
+      -2,
+      -1,
+      -3,
+      -1,
+      -2,
+      -1,
+      -3,
+      -2,
+      -3,
+      -2,
+      -3,
+      -3
+    ],
+    "conjugator": [
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "sha256": "aa7fe6f2998f405bfc270ca658aa42f9fb3303a269257791e4aec2ee38fed191",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLRLRLRLRLR": {
+    "knot": "T(4,-9)",
+    "projection": 3,
+    "crossings": 2506,
+    "reduced_crossings": 27,
+    "signature": "BabcdefghijkclmnodepqrshituvwxaynopfgstuvzAblmyqrwzjkAxxvACsBQshaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -3,
+      -1,
+      -3,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2,
+      -3,
+      -2,
+      -1
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -3,
+      -2,
+      -2,
+      -1,
+      -2,
+      -1,
+      -3,
+      -2,
+      -3
+    ],
+    "sha256": "39b6793da3149bf3b2bd0943a37dd32827b9495bd71e94c22cf21184db225029",
+    "sign": 1
+  },
+  "S11_CRLRRRLRLRLRLRLRLRLR": {
+    "knot": "T(5,-9)",
+    "projection": 1,
+    "crossings": 2349,
+    "reduced_crossings": 36,
+    "signature": "KabcdefghijkldmnopqfrlstuvcwxyzApBCqghDEtuFGaznHIoADijEFJbwxymHIBCerksvJGp6OJjNmDmR1eaaaaaaaaaaaa",
+    "braid": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -4,
+      -3,
+      -4,
+      -4,
+      -3,
+      -2,
+      -1,
+      -3,
+      -3,
+      -3,
+      -2,
+      -4,
+      -3,
+      -2,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2,
+      -2,
+      -1,
+      -3,
+      -2,
+      -3,
+      -3,
+      -4,
+      -3,
+      -3,
+      -4
+    ],
+    "conjugator": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -3,
+      -3,
+      -2,
+      -4,
+      -3,
+      -4,
+      -4,
+      -3,
+      -2,
+      -1,
+      -3,
+      -3,
+      -3,
+      -2,
+      -4,
+      -3,
+      -4
+    ],
+    "sha256": "3e0935c029797b400c39657a1bab66ccdef8084ff139dbe9578f6d829464a708",
+    "sign": 1
+  },
+  "S11_CRLRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 852,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "77ac642d171a4195700f296d241edd5a40f5a4654c6b850654b9e2143d45fd22",
+    "sign": 1
+  },
+  "S11_CRLRRRRLR": {
+    "knot": "T(2,-3) # T(2,3)",
+    "projection": 3,
+    "crossings": 1344,
+    "reduced_crossings": 6,
+    "signature": "gabcdbcdefaefRub+",
+    "cut": 0,
+    "sha256": "47a1bc8f55f932b5657e64d483e832231ba2c05b87d40d7a0f6798a9170cdf11",
+    "sign": 1
+  },
+  "S11_CRLRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 321,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "5db1407947800dcc38efa16246ba42f3fa109f9c2ab48b6e0cf252a8d00b3bf7",
+    "sign": 1
+  },
+  "S11_CRLRRRRRLR": {
+    "knot": "T(2,-3)",
+    "projection": 3,
+    "crossings": 566,
+    "reduced_crossings": 3,
+    "signature": "dabcabcva",
+    "sha256": "0b608354cfb9a6c91dd6ef5098b1b743d6f56270f5e8307e43f54d55ffdb7f69",
+    "sign": 1
+  },
+  "S11_CRLRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1600,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "cccca9d76952b3375644c42e63f188320a88ee76cc3786100ffba20fdd4a5ab1",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 518,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c61082631ab0551cc7e68be8ef2f1cc9c28d7a589ca03cd5114f1ab1150c3640",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 2600,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "ba1f897acbc85138b9125fffab6e2623122c4edaf95fb9267d2fab6dc86c9a03",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 785,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "c5a99c7b862d65c5dfa25c634e6a7cfd174b9fb29bc8c835ba291c133d31b514",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 3848,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "3f60cecd0a57c79543eeb06729372aa7f835ece83465ca061ebdc4b2c272f0fd",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1118,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "dfe09507b0e28a43323cecce274f99b213ef39fd46259ab4210e6d673f22679c",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 5332,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "334e196ac69bd3d7f19cb40a65649f0e0563648a4eba6c9f115be72efd48721d",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1215,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "9e48e76bb10b0329685e09b59b2d8069aab126cd3fef14ffea790ca67a35f64c",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 5892,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "2f0bc087efb0c73106298b808b50aa2d869d63103ce24a075fe64851227c5ccc",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 1962,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "7b98dcd196085026fac25490841dec8568c0dbc3a660532d816d983039d4280e",
+    "sign": 1
+  },
+  "S11_CRLRRRRRRRRRRRRRRRR": {
+    "knot": "unknot",
+    "projection": 3,
+    "crossings": 9072,
+    "reduced_crossings": 0,
+    "signature": "a",
+    "sha256": "10738e0cbde35b6995513a8d9794e9628a1758c807eda5ada0428f81e46fd3be",
+    "sign": 1
+  }
+}

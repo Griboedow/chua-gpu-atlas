@@ -1,6 +1,6 @@
 # Jones polynomials for every shared word and symmetry class
 
-[432 polynomials](jones.json) · [Nine peak knot types](#nine-peak-knot-types) · [Verification code](../../research/chua_extended_knots/punctures.py) · [Earlier word and knot comparison](../chua-separation/README.md) · [Replay](#replay)
+[432 polynomials](jones.json) · [423 card and critical-word knot types](#all-423-card-and-critical-word-knots) · [Nine peak knot types](#nine-peak-knot-types) · [Verification code](../../research/chua_extended_knots/punctures.py) · [Earlier word and knot comparison](../chua-separation/README.md) · [Replay](#replay)
 
 The 538 [design records](../chua-design/index.json) and their centrally inverted partners represent **at least 304 connected components** of primitive strict sinks up to phase, or **204 up to phase and inversion**. These bounds use just the cyclic linking word, inversion symmetry and Jones polynomial in the [lossless four-parameter atlas box](../chua-separation/README.md#what-is-being-compared). Equal invariant values leave connectivity undecided. The result counts components represented by these witnesses, with no upper bound on the number of components in the full box.
 
@@ -39,6 +39,23 @@ As an independent sign check, compute every crossing of $x=3\sigma/2$ on the sel
 
 The [integer projection](../../research/chua_word_prediction/polygon.py) uses the view number in `projection`. For `sign` equal to $-1$ the computation mirrors the diagram. Regina checks a single classical component, simplifies the diagram and computes the Jones polynomial. Each nonzero term is an exponent and integer coefficient pair in ascending exponent order. Agreement of polynomials alone does not establish isotopy.
 
+## All 423 card and critical-word knots
+
+The [diagram certificates](diagrams.json) confirm **all 423 published names**. The [verifier](../../research/chua_extended_knots/diagrams.py) checks each polygon digest and sign, projects the polygon using integer arithmetic, and simplifies the resulting diagram by Reidemeister moves in Regina. It compares full diagram signatures with reflection and orientation reversal disabled. These signatures encode complete diagrams and can be decoded to repeat the name check separately.
+
+| Records | Type | Verification after simplification |
+|---:|---|---|
+| 255 | Unknot | Crossing-free circle |
+| 79 | $T(2,q)$ | Same diagram signature as the signed standard torus knot |
+| 72 | $T(2,-q)\mathbin{\#}T(2,q)$ for $q=3,5$ | Same signature as a connected sum of standard diagrams |
+| 17 | $T(p,q)$ for $p=3,4,5$ | Explicit braid conjugacy to the signed standard braid |
+
+For connected sums, the verifier cuts the two standard diagrams between crossings and joins their oriented traversals. It concatenates their Gauss codes, renumbering crossings in the second diagram and keeping all crossing signs. The field `cut` gives the cyclic offset of the second code.
+
+For the 17 higher-index torus knots, let $B$ be the recorded `braid`, $X$ the `conjugator` and $D=(\sigma_{p-1}^{-1}\cdots\sigma_1^{-1})^{|q|}$, since these cases all have $q<0$. The closure of $B$ must reproduce the reduced diagram signature, and the closure of $D$ must reproduce the standard reference. The verifier then compares the reduced images of **every** free generator for $BX$ and $XD$ using [Artin's faithful braid action](../../research/chua_word_prediction/torus.py). Equality proves $BX=XD$, so the closed braids are isotopic. The search for $X$ plays no role in checking this equality.
+
+These are signed knot types. The orientation of the traversal is also harmless for these families. Complex conjugation in both coordinates on the unit sphere in $\mathbb C^2$ preserves ambient orientation and reverses the parametrization of a standard torus knot. Connected sums of invertible knots are invertible too.
+
 ## Nine peak knot types
 
 The [diagram certificates](peaks.json) identify all nine peak-search knots in this comparison. K13 and K15 have different peak counts but the same knot. K30 illustrates how little the number of crossings in one projection says about the final type. All 449 crossings disappear during simplification.
@@ -60,6 +77,7 @@ python -m pip install -r research/chua_word_prediction/requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_extended_knots/test_punctures.py
 python research/chua_extended_knots/punctures.py --summary
+python research/chua_extended_knots/diagrams.py --diagrams-only | diff -u results/chua-extended-knots/diagrams.json -
 python research/chua_extended_knots/peak_knots.py | diff -u results/chua-extended-knots/peaks.json -
 ```
 
@@ -72,3 +90,12 @@ python research/chua_extended_knots/punctures.py --roots /tmp/chua-roots.json --
 ```
 
 Append `--id A04 E05_CRLL K11` for a short run. Append `--full` to repeat the marker inclusion and isotopy checks as well. Omit `--cache` to avoid exporting vertices. When supplied, the directory receives `ID.json` with the signed choice still to be applied and `ID.meta` with the sign, mesh, number of checks and digest. The comparison with earlier linking words relies on the [separate word replay](../chua-separation/README.md#replay).
+
+The fast `--diagrams-only` check assumes the archived reductions. To repeat all 423 projections and reductions from a complete polygon export, run
+
+```sh
+python research/chua_extended_knots/diagrams.py --cache /tmp/marker_xyz --jobs 4 > /tmp/chua-diagrams.json
+diff -u results/chua-extended-knots/diagrams.json /tmp/chua-diagrams.json
+```
+
+Replace `--cache /tmp/marker_xyz` with `--roots /tmp/chua-roots.json` to repeat the interval and isotopy proofs in the same run. Append `--discover` to search for projections and conjugators afresh.

@@ -10,6 +10,7 @@ Start with [the equations](chua-faq.md#circuit-parameters) or [a four-peak orbit
 
 | Start with | Use |
 |---|---|
+| A knot diagram | [All types](../results/chua-peak-knots/README.md) · [Predict the child from the parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
 | Two orbit records | [Compare layers](../results/chua-global/README.md) · [Global classification](../results/chua-global/CLASSIFICATION.md) · [Asymmetric partners](../results/chua-partner/README.md) · [Symmetric sheets](../results/chua-symmetric/README.md) · [Proof of infinity](../results/chua-infinite-components/README.md) |
 | A value of β | [Which cycles attract?](../results/chua-global/SCAN.md) · [Four cycles together](../results/chua-quartet/README.md) · [Period doubling](../results/chua-doubled/README.md) |
 | One family on a parameter scan | [Window widths and overlaps](../results/chua-global-width/README.md) · [Finite width formula](../results/chua-finite-width/README.md) · [Asymptotic prediction](../results/chua-infinite-components/SCALING.md) |

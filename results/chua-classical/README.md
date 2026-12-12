@@ -10,6 +10,10 @@ For `S08_CRLLLLLLLL` at $(\alpha,h_0,h_1)=(9,-9/7,18/7)$ the computed window sta
 
 Each row of [windows.json](windows.json) gives interval enclosures of the endpoints and width. The width is computed **before** rounding the endpoints for display. The signs in `lower_sign` and `upper_sign` are transverse multipliers of the return defined by `closure`. For direct closure $+1$ they apply to the full period. For closure $-1$ they apply to a half period followed by inversion, so the corresponding full-period multipliers are their squares. The lower sign alone does not establish a stable doubled branch.
 
+## When must β change?
+
+[Compare the two scans](../chua-global/SCAN.md#how-much-must-i-retune). The second control setting moves every one of these 251 windows and the other 129 completely past its original interval. Any pair of viable β values for the same layer at the two settings must differ by more than 0.03913. See the [complete calculation](corner.json).
+
 ## How to change the controls
 
 The certified ranges are $9\le\alpha\le9.015$, $-1.30\le h_0\le-1.27$ and $2.57\le h_1\le2.58$. Use the [replay](#replay) to generate the matched binary chart files. For instance, compare one asymmetric and one symmetric record at a corner.

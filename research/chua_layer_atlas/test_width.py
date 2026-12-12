@@ -4,6 +4,7 @@ import unittest
 from decimal import Decimal as D
 from decimal import localcontext
 
+from corner import check as check_corner
 from design import INDEX, RESULTS, build, invert, read, search, tolerance
 from predict_layer import CLASSICAL, predict, records
 from scan import census, lookup, supplement
@@ -109,6 +110,10 @@ class TestWidth(unittest.TestCase):
         for key, row in rows.items():
             r = predict(row)
             self.assertEqual(r["id"], key)
+            self.assertTrue(r["regina_signature"])
+            self.assertGreater(int(r["alexander_2_odd"]), 0)
+            if r["symmetric"]:
+                self.assertEqual(int(r["jones_3"]), 0)
             self.assertEqual(r["width"], row["window"])
             self.assertEqual(r["short_beta"], row["short_beta"])
             self.assertEqual(r["center_radius"], row["center_radius"])
@@ -119,6 +124,34 @@ class TestWidth(unittest.TestCase):
             ValueError, "classical scan", predict, rows["E09"], changed
         )
         self.assertRaisesRegex(ValueError, "cache", predict, rows["E12"], changed)
+
+    def test_controls_and_diagrams(self):
+        rows = records()
+        new = read("chua-peak-knots/diagrams.json")
+        self.assertEqual(len(new), 106)
+        self.assertEqual(len({r["alexander_2_odd"] for r in new.values()}), 106)
+        self.assertEqual(sum(r["topology"] == "nontrivial" for r in rows.values()), 104)
+        self.assertEqual(rows["K75"]["determinant"], 475)
+        self.assertEqual(rows["K8"]["knot"], "T(2,5)")
+        for key in new:
+            self.assertEqual(
+                predict(rows[key])["regina_signature"], new[key]["signature"]
+            )
+        corner = read("chua-classical/corner.json")
+        self.assertEqual(
+            check_corner(rows, [dict(r) for r in corner["windows"]]), corner
+        )
+        with localcontext() as c:
+            c.prec = 400
+            for r in corner["windows"]:
+                l, L = enclosure(r["beta_lower"])
+                h, H = enclosure(r["beta_upper"])
+                w, W = enclosure(r["width"])
+                self.assertTrue(L < D(r["short_beta"]) < h)
+                self.assertTrue(w <= H - l and h - L <= W)
+                self.assertGreater(D(r["gap_lower_bound"]), D("0.03913"))
+                m, gap = D(r["center_beta"]), D(r["center_radius"])
+                self.assertTrue(L < m - gap < m + gap < h)
 
     def test_precision_and_coverage(self):
         rows = build()

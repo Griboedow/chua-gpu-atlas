@@ -12,6 +12,7 @@
 
 | Start with | Use |
 |---|---|
+| A knot diagram | [All types](chua-peak-knots/README.md) · [Predict the child from the parent](chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
 | Two orbit records | [Compare layers](chua-global/README.md) · [Global classification](chua-global/CLASSIFICATION.md) · [Asymmetric partners](chua-partner/README.md) · [Symmetric sheets](chua-symmetric/README.md) · [Proof of infinity](chua-infinite-components/README.md) |
 | A value of β | [Which cycles attract?](chua-global/SCAN.md) · [Four cycles together](chua-quartet/README.md) · [Period doubling](chua-doubled/README.md) |
 | One family on a parameter scan | [Window widths and overlaps](chua-global-width/README.md) · [Finite width formula](chua-finite-width/README.md) · [Asymptotic prediction](chua-infinite-components/SCALING.md) |

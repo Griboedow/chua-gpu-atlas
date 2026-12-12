@@ -6,12 +6,41 @@ import re
 import sys
 from decimal import localcontext
 from fractions import Fraction
+from functools import lru_cache
 from pathlib import Path
 
 from design import RESULTS, read
 from window_index import enclosure, settings
 
 CLASSICAL = (Fraction(9), Fraction(-9, 7), Fraction(18, 7))
+
+
+@lru_cache(maxsize=1)
+def knot_data():
+    """Each class is determined here by two signed and unsigned invariants."""
+    census = read("chua-peak-knots/classes.json")
+    codes = {
+        key: row["signature"]
+        for file in (
+            "chua-extended-knots/diagrams.json",
+            "chua-extended-knots/peaks.json",
+            "chua-peak-knots/diagrams.json",
+        )
+        for key, row in read(file).items()
+    }
+    # The three symmetry-breaking children inherit the unknot.
+    codes.update(dict.fromkeys(census["intermediate"], "a"))
+    result = {}
+    for group in census["classes"]:
+        for key in group["ids"]:
+            result[key] = dict(
+                regina_signature=codes[key],
+                alexander_2_odd=group["alexander_2_odd"],
+                jones_3=group["jones_3"],
+            )
+    if len(codes) != 541 or codes.keys() != result.keys():
+        raise ValueError("incomplete diagram archive")
+    return result
 
 
 def predict(record, values=CLASSICAL, folder=None, decay=False):
@@ -65,9 +94,13 @@ def predict(record, values=CLASSICAL, folder=None, decay=False):
         "neutral",
         "knot",
         "topology",
+        "determinant",
+        "alexander_2_odd",
+        "diagram_sha256",
     ):
         if field in record:
             result[field] = record[field]
+    result.update(knot_data()[record["id"]])
     result["outward_word"] = record["word"]
     result["J"] = len(record["word"])
     return result

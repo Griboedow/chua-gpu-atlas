@@ -14,7 +14,11 @@ Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit 
 
 [Three intermediate branches](results/chua-doubled/README.md) extend the comparison to **541 records and 517 layers**. Every record has both classical stability boundaries, a shortest decimal setting and a certified tolerance. [Test a β with four coexisting cycles](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html?beta=14.31101908580433116096602669590494#scan) or [check the interval proof](results/chua-quartet/README.md).
 
-For [380 layers](results/chua-global/SCAN.md) there is exactly one stability window in β for every admissible setting of the other three controls. The number of peaks and upward returns stays fixed throughout each layer. [Follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence you can [predict width in β](results/chua-finite-width/README.md) with relative error below **0.03%** from signed period 54 onward. At 275 peaks the two predicted widths differ by a factor of about $7\times10^{23}$.
+For [380 layers](results/chua-global/SCAN.md) there is exactly one stability window in β for every admissible setting of the other three controls. The number of peaks and upward returns stays fixed throughout each layer. No single β works across the whole box for any of the 380. [Compare two scans and compute the common width](results/chua-global/SCAN.md#how-much-must-i-retune). [Follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence you can [predict width in β](results/chua-finite-width/README.md) with relative error below **0.03%** from signed period 54 onward. At 275 peaks the two predicted widths differ by a factor of about $7\times10^{23}$.
+
+## Which knots occur?
+
+The [541 records represent 118 knot types](results/chua-peak-knots/README.md), or 116 when mirror images are identified. Adding every centrally inverted partner gives **195 distinct types**. Two numbers distinguish all 195 in this atlas, the odd part of $|\Delta(2)|$ and the cubic coefficient of $V(e^h)$. Try [K9](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-peak-knots/README.html?k=K9#peak-knots). Its determinant is 1, just like a circle. A second evaluation of its Alexander polynomial proves that it is knotted.
 
 ### What knot will the next layer have?
 

@@ -69,7 +69,7 @@ The [three-point calculation](../chua-width/README.md) predicted widths from the
 
 ## Predict one layer
 
-[One command](../../research/chua_layer_atlas/predict_layer.py) accepts any of the 541 IDs. It gives the outward word, peak and return counts, symmetry, available knot evidence, both stability boundaries, width, limiting signs and decimal settings. The classical query needs only the Python standard library.
+[One command](../../research/chua_layer_atlas/predict_layer.py) accepts any of the 541 IDs. It gives the outward word, peak and return counts, symmetry, [an exact diagram and two knot invariants](../chua-peak-knots/README.md), both stability boundaries, width, limiting signs and decimal settings. The classical query needs only the Python standard library.
 
 ~~~sh
 python research/chua_layer_atlas/predict_layer.py E09 S08_CR K38 K137
@@ -82,6 +82,36 @@ python research/chua_layer_atlas/predict_layer.py E12 S03 S11 E05_CRLL --control
 ~~~
 
 The optional `decay` fields quantify how attraction weakens at each edge. At the displayed corner E12 has width about 0.00016539136. Its classical width is about 0.000157535. Named knots retain the evidence of their source. A strict primitive continuation is an isotopy, so changing controls within a layer preserves knot type. The program fails explicitly if the requested calculation lacks a certificate or the interval tests cannot resolve it.
+
+## How much must I retune?
+
+For **all 380 layers with a complete control chart**, the following two settings require different values of β. Even the closest two admissible values for the same layer must be more than **0.03913** apart.
+
+| Setting | α | $h_0$ | $h_1$ | S08 window, rounded |
+|---|---:|---:|---:|---|
+| Classical | 9 | $-9/7$ | $18/7$ | $(14.31727501,14.33065197)$ |
+| Second setting | 9.015 | −1.30 | 2.58 | $(14.36978198,14.38272903)$ |
+
+For every layer subtract the upper enclosure of the first window's right endpoint from the lower enclosure of the second window's left endpoint. The [smallest lower bound](../chua-classical/corner.json) occurs on S08, about 0.03913001275. Each chart gives exactly one interval at each setting. Thus no fixed β keeps any *one of these layers* attracting for every allowed triple. The [380 endpoint calculations](../../research/chua_layer_atlas/corner.py) use the same verified charts as the individual predictions.
+
+### A formula for any control tolerance
+
+Suppose one layer has a single interval $(l(u),r(u))$ for every triple $u=(\alpha,h_0,h_1)$ in a nonempty compact set $C$, with both boundaries continuous. The β width that tolerates **every** triple in $C$ without retuning is
+
+$$
+W_{\rm common}(C)=\max\left(0,\min_{u\in C}r(u)-\max_{u\in C}l(u)\right).
+$$
+
+Both extrema are attained. The common interval is exactly the intersection of the open windows. If the width is positive, center β halfway between the two extremal boundaries. Any symmetric closed error radius below half this width works. If β can be chosen separately for each triple, the worst available width is instead $\min_{u\in C}(r(u)-l(u))$. For the entire admissible box the common width vanishes on all 380 layers, while this second quantity is strictly positive by compactness.
+
+For a smaller control box one can bound the two extrema by covering it with subboxes, enclosing each endpoint over a subbox and also evaluating the endpoints at interior sample points. Refinement converges when the endpoint enclosures shrink uniformly. The regular analytic endpoint charts permit local interval Newton boxes by the implicit function theorem, with a finite cover on compact control sets. Sampling just the corners of a box can prove a common interval empty, as above. It cannot generally certify that one exists.
+
+To regenerate the second setting after preparing the replay files, run
+
+~~~sh
+python research/chua_layer_atlas/corner.py --cache /tmp --jobs 4 > /tmp/corner.json
+cmp /tmp/corner.json results/chua-classical/corner.json
+~~~
 
 ## Replay
 
