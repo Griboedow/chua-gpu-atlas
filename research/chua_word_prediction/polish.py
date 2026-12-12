@@ -11,24 +11,26 @@ def tr(A):
     return sum(A[i, i] for i in range(3))
 
 
-def parts(p, word, i):
+def parts(p, word, i, field_fn=None):
     side = 1 if word[i // 2] > 0 else -1
     outer = i % 2 == 0
-    A = Mat(3, 3, [R(-18 if outer else 9) / 7, 9, 0, 1, -1, 1, 0, -p[-1], 0])
-    eq = Mat(3, 1, [1, 0, -1]) * (R(3) * side / 2 if outer else 0)
+    if field_fn is not None:
+        A, eq = field_fn(p[-1], side if outer else 0)
+    else:
+        A = Mat(3, 3, [R(-18 if outer else 9) / 7, 9, 0, 1, -1, 1, 0, -p[-1], 0])
+        eq = Mat(3, 1, [1, 0, -1]) * (R(3) * side / 2 if outer else 0)
     X = Mat(3, 1, [side, p[3 * i], p[3 * i + 1]])
     return A, eq, X, p[3 * i + 2]
 
 
-def equations(p, word, lam, sign_closure):
+def equations(p, word, lam, sign_closure, *, field_fn=None):
     n = 2 * len(word)
     m = 3 * n + 1
     J, F = Mat(m, m), Mat(m, 1)
     E, Et, Eb = [], [], []
-    pref = [I]
     traces = []
     for i in range(n):
-        A, eq, X, t = parts(p, word, i)
+        A, eq, X, t = parts(p, word, i, field_fn)
         block = Mat(6, 6)
         for j in range(3):
             for k in range(3):
@@ -38,11 +40,10 @@ def equations(p, word, lam, sign_closure):
         E.append(Mat(3, 3, [H[j, k] for j in range(3) for k in range(3)]))
         Eb.append(Mat(3, 3, [H[j, k + 3] for j in range(3) for k in range(3)]))
         Et.append(A * E[-1])
-        pref.append(E[-1] * pref[-1])
         traces.append(tr(A))
         target = (i + 1) % n
         flip = 1 if i + 1 < n else sign_closure
-        Y = parts(p, word, target)[2]
+        Y = parts(p, word, target, field_fn)[2]
         r = eq + E[-1] * (X - eq) - Y * flip
         du, db = Et[-1] * (X - eq), Eb[-1] * (X - eq)
         for j in range(3):
@@ -55,12 +56,28 @@ def equations(p, word, lam, sign_closure):
     # For sign s, s*M has a flow multiplier of 1 and transverse determinant s*D.
     s = sign_closure
     D = sum(p[3 * i + 2] * traces[i] for i in range(n)).exp()
-    F[m - 1, 0] = s * tr(pref[-1]) - 1 - lam - s * D / lam
-    tail = I
-    for i in reversed(range(n)):
-        J[m - 1, 3 * i + 2] = s * (tr(tail * Et[i] * pref[i]) - D * traces[i] / lam)
-        J[m - 1, m - 1] += s * tr(tail * Eb[i] * pref[i])
-        tail = tail * E[i]
+    # A balanced product limits interval wrapping on long itineraries.
+    # Propagate products on either side of every factor down the same tree.
+    products = {}
+
+    def product(i, j):
+        mid = (i + j) // 2
+        value = E[i] if j == i + 1 else product(mid, j) * product(i, mid)
+        products[i, j] = value
+        return value
+
+    F[m - 1, 0] = s * tr(product(0, n)) - 1 - lam - s * D / lam
+
+    def derivatives(i, j, tail, prefix):
+        if j > i + 1:
+            mid = (i + j) // 2
+            derivatives(i, mid, tail * products[mid, j], prefix)
+            derivatives(mid, j, tail, products[i, mid] * prefix)
+            return
+        J[m - 1, 3 * i + 2] = s * (tr(tail * Et[i] * prefix) - D * traces[i] / lam)
+        J[m - 1, m - 1] += s * tr(tail * Eb[i] * prefix)
+
+    derivatives(0, n, I, I)
     return F, J, D
 
 

@@ -23,11 +23,11 @@ def center(chart):
     return Chart({"beta": beta, "q": q})
 
 
-def solve(word, chart):
+def solve(word, chart, *, return_chart=None):
     forecast(word, chart)
     if len(word) < 2:
         raise ValueError("the C word is the base chart itself")
-    m = center(chart)
+    m = center(chart) if return_chart is None else return_chart
     w = predict(m, word)
     X = w[:-1].reshape(-1, 2)
     db = w[-1] * m.scale

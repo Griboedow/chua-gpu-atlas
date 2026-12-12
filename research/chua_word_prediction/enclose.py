@@ -67,7 +67,7 @@ def certify_path(A, c, v, t, r, entry, exit):
     while stack:
         turn = False
         l, h, k = stack.pop()
-        assert k < 32, (l, h)
+        assert k < max(32, ctx.dps), (l, h)
         p = propagate(A, v, l.union(h) * t)
         x = p[0, 0] + c[0, 0]
         dx = (A * p)[0, 0]
@@ -113,20 +113,41 @@ def certify_path(A, c, v, t, r, entry, exit):
                     for _ in range(12):
                         mid = time.mid()
                         vel = (A * propagate(A, v, time))[0, 0]
-                        assert not vel.contains(0)
+                        if vel.contains(0):
+                            break
                         time = time.intersection(mid - propagate(A, v, mid)[0, 0] / vel)
                         if time.rad() < b("1e-22"):
                             break
                     yy = propagate(A, v, time)[1, 0]
-                    assert not yy.contains(0)
-                    zeros.append(abs(yy))
+                    if yy.contains(0):
+                        ok = False
+                    else:
+                        zeros.append(abs(yy))
                 else:
                     assert xl * xh > 0
         if ok:
             accepted += 1
             extrema += int(turn)
         else:
-            m = (l + h) / 2
+            # Keep subdivision endpoints away from turns and section hits.
+            # A zero exactly at a midpoint defeats repeated bisection. The
+            # fraction 1/2 is tried first, then dyadics in the middle half.
+            for level in range(1, ctx.dps.bit_length() + 1):
+                scale = 2**level
+                for j in range(
+                    1 if level <= 2 else scale // 4 + 1, 3 * scale // 4 + 1, 2
+                ):
+                    m = l + (h - l) * j / scale
+                    v_at = propagate(A, v, m * t)
+                    if not (A * v_at)[0, 0].contains(0) and (
+                        r or not v_at[0, 0].contains(0)
+                    ):
+                        break
+                else:
+                    continue
+                break
+            else:
+                raise ArithmeticError("unresolved subdivision point")
             stack.extend([(l, m, k + 1), (m, h, k + 1)])
     return accepted, extrema, zeros
 
@@ -135,7 +156,7 @@ def flight(A, c, q, entry, exit, tm, r, sign, path):
     v = mat([[entry], [q[0]], [q[1]]]) - c
     ref = (A * tm).exp() * v
     g = ref[0, 0] + c[0, 0] - exit
-    delta = 2 * (g / (A * ref)[0, 0]).abs_upper() + b("1e-95")
+    delta = 2 * (g / (A * ref)[0, 0]).abs_upper() + b(10) ** (-ctx.dps + 5)
     T = tm + b(0, delta)
     D = (A * propagate(A, v, T))[0, 0]
     assert not D.contains(0)
@@ -189,14 +210,14 @@ def arcs_and_starts(entry, root):
     return arcs, start
 
 
-def refine(start, arcs, beta):
+def refine(start, arcs, beta, field_fn=field):
     # Newton iterations only locate centers and have no certifying role.
     m = len(arcs)
     f = mat(3 * m, 1)
     J = mat(3 * m, 3 * m)
     x = start
-    fields = {r: field(beta.mid(), r) for r in (-1, 0, 1)}
-    for _ in range(6):
+    fields = {r: field_fn(beta.mid(), r) for r in (-1, 0, 1)}
+    for _ in range(14):
         for i, (entry, exit, r, sign) in enumerate(arcs):
             A, c = fields[r]
             n = 3 * i
@@ -212,28 +233,35 @@ def refine(start, arcs, beta):
                 J[n + j, n] = E[j, 1]
                 J[n + j, n + 1] = E[j, 2]
                 J[n + j, n + 2] = d[j, 0]
-        if norm(f) < b("1e-78"):
+        if norm(f) < b(10) ** (-ctx.dps + 12):
             break
         x = (x - J.mid().solve(f.mid())).mid()
     assert norm(x - start) < b("1e-4"), "large seed change"
     return x
 
 
-def certify(entry, root, qr="1e-40", br="1e-56"):
+def certify(entry, root, qr="1e-40", br="1e-56", *, field_fn=None, witness=None):
+    """Check a beta interval. Optionally collect the enclosed flights.
+
+    A field_fn(beta, region) returns the interval matrix and equilibrium.
+    The returned witness includes section coordinates before seam inversion.
+    """
+    field_fn = field if field_fn is None else field_fn
+    enclosed = []
     beta = b(str(root["beta"]), br)
     rad = b(qr)
     center_beta = b(str(root["beta"]))
     assert beta.contains(center_beta - b(br)) and beta.contains(center_beta + b(br))
-    fields = {r: field(beta, r) for r in (-1, 0, 1)}
+    fields = {r: field_fn(beta, r) for r in (-1, 0, 1)}
     arcs, start = arcs_and_starts(entry, root)
-    x = refine(start, arcs, beta)
+    x = refine(start, arcs, beta, field_fn)
     m = len(arcs)
     dim = 2 * m
     points = [(x[3 * i, 0], x[3 * i + 1, 0]) for i in range(m)]
     base = [(q[0] + b(0, rad), q[1] + b(0, rad)) for q in points]
     J = mat(dim, dim)
     f = mat(dim, 1)
-    M = identity(2)
+    derivatives = []
     T = b(0)
     cells = 0
     speeds = []
@@ -247,9 +275,10 @@ def certify(entry, root, qr="1e-40", br="1e-56"):
         center = flight(A, c, points[i], entry_x, exit_x, tm, r, sign, False)[0]
         _, G, t, s, ct = flight(A, c, base[i], entry_x, exit_x, tm, r, sign, True)
         assert t > 0
+        enclosed.append((A, c, base[i], entry_x, exit_x, t, r, sign))
         log_volume += t * A.trace()
         T += t
-        M = G * M
+        derivatives.append(G)
         cells += ct[0]
         turns.append(ct[1])
         sections.append(ct[2])
@@ -275,6 +304,14 @@ def certify(entry, root, qr="1e-40", br="1e-56"):
     C = J.mid().inv().mid()
     contraction = norm(identity(dim) - C * J)
     ratio = norm(C * f) / rad + contraction
+    while len(derivatives) > 1:
+        derivatives = [
+            derivatives[i + 1] * derivatives[i]
+            if i + 1 < len(derivatives)
+            else derivatives[i]
+            for i in range(0, len(derivatives), 2)
+        ]
+    M = derivatives[0]
     trace = M.trace()
     det = M.det()
     # Liouville's formula for the signed return provides an independent
@@ -284,14 +321,16 @@ def certify(entry, root, qr="1e-40", br="1e-56"):
     liouville = orientation * log_volume.exp()
     det = det.intersection(liouville)
     assert orientation * det > 0
-    assert ratio < 1, ("Krawczyk", ratio, contraction)
+    assert ratio < 1, ("Krawczyk", str(ratio), str(contraction))
     assert 1 - trace + det > 0 and 1 + trace + det > 0 and 1 - det > 0, (
         "Schur",
-        trace,
-        det,
+        str(trace),
+        str(det),
     )
     crossings = [x for group in sections for x in group]
     assert (factor * len(crossings)) % 2 == 0
+    if witness is not None:
+        witness.extend(enclosed)
     return {
         "normalized_y": [[y.str(28) for y in group] for group in sections],
         "upward_returns": factor * len(crossings) // 2,

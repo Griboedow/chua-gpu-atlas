@@ -28,7 +28,7 @@ def pack(row):
     }
 
 
-def verify(row):
+def reconstruct(row):
     ctx.dps = 190
     inv = row["inv"]
     assert inv in (1, -1) and set(row["sides"]) <= {"+", "-"}
@@ -56,6 +56,12 @@ def verify(row):
         starts.append(yz)
         times.append(t)
         yz = [(w[j, 0] + c[j, 0]).mid() for j in (1, 2)]
+    return signs, starts, times
+
+
+def verify(row):
+    signs, starts, times = reconstruct(row)
+    inv = row["inv"]
     proof = certify(
         {"code": signs, "symmetric": inv == -1},
         {"beta": row["beta"], "starts_yz": starts, "times": times},

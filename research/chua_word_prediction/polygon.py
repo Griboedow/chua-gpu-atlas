@@ -72,13 +72,23 @@ def projection(xyz, view):
 
 
 def diagram(row, samples=96, view=0):
-    p = projection(vertices(row, samples), view)
+    return integer_diagram(vertices(row, samples), view)
+
+
+def integer_diagram(xyz, view=0):
+    """Read an integer polygon with implicit closure, preserving handedness."""
+    p = projection(xyz, view)
     n = len(p)
     seg = []
     for i, (x, y, z) in enumerate(p):
         X, Y, Z = p[(i + 1) % n]
         if (x, y) == (X, Y):
             raise ValueError("collapsed projection")
+        a, b, _ = p[i - 1]
+        if (x - a) * (Y - y) == (y - b) * (X - x) and (x - a) * (X - x) + (y - b) * (
+            Y - y
+        ) < 0:
+            raise ValueError("adjacent overlap")
         seg.append((min(x, X), max(x, X), min(y, Y), max(y, Y), i, X - x, Y - y, Z - z))
     seg.sort()
     active = []
