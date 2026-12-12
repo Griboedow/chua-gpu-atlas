@@ -86,6 +86,8 @@ Find the shortest time $T>0$ after which the entire nonconstant state repeats. L
 
 ### Can I choose a knot and ask for the settings?
 
+For $T(p,\pm(2p-1))$ or $T(p,\pm(2p+1))$, $p\ge2$, use the [torus knot calculator](../results/chua-torus/README.md). It gives $10p$ or $10p+5$ voltage maxima respectively. Select the mirror by negating all three initial coordinates. For a [175-peak example](../results/chua-torus-windows/README.md#initial-states), enter every decimal digit and keep the parameter and initial-state tolerances separate.
+
 [Search by knot and tolerance](../results/chua-design/README.md). For example, A04 keeps its 25 peaks and T(2,5) knot when each of four parameters changes by at most 2.18 × 10⁻⁸. This [local guarantee](../results/chua-robust/README.md) leaves the basin of attraction unspecified.
 
 ### What is the smallest possible peak count?
@@ -114,6 +116,8 @@ Count outward crossings of the levels $x=\pm(1-h_0/h_1)$ in the [atlas box](../r
 
 ### Can I enter β and find all the cycles in the sample?
 
+For the [two infinite torus series](../results/chua-torus/README.md), **Check β** uses all available digits. These windows are [pairwise disjoint](../results/chua-torus-windows/README.md#which-window-contains-a-given-parameter). A hit specifies a unique return count and two mirror orbits. A candidate still requires verification.
+
 Use the [exact β lookup](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#scan) with $\alpha=9$, $m_0=-8/7$, $m_1=-5/7$, $\gamma=0$. It distinguishes confirmed matches from uncertain comparisons near endpoints. Try `14.31101908580433116096602669590494`. At least [four stable cycles](../results/chua-quartet/README.md) coexist. The [517 windows](../results/chua-global/SCAN.md) are a finite sample. An empty answer leaves other cycles possible.
 
 ### How precise must my control be?
@@ -129,6 +133,14 @@ It works on a control set with continuous single windows exactly when the larges
 No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency. [Choose a peak count](../results/chua-finite-width/README.md#select-a-peak-count-and-compare-widths) to predict one or two such windows.
 
 ## Knots and links
+
+### Do more complicated knots require finer tuning?
+
+In the [two torus series](../results/chua-torus-width/README.md) the leading term for the number of decimal places needed to round a window center safely is about $0.9474\sqrt g$, where $g$ is the Seifert genus. Each index past 26 already [excludes ordinary double precision](../results/chua-torus-windows/README.md#which-windows-can-a-double-reach) for the control. Other families can have very different widths at the same genus.
+
+### Can one fixed circuit have infinitely many attracting knots?
+
+[Yes](../results/chua-torus-coexistence/README.md). The knots can have pairwise distinct genera and nonzero linking numbers. The proof gives a set of settings of Hausdorff dimension at least $1/2$ on the classical line, without identifying a specific decimal in that set. These are cycles making multiple excursions near a saddle. The [individual launch examples](../results/chua-torus/README.md) use one excursion and different settings for different indices.
 
 ### Do 25 peaks identify a particular knot?
 

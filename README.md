@@ -1,10 +1,16 @@
 # Chua’s circuit atlas
 
-Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit or work backwards from one voltage trace. The same equations predict how a periodic orbit changes as the circuit changes.
+Choose a knot and predict where it attracts in Chua’s circuit. Find the voltage peak count, stability window and initial state, or work backwards from a voltage trace.
 
-[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Compare layers](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) · [Measure width](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#global-width) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
+[Explore the orbits](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [Choose a knot](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html#torus) · [Compare layers](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) · [Measure width](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#global-width) · [Find settings](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-design/README.html#design) · [Analyze voltage](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-signal/README.html#signal) · [Simulate a circuit](https://griboedow.github.io/research/chua-gpu-atlas/docs/chua-simulator.html) · [Questions and answers](docs/chua-faq.md) · [All studies](docs/README.md)
 
 [![A04 in parameter space, its orbit in state space, its 25 voltage peaks and its torus knot](docs/assets/chua-layer-cards/A04.png)](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=A04&shift=100#explore)
+
+## Can I design the knot?
+
+**For every integer $p\ge2$**, the classical circuit has attracting orbits of types $T(p,\pm(2p-1))$ with $10p$ voltage maxima and $T(p,\pm(2p+1))$ with $10p+5$. [Choose the knot](results/chua-torus/README.md) to predict the window in $\beta$. The [width follows from the genus](results/chua-torus-width/README.md) within this family. Try [175 peaks](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html?N=35&mirror=1#torus) or [1,005 peaks](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-torus/README.html?N=201#torus) with verified initial states.
+
+**Can infinitely many different knots attract at one setting?** [Yes](results/chua-torus-coexistence/README.md). Arbitrarily close to a quadratic tangency there are fixed settings with infinitely many pairwise linked attracting knots of distinct genera. They can wind around [one common saddle knot](results/chua-torus-coexistence/SATELLITES.md). This is an existence theorem. The individual launch examples above tune the circuit separately for each pair.
 
 ## How many layers are there?
 
@@ -18,7 +24,7 @@ For [380 layers](results/chua-global/SCAN.md) there is exactly one stability win
 
 ## Which knots occur?
 
-The [541 records represent 118 knot types](results/chua-peak-knots/README.md), or 116 when mirror images are identified. Adding every centrally inverted partner gives **195 distinct types**. Two numbers distinguish all 195 in this atlas, the odd part of $|\Delta(2)|$ and the cubic coefficient of $V(e^h)$. Try [K9](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-peak-knots/README.html?k=K9#peak-knots). Its determinant is 1, just like a circle. A second evaluation of its Alexander polynomial proves that it is knotted.
+In the finite sample, [541 records represent 118 knot types](results/chua-peak-knots/README.md), or 116 when mirror images are identified. Adding every centrally inverted partner gives **195 distinct types**. Two numbers distinguish all 195 in this atlas, the odd part of $|\Delta(2)|$ and the cubic coefficient of $V(e^h)$. Try [K9](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-peak-knots/README.html?k=K9#peak-knots). Its determinant is 1, just like a circle. A second evaluation of its Alexander polynomial proves that it is knotted.
 
 ### What knot will the next layer have?
 

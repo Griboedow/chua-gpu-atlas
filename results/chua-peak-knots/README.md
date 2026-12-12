@@ -14,6 +14,8 @@ The 115 peak-search markers alone represent **108 types**, even after identifyin
 
 Each of those 104 individual types has a complete oriented [diagram](diagrams.json). Its marker ID serves as the class label. Conventional table names, minimal crossing numbers and prime decompositions are outside this calculation. Different knots obstruct continuation of the same regular embedded periodic orbit. A shared knot alone cannot establish that two records belong to one dynamical layer.
 
+[Choose a torus knot of any size](../chua-torus/README.md) · [Infinitely many attracting knot types at one setting](../chua-torus-coexistence/README.md)
+
 ## A quick way to tell them apart
 
 For a knot with Alexander polynomial $\Delta(t)$, write $A$ for the odd part of $|\Delta(2)|$. For example, the unknot has $A=1$. K9 has determinant one, just like the unknot. But its $A=599$ proves that it is knotted.

@@ -15,6 +15,8 @@ A projection to parameter space can hide these distinctions. The theorem counts 
 
 The [finite-index theorem](../chua-finite-width/README.md) realizes the asymmetric pair for every $N\ge27$ and the symmetric branch for every odd $N\ge55$.
 
+[Choose a torus knot of any size](../chua-torus/README.md) · [Infinitely many attracting knot types at one setting](../chua-torus-coexistence/README.md)
+
 ## 1. Which space is counted?
 
 A point is a choice of parameters and a nonconstant periodic solution up to phase with its least period $T$. Both transverse Floquet multipliers must have modulus strictly less than one. Use the topology of parameters, period and the oriented $C^1$ loop $t\mapsto X(Tt)$ on the unit circle, modulo translations of $t$. Peak count and the order of diode contacts can change inside this space.

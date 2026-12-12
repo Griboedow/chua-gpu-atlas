@@ -6,6 +6,8 @@ Can you change one cycle into another while it keeps attracting? The [comparison
 
 [The knot census](../chua-peak-knots/README.md) gives 118 knot types for these records, 116 up to reflection and 195 after adjoining every inverted partner. The same knot can occur on different layers. Check K13 and K15 for an example.
 
+[Choose a torus knot of any size](../chua-torus/README.md) · [Infinitely many attracting knot types at one setting](../chua-torus-coexistence/README.md)
+
 ## The classification in three steps
 
 1. **Count outward passages.** On the classical scan, mark every crossing of $x=1.5$ going up and $x=-1.5$ going down. Write R or L respectively, for one least period. The start of the list is arbitrary. [This voltage code equals the topological linking word](../chua-infinite-components/WORD.md) throughout the box. The length $J$ and cyclic list survive continuous changes of the circuit, even when peaks appear or diode contacts disappear.

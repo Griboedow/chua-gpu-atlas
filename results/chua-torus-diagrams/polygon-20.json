@@ -1,0 +1,10 @@
+{
+  "returns": 20,
+  "beta": "14.307915645126964486982492488093151346",
+  "knot": "T(10,-19)",
+  "samples": 512,
+  "vertices": 81920,
+  "sha256": "7ef6c83e8d2c87509f3767505afc138b6ed26c1d211ae62c3a33cdd27cb0373e",
+  "projection": 3,
+  "crossings": 4669
+}

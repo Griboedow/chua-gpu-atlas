@@ -50,11 +50,11 @@ $$
 \qquad p=\lfloor (m+3)/2\rfloor.
 $$
 
-The sign uses the ordered coordinates $(x,y,z)$ and the choice of starting on the right at C. The two predicted types for $m=2$ reproduce the A01 and A04 distinction up to inversion. The A04 representative in the earlier gallery is the other partner. For $m=3$ the second word gives the knot of A05. At $m=0$ the two words coincide.
+The sign uses the ordered coordinates $(x,y,z)$ and the choice of starting on the right at C. Index 0 is an upward $x=0$ crossing, before the first outward hit at $x=1$. At this section the positive transverse frame is $(y,z)$. A counterclockwise exchange through a half turn in the positive frame gives a positive generator. Inverting the whole state mirrors the knot. The two predicted types for $m=2$ reproduce the A01 and A04 distinction up to inversion. The A04 representative in the earlier gallery is the other partner. For $m=3$ the second word gives the knot of A05. At $m=0$ the two words coincide.
 
 ![Eight torus knots predicted by the model](../results/chua-word-prediction/torus.svg)
 
-The drawings are standard embeddings. The actual orbit diagrams are computed separately. The formula gives knots of unbounded complexity **within the model**. Realization by attracting Chua orbits for infinitely many $m$ remains open.
+The drawings are standard embeddings. For physical S08 orbits, see the [section braid proof](../results/chua-torus-diagrams/README.md) for all $1\le m\le58$, including the points where the physical and scalar orders first differ. The [stability intervals](../results/chua-torus-windows/README.md) are computed separately. The [long-passage argument](../results/chua-torus-order/README.md) verifies the same knot rule using a uniform recurrence for $m+3\ge47$. It uses the [existence and width proof](../results/chua-torus-width/README.md). The braid formula alone cannot guarantee an attracting orbit.
 
 ### An arbitrary admissible word
 
@@ -62,7 +62,7 @@ The drawings are standard embeddings. The actual orbit diagrams are computed sep
 2. For odd $n$, put the full sorted list on each side. For even $n$, keep the even indices in one list and the odd indices in the other, with indices starting at zero.
 3. Match each index $i$ to $i+1$ modulo $n$ in the next list. For the right lobe take the positive permutation braid, so each inverted pair crosses once. For the left lobe take the negative permutation braid. Concatenate and close.
 
-The simple crossing prescription is a **geometric hypothesis**. A permutation alone cannot specify every possible spatial braid. [model.py](../research/chua_word_prediction/model.py) constructs both braid blocks with adjacent swaps using only integer indices. No parameters or trajectories enter this step.
+For a general word the simple crossing prescription is a **geometric hypothesis**. A permutation alone cannot specify every possible spatial braid. The [disk and twist proof](../results/chua-torus-geometry/README.md) establishes the signed permutation blocks in a particular Chua return domain. The [order-change lemma](../results/chua-torus-diagrams/README.md#cancelling-order-changes) then gives sufficient conditions for the physical and model braids to be conjugate. [model.py](../research/chua_word_prediction/model.py) constructs both braid blocks with adjacent swaps using only integer indices. No parameters or trajectories enter this step.
 
 ## What was checked
 
@@ -80,7 +80,7 @@ The 131 order differences matter. Sorting the observed section values would give
 
 For each β the interval test proves existence and local attraction, checks first hits and all extrema, and excludes shorter periods. The full-period transverse spectral radius is close to 0.25 for symmetric cycles and 0.5 for asymmetric cycles because we *choose* a marker on the return map. It is not a prediction of which layer is more stable. A point on a layer does not determine its width, global boundaries, basin or connections.
 
-Knot identification is numerical evidence about the flow. Integer predicates make the crossings exact for the specified rounded polygons. The remaining gap is an isotopy proof between those polygons and the continuous orbit. A further theorem would have to relate that orbit to the model braid.
+The original experiment checked exact integer crossings on rounded polygons. Subsequent [interval isotopies](../research/chua_layer_atlas/ISOTOPY.md) and [diagram identification](../results/chua-extended-knots/README.md#all-423-card-and-critical-word-knots) certify the physical knot names of all 389 word records, including the separately tested pair. They use their own verified meshes. Equality of knot types alone does not establish equality of the braids on any prescribed number of strands.
 
 ## Why the two model formulas hold
 
@@ -108,9 +108,11 @@ $$
 B\Delta_s^{-1},\quad B=\sigma_1\cdots\sigma_h,\quad h=1+\lfloor m/2\rfloor=\lfloor(s-1)/2\rfloor.
 $$
 
-Take the mirror $B^{-1}\Delta_s$. For $s=2p$, $B^{-1}$ is a negative rotation on the first $p$ strands. For $s=2p+1$, expand $\Delta_s=(\sigma_1\cdots\sigma_{s-1})\Delta_{s-1}$. Cancellation leaves $(\sigma_{p+1}\cdots\sigma_{s-1})\Delta_{s-1}$. Cyclic conjugation and one positive destabilization give $\Delta_{2p}(\sigma_{p+1}\cdots\sigma_{2p-1})$, a positive rotation on the second block.
+Take the **inverse** braid $\Delta_s B^{-1}$ and cyclically permute the two factors to get $B^{-1}\Delta_s$. Its closure is the mirror with traversal reversed. To see this, reflect the standard braid solid torus by reversing its longitudinal coordinate and preserving the disk coordinates. This reflection extends to an ambient reflection. Reading forward again reverses strand traversal. Switching only generator signs, as in $\bar B$, would leave their order unchanged.
 
-Now $\Delta_{2p}$ exchanges two blocks of $p$ strands, with an internal $\Delta_p$ in each block. This follows from the permutation and the single positive crossing of every pair. The two-block core is the closure of $\sigma_1$, an unknot with blackboard framing $+1$. Straightening that framed core contributes one full twist $\Delta_p^2$ to its parallel strands. The two internal half twists contribute another $\Delta_p^2$. The extra rotation is positive for odd $s$ and negative for even $s$. Ascending and descending rotations are conjugate by a half twist. With $\delta_p=\sigma_1\cdots\sigma_{p-1}$ and $\delta_p^p=\Delta_p^2$, the mirror thus closes as $T(p,2p+1)$ for odd $s$ and $T(p,2p-1)$ for even $s$. Taking the mirror back gives the stated formula.
+For $s=2p$, $B^{-1}$ is a negative rotation on the first $p$ strands. For $s=2p+1$, expand $\Delta_s=(\sigma_1\cdots\sigma_{s-1})\Delta_{s-1}$. Cancellation leaves $(\sigma_{p+1}\cdots\sigma_{s-1})\Delta_{s-1}$. Cyclic conjugation and one positive destabilization give $\Delta_{2p}(\sigma_{p+1}\cdots\sigma_{2p-1})$, a positive rotation on the second block.
+
+Now $\Delta_{2p}$ exchanges two blocks of $p$ strands, with an internal $\Delta_p$ in each block. This follows from the permutation and the single positive crossing of every pair. The two-block core is the closure of $\sigma_1$, an unknot with blackboard framing $+1$. Straightening that framed core contributes one full twist $\Delta_p^2$ to its parallel strands. The two internal half twists contribute another $\Delta_p^2$. The extra rotation is positive for odd $s$ and negative for even $s$. Ascending and descending rotations are conjugate by a half twist. With $\delta_p=\sigma_1\cdots\sigma_{p-1}$ and $\delta_p^p=\Delta_p^2$, the inverse braid therefore closes as $T(p,2p+1)$ for odd $s$ and $T(p,2p-1)$ for even $s$. Simultaneous complex conjugation of the two coordinates on $S^3\subset\mathbb C^2$ preserves ambient orientation and reverses the traversal of a standard torus knot. Thus undoing the reversal and reflection gives the claimed signed torus knot.
 
 ## Context
 

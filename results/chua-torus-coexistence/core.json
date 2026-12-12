@@ -1,0 +1,26 @@
+{
+  "center": "results/chua-torus-saddle/center.json",
+  "beta": "14.3079155717064312484813041099897974567980476894095215401530132",
+  "decimal_digits": 90,
+  "signed_half_order_ratios": {
+    "stable": [
+      "4.62e-5",
+      "4.63e-5"
+    ],
+    "unstable": [
+      ".6629",
+      ".6630"
+    ]
+  },
+  "samples_per_flight": 128,
+  "projection": 3,
+  "polygon_sha256": "b9ba4e2539a591fc9f0ea6877083d51a6b3d50b1651567322aeeb78a40d7469c",
+  "signature": "iabcadcbdefgehgfhxGoBtc",
+  "crossings": 8,
+  "reduced_crossings": 0,
+  "knot": "unknot",
+  "writhe": 0,
+  "angle_cells": 121,
+  "blackboard_half_turns": -1,
+  "zero_linking_half_turns": -1
+}

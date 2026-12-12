@@ -67,10 +67,10 @@ $$
 B^s=(\sigma_1\cdots\sigma_{s-1})^{qs}.
 $$
 
-With coprime $s,q$ this proves that the braid closes to $T(s,q)$ by [uniqueness of roots up to conjugacy](https://arxiv.org/abs/math/0306070). See also [Basic results on braid groups](https://arxiv.org/abs/1010.0321). The Jones polynomial is a cross-check. The reductions are rerunnable software calculations. No ambient isotopy certificate connects the rounded polygon to the ODE curve.
+With coprime $s,q$ this proves that the braid closes to $T(s,q)$ by [uniqueness of roots up to conjugacy](https://arxiv.org/abs/math/0306070). See also [Basic results on braid groups](https://arxiv.org/abs/1010.0321). The Jones polynomial is a cross-check. These original sampled polygons were only numerical approximations to the flow. The later [interval isotopy and exact diagram checks](../chua-extended-knots/README.md#all-423-card-and-critical-word-knots) certify all 389 word records with their own meshes. The [alternating S08 calculation](../chua-torus-diagrams/README.md) also tests the physical braid at orders beyond this original experiment.
 
 ## Totals
 
 The main table contains 231 unknots, 54 square knots, nine sums of $T(2,5)$ with its mirror, 66 trefoils of either handedness, 12 mirrors of $T(2,5)$ and three each of the mirrors of $T(3,5)$, $T(3,7)$, $T(4,7)$, $T(4,9)$ and $T(5,9)$. Both diagram calculations agree with the model in every row. The additional pair contains an unknot and $T(5,-11)$.
 
-For an independent search using only the number of voltage peaks see [verified peak-count witnesses](../chua-peak-search/README.md). Those witnesses do not carry the braid prediction.
+For an independent search using only the number of voltage peaks see [verified peak-count witnesses](../chua-peak-search/README.md). The independent [knot census](../chua-peak-knots/README.md) gives exact diagrams for those records.

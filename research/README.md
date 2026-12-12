@@ -10,7 +10,8 @@
 
 | Start with | Use |
 |---|---|
-| A knot diagram | [All types](../results/chua-peak-knots/README.md) · [Predict the child from the parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
+| A torus knot or genus | [Choose a knot](../results/chua-torus/README.md) · [Stability width](../results/chua-torus-width/README.md) · [Initial states](../results/chua-torus-windows/README.md) · [Infinitely many at one setting](../results/chua-torus-coexistence/README.md) |
+| A knot diagram | [Finite census](../results/chua-peak-knots/README.md) · [Predict the child from the parent](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent) |
 | Two orbit records | [Compare layers](../results/chua-global/README.md) · [Global classification](../results/chua-global/CLASSIFICATION.md) · [Asymmetric partners](../results/chua-partner/README.md) · [Symmetric sheets](../results/chua-symmetric/README.md) · [Proof of infinity](../results/chua-infinite-components/README.md) |
 | A value of β | [Which cycles attract?](../results/chua-global/SCAN.md) · [Four cycles together](../results/chua-quartet/README.md) · [Period doubling](../results/chua-doubled/README.md) |
 | One family on a parameter scan | [Window widths and overlaps](../results/chua-global-width/README.md) · [Finite width formula](../results/chua-finite-width/README.md) · [Asymptotic prediction](../results/chua-infinite-components/SCALING.md) |
@@ -39,6 +40,8 @@ python research/chua_layer_atlas/card.py /tmp/hit.json --pd
 | Predict longer cycles | [Compute block returns](chua_block_return.py) · [Test nested returns](../docs/chua-nested-returns.md) · [Inspect the frozen predictions and misses](../results/chua-nested-returns/README.md) |
 
 ## Knots and links
+
+[Select a torus knot](chua_torus_width/design.py) with `python research/chua_torus_width/design.py 17 35`. [Recompute its window](../results/chua-torus-windows/README.md#reproduce) or [verify the uniform bounds](../results/chua-torus-width/README.md#reproduce) for every long passage. The [proof guide](../results/chua-torus/README.md#why-it-works) links the return geometry, braid calculation and coexistence theorem.
 
 A knot describes one orbit in state space. A link describes several orbits at the same circuit settings. The [exact diagram checks](chua_layer_atlas/ISOTOPY.md) connect the continuous trajectory to a polygon. The earlier projections use sampled trajectories.
 
