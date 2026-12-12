@@ -15,7 +15,7 @@ class AdaptiveGPU(GPU):
     def __init__(self, device_filter=""):
         super().__init__(device_filter, "float64")
         root=Path(__file__).resolve().parent
-        source=(root/'kernels.cl').read_text()+'\n'+(root/'adaptive_kernels.cl').read_text()
+        source=(root.parent/'kernels.cl').read_text()+'\n'+(root/'adaptive_kernels.cl').read_text()
         program=cl.Program(self.context,source).build(options=['-DUSE_DOUBLE'])
         self.adaptive=cl.Kernel(program,'adaptive_advance')
         self.info={**self.info,'integrator':'Adaptive Dormand-Prince 5(4)'}

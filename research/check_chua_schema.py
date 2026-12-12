@@ -17,10 +17,25 @@ base='37dd180'
 names=subprocess.check_output(['git','ls-tree','-r','--name-only',base],cwd=root,text=True).splitlines()
 selected=[n for n in names if Path(n).suffix in {'.json','.npz','.py','.md'}]
 data=subprocess.check_output(['git','cat-file','--batch'],cwd=root,input=''.join(f'{base}:{n}\n' for n in selected).encode())
+# The survey moved as a group. Resolve source paths separately so that
+# historical filenames inside archived records retain their original meaning.
+def published_path(name):
+    relative = current_names(name)
+    if relative in {
+        'adaptive_gpu.py', 'detail_report.py', 'expanded_report.py',
+        'explore_expanded.py', 'explore_extent.py', 'extent_report.py',
+        'package_results.py', 'render_animations.py', 'validate_adaptive.py',
+        'validate_details.py', 'validate_expanded.py', 'validate_extent.py',
+        'window_zoom.json',
+    }:
+        return root / 'survey' / relative
+    return root / relative
+
+
 position=0;counts={'json':0,'arrays':0,'python':0,'math_blocks':0};paths=[]
 for name in selected:
     end=data.index(b'\n',position);size=int(data[position:end].split()[-1]);old=data[end+1:end+1+size];position=end+size+2
-    path=root/current_names(name);assert path.is_file(),str(path)
+    path=published_path(name);assert path.is_file(),str(path)
     if str(path.relative_to(root)).replace('\\','/')!=name:paths.append([name,path.relative_to(root).as_posix()])
     if path.suffix=='.json':
         if name=='results/chua-layer-atlas/manifest.json':continue
@@ -50,7 +65,7 @@ def anchors(p):
 links=0
 for name in names:
     if not name.endswith('.md'):continue
-    p=root/current_names(name);s=p.read_text(encoding='utf-8')
+    p=published_path(name);s=p.read_text(encoding='utf-8')
     for url in re.findall(r'\]\(([^\n)]+)\)',s):
         u=urlsplit(url)
         if u.scheme or url.startswith('//'):continue

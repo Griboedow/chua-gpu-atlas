@@ -7,7 +7,7 @@ from flint import arb
 
 from card import describe
 from forecast import predict
-from section import find
+from section import circuit_offsets, find
 from time_box import prove_bounds
 from validate import normalized, patch
 
@@ -44,6 +44,13 @@ class AtlasTests(unittest.TestCase):
         self.assertTrue(
             abs(arb(marked["beta"]) - arb("14.22778519454159")) < arb("1e-14")
         )
+
+    def test_absolute_circuit(self):
+        self.assertEqual(circuit_offsets("9,-8/7,-5/7"), ["0"] * 3)
+        self.assertEqual(circuit_offsets("9.01,-1.15,-0.71"), ["1/100", "-1/140", "3/700"])
+        (hit,) = find(4, "14.227785", "0.044048", "-0.153682",
+                      offsets=circuit_offsets("9,-8/7,-5/7"), level=26)
+        self.assertEqual(hit["root"], self.row)
 
     def test_bad_seam(self):
         with self.assertRaises(AssertionError):

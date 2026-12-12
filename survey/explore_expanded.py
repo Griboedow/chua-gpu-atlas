@@ -10,11 +10,11 @@ from pathlib import Path
 import time
 import numpy as np
 from scipy.stats import qmc
-from adaptive_gpu import AdaptiveGPU
-from explore_extent import starting_states
+from .adaptive_gpu import AdaptiveGPU
+from .explore_extent import starting_states
 from run import save_json, progress_printer
 
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'outputs'/'expanded'
 
 def write_run(path,parameters,result,**extra):

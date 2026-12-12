@@ -1,8 +1,8 @@
 """Independently check representative extremes of the expanded parameter cloud."""
 import json
 import numpy as np
-from adaptive_gpu import AdaptiveGPU
-from explore_expanded import OUT
+from .adaptive_gpu import AdaptiveGPU
+from .explore_expanded import OUT
 from run import save_json
 from independent_reference import reference_lle
 

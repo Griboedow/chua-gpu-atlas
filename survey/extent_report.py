@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 from report import style
-from explore_extent import OUT,ROOT
+from .explore_extent import OUT,ROOT
 from run import save_json
 
 def original_box(logarithmic=False):

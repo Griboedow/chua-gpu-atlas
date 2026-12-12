@@ -1,6 +1,6 @@
 # Linked attracting-cycle witnesses
 
-This directory contains a finite search for non-split unions of coexisting attracting periodic orbits in the piecewise-linear Chua system. Three principal pairs pass exact joint-Jones versus split-product tests at 20 precision/resolution/projection combinations: six for S02/S08 and seven for each daughter pair. Interval calculations certify all six cycles' existence, distinctness, attraction and primitive periods. The original classifications use numerical polygons. A later [interval isotopy certificate](../../docs/chua-link-certificate.md) establishes non-splitness for the exact S02/S08 pair.
+This directory contains a finite search for non-split unions of coexisting attracting periodic orbits in the piecewise-linear Chua system. Three principal pairs pass exact joint-Jones versus split-product tests at 20 precision/resolution/projection combinations: six for S02/S08 and seven for each daughter pair. Interval calculations certify all six cycles' existence, distinctness, attraction and primitive periods. The original classifications use numerical polygons. A later [interval isotopy certificate](../../docs/chua-link-certificate.md) establishes non-splitness for the exact S02/S08 pair. A [direct diagram from the flow](../../research/chua_layer_atlas/LINKS.md) identifies the two daughter links at their recorded parameter points.
 
 [Report](../../docs/chua-link-search.md) · [Offline 3D viewer](linked-pairs.html) · [Review record](review.json) · [Frozen protocol](protocol.md)
 
@@ -43,7 +43,7 @@ Text source hashes normalize CRLF to LF before SHA-256, matching the repository 
 
 ## Reproduction on the local computer
 
-Run from `D:/_TMP/Матеша/chua-attractor`, using the existing environment and the dependencies in [requirements-knots.txt](../../requirements-knots.txt), [requirements-precision.txt](../../requirements-precision.txt) and [requirements-certificate.txt](../../requirements-certificate.txt). Work, temporary files and caches remain on D:. No GitHub Actions are required.
+Run from the repository root, using the existing environment and the dependencies in [requirements-knots.txt](../../requirements-knots.txt), [requirements-precision.txt](../../requirements-precision.txt) and [requirements-certificate.txt](../../requirements-certificate.txt). Work, temporary files and caches remain on D:. No GitHub Actions are required.
 
 To replay the published evidence without repeating the exploratory continuation:
 
@@ -95,4 +95,4 @@ The small decimal β offsets and the amplitude constraint select numerical branc
 
 ## Scope
 
-These data support three non-split two-component polygonal links made from coexisting attracting-cycle approximations. The subsequent S02/S08 certificate establishes its non-splitness. The precise link types of the daughter pairs and the search for Borromean or Brunnian triples remain open. The earlier negative four-cycle experiment remains valid at its own parameter point.
+These data support three non-split two-component polygonal links made from coexisting attracting-cycle approximations. The subsequent S02/S08 certificate establishes its non-splitness. The daughter pairs are zero-framed parallels. The search for Borromean or Brunnian triples remains open. The earlier negative four-cycle experiment remains valid at its own parameter point.

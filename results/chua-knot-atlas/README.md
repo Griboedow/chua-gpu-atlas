@@ -1,5 +1,7 @@
 # Numerical knot atlas: data and reproduction
 
+**Later verification.** The [interval construction](../../research/chua_layer_atlas/ISOTOPY.md) connects each reconstructed orbit to a new integer polygon. This report preserves the original sampling tests.
+
 The [report](../../docs/chua-knot-atlas.md) classifies 34 reference cycles into five numerical knot types. These files do not certify the ambient isotopy between an exact ODE orbit and its sampled polygon.
 
 | Files | Contents |
@@ -42,7 +44,7 @@ The reconstruction and classification programs resume by skipping completed reco
 - Replay raw-diagram reductions and the saved type-III paths to the standard summands. A matching polynomial alone is insufficient.
 - Verify the analytic-curve controls, including reversed traversal and a figure-eight knot.
 - Repeat the A05 uniform-time counterexample. Its coarse mismatch must remain visible.
-- Treat the missing certified polygon-to-orbit isotopy as an open proof obligation. The previous interval and Lean results do not fill it.
+- Distinguish these sampled polygons from the separately constructed certified polygons for the reconstructed cycles.
 
 ## Provenance
 

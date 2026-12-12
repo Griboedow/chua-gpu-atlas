@@ -5,7 +5,7 @@ could leave its integration on the wrong branch. Historical event_resolved
 JSON files are preserved; new results use a distinct full_field_checks name.
 """
 import numpy as np
-from explore_extent import OUT
+from .explore_extent import OUT
 from run import save_json
 from independent_reference import reference_lle
 

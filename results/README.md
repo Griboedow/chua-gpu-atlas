@@ -1,86 +1,82 @@
-# Recorded evidence
+# Chua’s circuit · Data and verification
 
-## Check a layer forecast
+[Atlas home](../README.md) · [FAQ](../docs/chua-faq.md) · [Research reports](../docs/README.md) · [Programs](../research/README.md) · [Reproduce a forecast](chua-layer-forecast/README.md)
 
-Read the [branch selection and prediction rule](../docs/chua-layer-forecast.md) or [run the checks](chua-layer-forecast/README.md). The [34 illustrated cards](../docs/chua-layer-cards.md) provide a reference set. The forecast tests also change the circuit parameters.
+**Have a gallery ID?** Look it up in the [34 illustrated cards](../docs/chua-layer-cards.md), then match `id` in the [reconstructed cycles](chua-layer-forecast/cards.json) and [predictions](chua-layer-forecast/accuracy.json). The files use different row orders. Keep the full decimal strings for narrow windows.
 
-| Question | What to compare |
+**Have your own parameters?** [Simulate a trajectory](../docs/chua-simulator.md) from a chosen initial state. For a candidate periodic orbit, [test a trial crossing](chua-layer-forecast/README.md#start-with-one-orbit) or [follow a selected branch](../docs/chua-layer-forecast.md). Several attracting cycles can share the same circuit settings.
+
+[Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
+
+## Orbit prediction
+
+The starting slice has α = 9, m₀ = −8/7, m₁ = −5/7 and γ = 0. Each example has its own β. A **marker** selects a point in a window by fixing a return multiplier. The forecast changes (α, m₀, m₁) by (0.006, −0.00035, 0.00027) and predicts the new β and period at that marker.
+
+| What can I check? | Records and instructions |
 |---|---|
-| Can the method recover a known card? | Compare the [original records](chua-layer-cards/cards.json) with the [reconstructions](chua-layer-forecast/cards.json) by ID. The signed voltage range selects the displayed partner. For [A04](../docs/chua-layer-cards.md#a04) this is `sign = -1`, with knot T(2,5). The CSV lists its mirror T(2,−5). |
-| Where does P85 move? | In [forecast.csv](chua-layer-forecast/forecast.csv), compare `predicted_beta` with the independent enclosure `shift_marker`. The predicted decimal 14.324583158582378 also passes a separate attraction check. |
-| Can one itinerary give two periods at the same circuit settings? | [Two attracting cycles](chua-layer-forecast/split.json) share the itinerary, 11 peaks and three upward returns. Their periods round to 28.31877 and 28.33159. |
-| Can a stable orbit lose a peak? | Find `word14_3` in the [additional tests](chua-layer-forecast/challenge.json) and inspect the [local proof](chua-layer-forecast/peak-event.json) of a change from 14 peaks to 13. |
+| Which β gives a chosen peak count? | [115 verified examples](chua-peak-search/peaks.jsonl) indexed by `K`, including every integer from 3 to 110. [Replay the checks](chua-peak-search/README.md). |
+| How wide is the window? | [Numerical widths by K](chua-layer-forecast/peak_windows.csv) and [events by orbit ID](chua-layer-forecast/forecast.csv). [How to interpret the edges](../research/chua_layer_atlas/WINDOWS.md). |
+| How accurate is the forecast? | [Order 18](chua-layer-forecast/accuracy.json) covers the 34 cards and four extra examples. [Compare orders](chua-layer-forecast/errors.svg) or [check β and period](chua-layer-forecast/README.md#high-precision-forecasts) against independent interval enclosures at full displacement. |
+| Can it fail? | Of [49 further examples](chua-layer-forecast/challenge.json), [48 reached the target](chua-layer-forecast/challenge-accuracy.json). For `word14_23` the [marked branch](../research/chua_layer_atlas/BRANCH.md) turns at 43.725085…% while the cycle still attracts. [First calculation](chua-layer-forecast/branch-path.json) · [Second calculation](chua-layer-forecast/continuation.json) |
+| Does the peak count identify a cycle? | [Two attracting cycles](chua-layer-forecast/split.json) share their settings, itinerary and 11 peaks but differ in period. [Another cycle](chua-layer-forecast/peak-event.json) loses a peak while attracting. |
 
-The [research guide](../docs/research-guide.md) explains the evidence for the other studies. The historical release supplies the larger survey arrays.
+The endpoint checks bound errors at the tested settings. Showing that two solutions lie on the same continuous branch requires a separate argument, as for `word14_23`.
 
-## Analytical predictions and tests
+## Knots and links
 
-| Data | Comparison |
+For [A04](../docs/chua-layer-cards.md#a04), the gallery shows the member with `sign = -1`, a T(2,5) knot. The forecast CSV uses its mirror T(2,−5). Match the signed voltage range when comparing partners. The [gallery ranges](chua-layer-cards/cards.json) come from samples. The reconstructed extrema use interval bounds.
+
+| Question | Records and instructions |
 |---|---|
-| [Global convergence](chua-global-relaxation/) | Predicted wells, a neutral sinusoid on the boundary and the fraction of the scaling scan covered by the theorem |
-| [DC voltage](chua-symmetry-dc/) | Parent-cycle forecasts against the means, periods, section gaps and multipliers of the daughter cycles |
-| [Voltage spectra](chua-diode-spectrum/) | Fourier coefficients from affine flights against two independent integrations of the waveform |
-| [Finite-rate fold passage](chua-dynamic-fold/) | The leading Airy forecasts, their misses and five held-out tests of a section-specific correction |
+| What knot does a word predict? | [Two 55-peak examples](chua-word-prediction/pair-55.csv) · [Word and braid tests](chua-word-prediction/README.md) · [Voltage ranks](chua-layer-forecast/voltage_marked.jsonl) |
+| Does the diagram represent the exact orbit? | [Numerical projections and sampling failure](chua-knot-atlas/README.md) · [Starting markers](chua-layer-forecast/isotopy_normalized.json) · [Shifted markers](chua-layer-forecast/shift-knots.json) · [Isotopy argument](../research/chua_layer_atlas/ISOTOPY.md) |
+| Can attracting cycles be linked? | [Three pairs in the numerical search](chua-link-search/README.md) · [S02/S08 certificate](chua-link-certificate/README.md) · [Two daughter pairs](../research/chua_layer_atlas/LINKS.md) · [Four cycles and their sublinks in 105 numerical diagrams](chua-linked-attractors/README.md) |
 
-## Positive-loss circuit
+## Numerical atlas
 
-| Data | Contents |
+The 32 sampled families and two later examples give 34 reference entries. The meshes sample stability regions of continued families. [Catalogue conventions](../docs/terminology.md#parameter-regions-and-the-catalogue) explain why counts of entries, cycles and connected regions differ.
+
+| What can I compare? | Records and instructions |
 |---|---|
-| [Saddle-cycle period](chua-saddle-period/) | Full tolerance-box enclosure, sampled voltage returns and relative peak spacing in the published traces |
-| [Saddle residence](chua-saddle-residence/) | Forecasts recorded before integration, measured exit counts and full-field checks |
-| [Capacitor precharge](chua-precharge/) | Component settings, launch voltages and finite-time outcomes |
-| [Hidden periodic coexistence](chua-explicit-hidden/) | Common parameter interval, enclosed cycles and exclusion of equilibrium neighborhoods |
-| [Residence with noise](chua-residence-noise/README.md) | Exit distributions for preparation jitter and per-return disturbances |
+| Orbit, voltage and layer | [34 card sources](chua-layer-cards/README.md) · [Trajectory samples](chua-layer-forecast/orbits.json) · [32 mesh entries](chua-layer-atlas/family-catalog.csv) · [Mesh files and checks](chua-layer-atlas/README.md) |
+| Early branch counts | [Bifurcation calculations](chua-layers/README.md) · [First numerical census and revised recurrence threshold](chua-layer-census/README.md) |
+| New windows versus moving a known orbit | [Historical search for P75 and P85](chua-layer-prediction/README.md). The original P85 location forecast missed the window. The newer displacement test starts from an already identified P85 orbit. |
+| Longer returns and missed predictions | [Transient amplification](chua-return-geometry/README.md) · [Three sequences and six width misses](chua-return-families/README.md) · [Nested returns through 245 peaks](chua-nested-returns/README.md) |
+| Varying the diode slopes | [Plane](chua-slope-plane/README.md) · [Volumes](chua-slope-volumes/README.md) · [Continued families](chua-slope-families/README.md) · [Refined meshes and contact tests](chua-slope-refinement/README.md) · [Overlaps](chua-overlap-geometry/README.md) |
 
-## Parameter atlas
+## Stability and coexistence
 
-- [Fold passages](chua-fold-passage/) measure transient durations outside three periodic windows. [Waveform sampling](chua-voltage-reconstruction/) compares one-voltage reconstruction errors for all 34 reference families.
-- [S02/S08 link certificate](chua-link-certificate/) connects two exact periodic orbits to their polygonal link. [Large-α switching](chua-fiber-switching/) compares frozen response thresholds with the recorded finite-α trajectory.
-- [`chua-link-search/`](chua-link-search/README.md): three non-split numerical attracting pairs with zero linking number, 20 diagram checks, interval certificates for all six cycles, retained negative searches and a common-coordinate viewer. See the [linked-pair report](../docs/chua-link-search.md).
-- [`chua-linked-attractors/`](chua-linked-attractors/README.md): four simultaneous cycles, all 15 sublinks, 105 numerical diagrams, analytic link controls, independent integrations and an interactive 3D viewer. All configurations at this tested parameter point are unlinks; see the [joint-link report](../docs/chua-linked-attractors.md).
+| What can I check? | Records and instructions |
+|---|---|
+| When must bounded trajectories approach equilibrium? | [Diode-independent criterion](../docs/chua-global-relaxation.md) · [Boundary sinusoid and numerical checks](chua-global-relaxation/checks.json) |
+| Which attractors can a starting state reach? | [Coexisting and hidden cycles](chua-accessibility/README.md) · [Convergence sector and basin boundary](chua-hidden-boundary/README.md) · [Impulse thresholds and component tolerances](chua-followup/extended-studies.md) |
+| Infinitely many windows or many cycles at one setting? | [Tangency certificate and rejected boxes](chua-layer-infinity/README.md) · [Local basin separation and coexistence](chua-basin-proof/README.md) · [Localization argument](../docs/chua-basin-and-coexistence.md) |
+| Can infinitely many coexisting cycles be hidden? | [Second tangency and equilibrium exclusion](chua-followup/README.md) · [Hidden coexistence proof](../docs/chua-hidden-infinity-certificate.md) · [Independent replay](chua-followup/review/README.md) |
+| What did Lean check? | [Formal statements](../formal/README.md) · [Numerical and formal audit](chua-proof-audit/README.md). Lean checks selected implications. The Chua interval computations and full coexistence arguments remain separate. |
 
-- [`chua-nested-returns/`](chua-nested-returns/README.md): six 105/175/245-peak cycles near two continued 35-peak saddles, frozen forecasts, independent reconstruction, negative controls, block shadowing and retained fixed-coordinate model errors. See the [nested-return report](../docs/chua-nested-returns.md).
+## Circuit experiments
 
-- [`chua-return-families/`](chua-return-families/README.md): two additional sequences with six new cycle roots, frozen forecasts including six width misses, localized contraction, saddle companions, nonlinear return samples and independent numerical controls. See the [three-sequence comparison](../docs/chua-return-families.md).
+| What can I measure? | Records and instructions |
+|---|---|
+| A periodic voltage trace | [Recover the state](../docs/chua-voltage-reconstruction.md) from one voltage · [Sampling errors for 34 orbits](chua-voltage-reconstruction/sampling.csv) |
+| Mean voltage and harmonics | [Symmetry breaking](../docs/chua-symmetry-dc.md) and [branch checks](chua-symmetry-dc/checks.json) · [Spectrum from crossings](../docs/chua-diode-spectrum.md) and [waveform measurements](chua-diode-spectrum/measurements.json) |
+| Saddle period with inductor loss | [Component tolerances and trace comparisons](chua-saddle-period/README.md) · [Period enclosure](chua-saddle-period/interval.json) |
+| Time near the saddle | [24 voltage launches](chua-saddle-residence/README.md) · [Predicted and observed exits](chua-saddle-residence/scores.csv) · [Preparation jitter versus continuing noise](chua-residence-noise/README.md) |
+| Startup and coexistence | [Capacitor precharge](chua-precharge/README.md) · [Interval certificates for three hidden cycles at positive loss](chua-explicit-hidden/README.md) |
 
-- [`chua-return-geometry/`](chua-return-geometry/README.md): transverse response of all 34 displayed references and two longer test cycles, same-parameter saddle companions, nonlinear return samples, six prospective forecasts, precision repeats, independent integrations and retained failures. See the [return-geometry report](../docs/chua-return-geometry.md).
+## GPU surveys and scaling
 
-- [`chua-layer-cards/`](chua-layer-cards/README.md): the data associations and reproduction instructions for the 34 combined layer, orbit, knot and waveform cards. This presentation reuses the existing numerical records.
+[Survey methods](../docs/methods.md) · [Experiment notes](../docs/experiment-notes.md) · [Checksums for the refined atlas](chua-layer-atlas/manifest.json)
 
-- [`chua-knot-atlas/`](chua-knot-atlas/README.md): 34 reconstructed periodic representatives, 108 projection/resolution checks, five numerical knot types, explicit summand identifications, exact Alexander calculations and a retained sampling failure. See the [knot report](../docs/chua-knot-atlas.md).
+| Study | Records and instructions |
+|---|---|
+| Original and detailed surveys | [Two 51³ scans](original/) · [81³ grids, 41³ zoom and β transects](detailed/) · [Long transients](../docs/chua-fold-passage.md) and [passage times](chua-fold-passage/passages.json) |
+| Wider searches | [Historical survey](extent/) · [Expanded survey](expanded/) · [Missed-crossing diagnostic](expanded/reference_failure_diagnostic.json) · [Corrected full-field checks](expanded/independent_checks.json) |
+| Large α | [Numerical study](../docs/chua-scaling-research.md) · [Scaling equations](../docs/chua-scaling-structure.md) · [Data including clock failures and resumptions](chua-scaling/) |
+| Switching and delay | [Well switching](../docs/chua-fiber-switching.md) and [trajectory checks](chua-fiber-switching/switching.json) · [Slow passage](../docs/chua-dynamic-fold.md) and [forecasts and tests](chua-dynamic-fold/) |
 
-- [`chua-followup/`](chua-followup/README.md): 48 held-out slope-window tests, impulse-boundary certificates and delay predictions, hidden-region searches, a 140/160-digit tangency certificate and parameter-uniform equilibrium exclusion. See the [combined study](../docs/chua-prediction-and-hidden-coexistence.md) and [infinite hidden-coexistence proof](../docs/chua-hidden-infinity-certificate.md).
+**Historical correction.** A missed crossing invalidated the old reference method in `extent/event_resolved_checks.json`. Use the corrected full-field checks above. These finite-time surveys have checks at selected points. Quantitative convergence across the full survey remains open.
 
-- [`chua-hidden-boundary/`](chua-hidden-boundary/README.md): exact storage identities and interval coefficients for a global-convergence sector; a saddle/sink certificate, numerical local basin separator, two centre-contact predictions and partial Lean verification. See [the report](../docs/chua-hidden-boundary.md).
+[Release v1.1.0](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0) contains the original survey arrays, basin metadata, offline reports and browser checks. Verify the ZIP with `SHA256SUMS.txt`, extract it into the repository root and check individual files with `RESULTS_MANIFEST.json`.
 
-- [`chua-accessibility/`](chua-accessibility/README.md): interval certificates for four coexisting cycles, two hidden-cycle examples and a global-convergence sector; independent solver checks, preserved unresolved basin screens, prediction follow-ups and a component-tolerance experiment. See [the report](../docs/chua-accessibility.md).
-
-- [`chua-basin-proof/`](chua-basin-proof/README.md): complete 80/100-digit exit-strip covers, independent controls and the audit accompanying local basin separation and infinite periodic coexistence.
-- [`chua-proof-audit/`](chua-proof-audit/README.md): recomputed tangency hypotheses, a Lean-checked stationary-zero existence statement, source hashes, axiom reports and rejection controls. The [coexistence audit](../docs/chua-coexistence-audit.md) documents the formal scope; the later localization proof completes the infinite-coexistence application.
-
-- [`chua-layer-infinity/`](chua-layer-infinity/README.md): interval certificates at 80 and 100 digits, two rejected parameter boxes, independent local/global derivative controls, a reconstructed numerical center and two figures. The [proof report](../docs/chua-infinity-certificate.md) derives an infinite cascade from the certified quadratic tangency.
-
-- [`chua-layer-prediction/`](chua-layer-prediction/README.md): forecasts published before the 75/85-peak search, 55/75-digit orbit checks, independent full-field controls, preserved forecast and numerical failures, the preliminary organizing geometry, a 34-entry reference registry and five scientific figures. See [the prediction report](../docs/chua-layer-prediction.md).
-
-- [`chua-layer-atlas/`](../docs/chua-refined-atlas.md): the 32-family mesh snapshot, registry, branch relationships, continuation checks, dense README view and [file manifest](chua-layer-atlas/manifest.json).
-
-- [`chua-slope-plane/`](../docs/chua-slope-plane.md), [`chua-slope-volumes/`](../docs/chua-slope-volumes.md), [`chua-slope-families/`](../docs/chua-slope-families.md): sampled slope sections and volumes, continued families and basin controls.
-
-- [`chua-slope-refinement/`](chua-slope-refinement/README.md): four 41 × 41 family meshes, 161 recovered P7 nodes, diode-contact curves, a local duration prediction, preserved unsuccessful controls, twelve branch-switch checks and finer-grid interpolation errors. See [the report](../docs/chua-slope-refinement.md).
-
-- [`chua-overlap-geometry/`](chua-overlap-geometry/README.md): symmetry-resolved P5/P7 coexistence, 18 contact curves, projection extrema, checked two-/three-/four-cycle examples, predictive tests, six figures and a self-contained visual guide. See [the research note](../docs/chua-overlap-geometry.md).
-
-- `original/`: two 51³ scans, reference trajectories and eight numerical validation checks.
-- `detailed/`: two 81³ grids, 41³ local zoom, beta transects, example regimes, connectivity summaries and independent validation.
-- `expanded/`: adaptive solver controls, expanded-scout settings, coordinate extrema and corrected full-field DOP853 checks.
-- `extent/`: wide-scout settings, repeated-candidate interpretation, per-parameter seed mapping and historical v1.0 affine-branch event checks (superseded; see correction below).
-
-The large basin metadata, complete NPZ arrays, all offline interactive reports and browser-check records are in [release v1.1.0](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0). Extract the archive into the repository root. Its internal `RESULTS_MANIFEST.json` provides per-file SHA-256 hashes; `SHA256SUMS.txt` verifies the ZIP itself.
-
-The original, detailed, expanded and extent surveys are finite-time numerical experiments. The old affine-branch CPU reference in `extent/event_resolved_checks.json` has been superseded after a missed-crossing failure at a distant point. Those files are historical evidence, not definitive reference values; use the new full-field checks under `expanded/`. Quantitative convergence over the entire cloud is not established. See the main README and methods for interpretation.
-
-- `chua-scaling/`: fixed-slope alpha/kappa sections, preserved clock failures and compensated-clock resumptions, CPU spectra/sections, affine-transient counterexample and frozen-fiber controls. See [the numerical report](../docs/chua-scaling-research.md) and [the structural note](../docs/chua-scaling-structure.md).
-
-## Exploratory searches beyond Chua
-
-These datasets and their independent Python/OpenCL implementations now live in [Chaos Attractor Lab](https://github.com/Griboedow/chaos-attractor-lab). See its [results index](https://github.com/Griboedow/chaos-attractor-lab/blob/main/results/README.md) and [findings overview](https://github.com/Griboedow/chaos-attractor-lab/blob/main/docs/research-findings.md). Chua datasets and all parameter-scaling work remain in this repository. Original historical commits are unchanged.
+For systems beyond Chua, see the [Chaos Attractor Lab data index](https://github.com/Griboedow/chaos-attractor-lab/blob/main/results/README.md).

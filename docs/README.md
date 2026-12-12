@@ -1,51 +1,47 @@
-# Chua’s circuit · Research reports
+# Chua’s circuit studies
 
-## Predict a periodic orbit
+[Atlas](../README.md) · [Simulator](chua-simulator.md) · [FAQ](chua-faq.md) · [Programs](../research/README.md) · [Data](../results/README.md)
 
-Start with a branch, predict how its orbit moves when the circuit changes, then check the calculation. The numerical atlas illustrates the method on 34 reference orbits.
+Start with [the equations](chua-faq.md#circuit-parameters) or [a four-peak orbit](../research/chua_layer_atlas/README.md#one-forecast-from-scratch). The program and data indexes follow the same six topics. The [verification guide](research-guide.md) distinguishes simulations, interval certificates and mathematical deductions.
 
-| I want to… | Start here |
+[Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
+
+## Orbit prediction
+
+| Question | Read |
 |---|---|
-| See what a prediction looks like | [Change the circuit in the browser](https://griboedow.github.io/research/chua-gpu-atlas/#explore) · [An 85-peak test](../README.md#a-test-with-85-peaks) |
-| Calculate a new example | [From a trial crossing](../results/chua-layer-forecast/README.md#start-with-one-orbit) · [From an integer itinerary](../results/chua-layer-forecast/README.md#start-with-integer-input-only) |
-| Follow the proof | [Branch selection and Taylor prediction](chua-layer-forecast.md) · [Bounds in terms of peak count](chua-orbit-bounds.md) · [Coverage and finite counts](chua-finite-census.md) |
-| Identify a knot | [Voltage crossings](../research/chua_layer_atlas/VOLTAGE.md) · [Certified diagram of an orbit](../research/chua_layer_atlas/ISOTOPY.md) · [Several orbits together](../research/chua_layer_atlas/LINKS.md) |
-| Check the evidence | [Predictions and errors](../results/chua-layer-forecast/README.md) · [When a target disappears](../research/chua_layer_atlas/FOLD.md) · [How to interpret window widths](../research/chua_layer_atlas/WINDOWS.md) |
-| Compare the original examples | [34 illustrated cards](chua-layer-cards.md) · [Numerical atlas](chua-refined-atlas.md) · [Orbit gallery](chua-family-gallery.md) |
+| What does it mean to predict a layer? | [Choose a branch, solve the matching equations and predict β](chua-layer-forecast.md) |
+| What if I know only the peak count? | [Find candidates](../results/chua-peak-search/README.md) · [Two solutions with the same itinerary](chua-layer-forecast.md#choosing-a-branch) |
+| What can be proved for arbitrary peak counts? | [Bounds on flights, periods and states](chua-orbit-bounds.md) · [When a finite census is possible](chua-finite-census.md) |
+| How accurate is the forecast? | [38 original tests and 49 stress tests](../results/chua-layer-forecast/README.md#high-precision-forecasts) · [What the window endpoints mean](../research/chua_layer_atlas/WINDOWS.md) |
+| Where does continuation fail? | [Follow the attracting orbit to the turn](../research/chua_layer_atlas/BRANCH.md) · [Second calculation](../research/chua_layer_atlas/CONTINUATION.md) · [Local bounds](../research/chua_layer_atlas/APPROACH.md) · [Fold proof](../research/chua_layer_atlas/FOLD.md) |
 
-## Analytical predictions
+## Knots and links
 
-| Question | Result |
-|---|---|
-| Which circuit parameters exclude sustained oscillations for any diode law? | [Exact convergence criterion, boundary sinusoid and a basin bound](chua-global-relaxation.md) |
-| Can the parent cycle predict the sign and size of a daughter’s mean voltage? | [Flip coefficients and tests on three families](chua-symmetry-dc.md) |
-| Which voltage harmonics follow from the diode crossings alone? | [Exact Fourier coefficients and a high-frequency power law](chua-diode-spectrum.md) |
-| At what amplitude does a slowly swept orbit reach the fold coordinate? | [Five tests of a finite-rate correction](chua-dynamic-fold.md) |
+- **One orbit.** [Predicting a knot from a word](chua-word-prediction.md) · [Reading a diagram from voltage](../research/chua_layer_atlas/VOLTAGE.md) · [From the exact flow to a polygon](../research/chua_layer_atlas/ISOTOPY.md).
+- **Several orbits.** [Four coexisting cycles](chua-linked-attractors.md) · [Search for linked pairs](chua-link-search.md) · [S02/S08 certificate](chua-link-certificate.md) · [Two daughter pairs classified directly](../research/chua_layer_atlas/LINKS.md).
+- **Visual reference.** [Numerical knot atlas](chua-knot-atlas.md) · [34 illustrated cards](chua-layer-cards.md).
 
-## Hidden attractors and circuit experiments
+## Numerical atlas
 
-| Question | Analysis | Data |
-|---|---|---|
-| Can component tolerances explain the measured saddle period? | [Saddle-cycle period in Chua’s circuit](chua-saddle-period.md) | [Interval bounds and voltage traces](../results/chua-saddle-period/) |
-| How does precharge set the time spent near a saddle? | [Residence near a saddle cycle](chua-saddle-residence.md) | [Voltage forecasts and checks](../results/chua-saddle-residence/) |
-| Which starts tolerate component variation? | [Capacitor precharge](chua-precharge.md) | [Settings and outcomes](../results/chua-precharge/) |
-| Which periodic attractors coexist at a given setting? | [Three hidden cycles at positive loss](chua-explicit-hidden.md) | [Interval certificates](../results/chua-explicit-hidden/) |
-| Can startup jitter be distinguished from continuing noise? | [Residence distributions](../results/chua-residence-noise/README.md) | [Exit counts](../results/chua-residence-noise/counts.csv) |
+- **What the layers show.** [Early census](chua-layer-census.md) · [Branch bifurcations](chua-layer-bifurcations.md) · [Refined meshes](chua-refined-atlas.md) · [Orbit gallery](chua-family-gallery.md) · [Overlaps](chua-overlap-geometry.md).
+- **What changes with the diode.** [Slope plane](chua-slope-plane.md) · [Volumes](chua-slope-volumes.md) · [Continued families](chua-slope-families.md) · [Refined sheets and contacts](chua-slope-refinement.md).
+- **How thin windows arise.** [Earlier forecasts](chua-layer-prediction.md) · [Return geometry](chua-return-geometry.md) · [Three sequences](chua-return-families.md) · [Nested returns](chua-nested-returns.md) · [Local passage times](chua-fold-passage.md).
 
-## Periodic windows and parameter space
+## Stability and coexistence
 
-- [Predicting knots and peak counts from a word](chua-word-prediction.md) · [Verified parameters by peak count](../results/chua-peak-search/README.md).
-- [Local passage times outside three periodic windows](chua-fold-passage.md) · [Recovering the state from one voltage channel](chua-voltage-reconstruction.md).
-- [Branch bifurcations](chua-layer-bifurcations.md), [early census](chua-layer-census.md), [overlapping families](chua-overlap-geometry.md).
-- [Thin-window forecasts](chua-layer-prediction.md), [return geometry](chua-return-geometry.md), [comparison across three families](chua-return-families.md), [nested returns](chua-nested-returns.md).
-- Diode slopes: [plane](chua-slope-plane.md), [sampled volumes](chua-slope-volumes.md), [continued families](chua-slope-families.md), [refined sheets and contacts](chua-slope-refinement.md).
-- [Knot atlas](chua-knot-atlas.md), [linked attracting pairs](chua-link-search.md), [proof for the S02/S08 pair](chua-link-certificate.md), [four-cycle unlink](chua-linked-attractors.md).
-- [Original parameter surveys](experiment-notes.md), [large-parameter scaling experiments](chua-scaling-research.md), [scaling equations](chua-scaling-structure.md), [switching thresholds on the large-α trace](chua-fiber-switching.md).
+- **Can oscillations persist?** [Convergence criterion for general diode laws](chua-global-relaxation.md) · [Global convergence sector](chua-hidden-boundary.md).
+- **Which starts reach a cycle?** [Accessibility](chua-accessibility.md) · [A local basin boundary](chua-basin-and-coexistence.md) · [Impulse thresholds](chua-prediction-and-hidden-coexistence.md) · [Pulses and robustness](chua-excitation-robustness-prediction.md).
+- **How many cycles can coexist?** [Window accumulation](chua-infinity-certificate.md) · [Proof audit](chua-coexistence-audit.md) · [Infinite hidden coexistence](chua-hidden-infinity-certificate.md) · [Claim-by-claim review](chua-review-guide.md).
 
-## Basins, excitation and proofs
+## Circuit experiments
 
-- [Equilibrium exclusion and cycle accessibility](chua-accessibility.md), [global convergence sector](chua-hidden-boundary.md), [local basin separator](chua-basin-and-coexistence.md).
-- [Window accumulation](chua-infinity-certificate.md), [coexistence proof audit](chua-coexistence-audit.md), [infinite hidden periodic coexistence](chua-hidden-infinity-certificate.md).
-- [Excitation thresholds and slope forecasts](chua-prediction-and-hidden-coexistence.md), [pulses, component robustness and further forecasts](chua-excitation-robustness-prediction.md).
+- **From a voltage trace.** [Reconstruct the other coordinates](chua-voltage-reconstruction.md) · [Mean at symmetry breaking](chua-symmetry-dc.md) · [Harmonics from diode crossings](chua-diode-spectrum.md).
+- **With inductor loss.** [Three hidden cycles](chua-explicit-hidden.md) · [Precharge](chua-precharge.md) · [Measured and predicted periods](chua-saddle-period.md) · [Residence near a saddle](chua-saddle-residence.md) · [Jitter and continuing noise](../results/chua-residence-noise/README.md).
 
-[Study outline](research-guide.md) · [Definitions](terminology.md) · [Methods](methods.md) · [Reviewing the proofs](chua-review-guide.md) · [Data index](../results/README.md)
+## GPU surveys and scaling
+
+- **Reproduce the surveys.** [OpenCL installation and methods](methods.md) · [Survey programs](../survey/README.md) · [Original experiments](experiment-notes.md).
+- **Explore large α.** [Numerical scaling](chua-scaling-research.md) · [Limiting equations](chua-scaling-structure.md) · [Switching thresholds](chua-fiber-switching.md) · [Finite-rate fold delay](chua-dynamic-fold.md).
+
+[Terminology](terminology.md) · [Verification guide](research-guide.md) · [Formal results](../formal/README.md) · [Where other dynamical systems moved](research-transfer.md)

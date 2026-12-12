@@ -185,6 +185,17 @@ def main():
                                   'results/chua-scaling/scout.npz', 'results/original/classic_scan.json',
                                   'docs/chua-scaling-structure.md', 'docs/chua-scaling-research.md', 'docs/chua-layer-bifurcations.md'])
     paths.add(ROOT/'CITATION.cff')
+    # Include the branch solver, its published tests and the survey modules.
+    # Limit discovery to tracked files so that local runs and compiled helpers
+    # never enter the manifest. Stage new files before regenerating it.
+    sources = [
+        'docs/*.md', 'data/illustrations/README.md', 'survey/',
+        'research/chua_layer_atlas/', 'research/chua_word_prediction/',
+        'research/chua_peak_search/', 'results/chua-layer-forecast/',
+        'results/chua-word-prediction/', 'results/chua-peak-search/',
+    ]
+    listed = subprocess.check_output(['git', 'ls-files', '-z', '--', *sources], cwd=ROOT)
+    paths.update(ROOT / name for name in listed.decode('utf-8').split('\0') if name)
     data=dict(created_utc=datetime.now(timezone.utc).isoformat(),base_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
         sha256={p.relative_to(ROOT).as_posix():digest(p) for p in sorted(paths)},
         text_hash_normalization='CRLF is converted to LF for .py, .cl, .txt, .md, .json, .html, .csv, .js, .cjs, .svg, .lean, .toml, .yml, .ps1, .log, .cff and lean-toolchain; binary files are unchanged.',

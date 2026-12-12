@@ -1,5 +1,7 @@
 # Knot types of the reference periodic orbits
 
+**Later verification.** The [interval construction](../research/chua_layer_atlas/ISOTOPY.md) connects each reconstructed orbit to a new integer polygon. This report preserves the original sampling tests.
+
 The 34 reference cycles in the extended atlas have **five numerically identified knot types**. Twenty-three are unknots; eleven are nontrivial knots. The tested 15 → 25 → … → 85 peak sequence consists entirely of unknots. Thus, the mechanism that increases the period and creates progressively thinner stability windows does not, in these eight examples, increase knot complexity.
 
 The [linked-pair study](chua-link-search.md) subsequently tests how different attracting cycles sit together at identical parameters. It finds three non-split numerical pairs, including two pairs near symmetry breaking of knotted cycles. Individual knot types alone do not determine this mutual arrangement.

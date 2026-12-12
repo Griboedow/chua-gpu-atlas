@@ -8,7 +8,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from report import style
-from explore_expanded import ROOT,OUT
+from .explore_expanded import ROOT,OUT
 from run import save_json
 
 def candidates(data):

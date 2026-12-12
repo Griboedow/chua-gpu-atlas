@@ -16,7 +16,7 @@ from plotly.subplots import make_subplots
 from report import style, COLORS
 from run import save_json
 
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"outputs"/"detailed"
 
 def load(name):

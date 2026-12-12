@@ -1,6 +1,6 @@
 # Linked pairs of coexisting Chua attractors
 
-**Three tested pairs of attracting periodic motions have non-split joint diagrams, although every pair has linking number zero.** Their existence, distinctness and attraction are certified by interval arithmetic. A subsequent interval calculation proves that the exact S02/S08 cycles form a non-split link. For the two daughter pairs, the topological evidence comes from reconstructed polygons. [S02/S08 isotopy certificate](chua-link-certificate.md)
+**Three tested pairs of attracting periodic motions have non-split joint diagrams, although every pair has linking number zero.** Their existence, distinctness and attraction are certified by interval arithmetic. A subsequent interval calculation proves that the exact S02/S08 cycles form a non-split link. A [direct calculation from the flow](../research/chua_layer_atlas/LINKS.md) identifies both daughter pairs as zero-framed parallels of knotted curves at the recorded settings. [S02/S08 isotopy certificate](chua-link-certificate.md)
 
 Imagine making a closed wire along each of two possible long-term motions. Each wire may already be knotted. The new question is whether the two wires can be separated from each other without cutting them. For the three configurations below, the reconstructed wires cannot be separated. These are alternative motions of the same autonomous system at the same parameters, not interacting oscillators.
 
@@ -128,7 +128,7 @@ A conditional explanation is available. Suppose both daughters are disjoint, one
 
 In plain terms: splitting one knotted motion into two nearby alternatives can leave two closed strands following the same knotted route. Counting signed winding between them can give zero while the shared knotted route prevents separation. This construction would explain why the successful daughter search differs from the nine split reference pairs.
 
-We have not certified the normal graph, the embedded annulus or its continuation to either witness. This is a proposed mechanism, supported by the branch construction and the independent diagram calculation. A next proof would enclose a common tubular neighbourhood and control the two normal sections. For S02/S08, which are different families, the daughter-annulus explanation is not asserted.
+The [diagram constructed from the flow](../research/chua_layer_atlas/LINKS.md) proves the existence of an embedded annulus for each daughter pair at its recorded parameter point. Whether the two daughters form normal graphs over the specific parent and how an annulus continues along the branch remain open. For S02/S08, which are different families, the daughter-annulus explanation is not asserted.
 
 ## 7. Relation to the atlas and remaining questions
 

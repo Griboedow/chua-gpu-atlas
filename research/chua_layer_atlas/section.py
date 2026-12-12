@@ -5,6 +5,7 @@ interval proof is reported. See docs/chua-layer-forecast.md for coverage.
 """
 
 import argparse
+from fractions import Fraction
 import json
 
 from flint import arb as b
@@ -156,13 +157,29 @@ def parameter_grid(K, level, box, **options):
         yield from visit([])
 
 
+def circuit_offsets(text):
+    """Keep the supplied numbers exact when translating absolute settings."""
+    try:
+        alpha, inner, outer = map(Fraction, text.split(","))
+    except (ValueError, ZeroDivisionError) as err:
+        raise argparse.ArgumentTypeError("expected alpha,m0,m1 as decimals or fractions") from err
+    if alpha <= 0 or outer == -1:
+        raise argparse.ArgumentTypeError("this solver needs alpha > 0 and m1 != -1")
+    return [str(alpha - 9), str(inner + Fraction(8, 7)), str(outer + Fraction(5, 7))]
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("K", type=int)
     p.add_argument("beta")
     p.add_argument("y")
     p.add_argument("z")
-    p.add_argument("--offsets", nargs=3, default=["0"] * 3)
+    settings = p.add_mutually_exclusive_group()
+    settings.add_argument("--offsets", nargs=3, default=["0"] * 3)
+    settings.add_argument(
+        "--circuit", dest="offsets", type=circuit_offsets, metavar="ALPHA,M0,M1",
+        help="Absolute lossless settings, e.g. --circuit=9,-8/7,-5/7",
+    )
     p.add_argument("--level", type=int, default=50)
     p.add_argument("--start", choices=(-1, 1), type=int, default=1)
     args = p.parse_args()

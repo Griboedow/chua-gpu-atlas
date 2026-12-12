@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 import hashlib
 import json
 
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 
 def sha256(path):
     with path.open("rb") as stream:

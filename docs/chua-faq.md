@@ -1,0 +1,139 @@
+# Chua’s circuit FAQ
+
+How do you get a double scroll, find a periodic orbit or tell which knot it forms? Start with a simulation, then use the atlas to check what the picture suggests.
+
+[Run the simulator](chua-simulator.md) · [Browse 34 orbits](chua-layer-cards.md#choose-a-family) · [Predict a layer](chua-layer-forecast.md)
+
+| Choose a topic | Questions |
+|---|---|
+| [Circuit parameters](#circuit-parameters) | Equations, diode slopes, units and component values |
+| [Running a simulation](#running-a-simulation) | Double scroll, zero start, chaos and coexisting attractors |
+| [Periodic orbits and layers](#periodic-orbits-and-layers) | Period, peaks, returns, symmetry, stability and window width |
+| [Knots and links](#knots-and-links) | Comparing shapes and reconstructing a curve from voltage |
+| [Predictions and evidence](#predictions-and-evidence) | Choosing a branch, checking a forecast and understanding its limits |
+
+## Circuit parameters
+
+### What is Chua’s circuit?
+
+Chua’s circuit couples two capacitors, an inductor, a resistor and a nonlinear element called Chua’s diode. It can produce steady voltages, repeating oscillations or chaotic motion. In the atlas, $x$ and $y$ are scaled capacitor voltages and $z$ is a scaled inductor current. One point $(x,y,z)$ specifies the state. Its path through three dimensions is the phase portrait.
+
+### Which equations does the simulator use?
+
+$$
+\dot x=\alpha[y-x-h(x)],\qquad
+\dot y=x-y+z,\qquad
+\dot z=-\beta y-\gamma z.
+$$
+
+The diode law is $h(x)=m_1x+(m_0-m_1)\operatorname{clip}(x,-1,1)$. Clipping limits the last factor to the interval $[-1,1]$. The current is continuous as the slope changes at $x=\pm1$.
+
+### What do α, β, γ, m₀ and m₁ mean?
+
+| Parameter | Meaning | Classical example |
+|---|---|---|
+| $\alpha=C_2/C_1$ | Capacitance ratio | $9$ |
+| $\beta=R^2 C_2/L$ | Sets how strongly the second voltage drives the current | $100/7$ |
+| $\gamma=R R_L C_2/L$ | Damping from the coil resistance $R_L$ | $0$ |
+| $m_0$ | Diode slope inside the breakpoints | $-8/7$ |
+| $m_1$ | Diode slope outside the breakpoints | $-5/7$ |
+
+Here $R$ couples the capacitors and $L$ is the inductance. Both slopes are dimensionless. A paper that defines its nonlinear function as $x+h(x)$ quotes slopes **one larger** than these. [Parameter conventions](methods.md#equations-and-parameter-conventions)
+
+### How do I convert an orbit to volts and seconds?
+
+Multiply $x$ and $y$ by the first diode breakpoint voltage $B$ and the period by $R C_2$. In the [precharge experiment](chua-precharge.md#component-map-and-the-second-diode-breakpoint), the current convention gives $I_L=-Bz/R$. That hardware model includes another pair of breakpoints at large voltages. Check the [period and tolerance comparison](chua-saddle-period.md) before applying a prediction to a device.
+
+## Running a simulation
+
+### How do I get a double scroll?
+
+Use the classical values above and start at $(0.7,0,0)$. Try discarding 200 time units and plotting the next 80 in the [simulator](chua-simulator.md). Look for turns around one lobe followed by a switch to the other. To search nearby, hold the other four parameters fixed and vary $\beta$ between 14 and 14.7. A coarse sweep can miss narrow periodic windows.
+
+### Why does a zero start give a flat line?
+
+The origin is an equilibrium. All three derivatives vanish there, even when a small perturbation would grow. Try a nonzero start. At the classical settings there are also equilibria at $(1.5,0,-1.5)$ and its negative.
+
+### How do I find all equilibria for my settings?
+
+For $\alpha,\beta>0$ and $\gamma\ge0$, set all three derivatives to zero. Intersect the diode graph with the line $h(x)=-\beta x/(\beta+\gamma)$. Each intersection gives $y=\gamma x/(\beta+\gamma)$ and $z=y-x$. If a line segment coincides with the diode graph, every point along it yields an equilibrium.
+
+### Does a double scroll prove chaos?
+
+No. Periodic orbits can also visit both lobes. Compare a longer trace, several starting states and a finer integration. A positive finite-time Lyapunov exponent measures growth of small perturbations over the observed interval. A transient can produce this signal too. [Survey tests and limitations](methods.md#numerical-method-and-interpretation)
+
+### Can the same circuit produce three different oscillations?
+
+Yes. Set $\alpha=8.41$, $\beta=12.23$, $\gamma=0.0435$, $m_0=-1.366$ and $m_1=-0.12$. Change only the initial state.
+
+| Start $(x,y,z)$ | Attracting cycle | Approximate period |
+|---|---|---:|
+| $(0.55,-0.36,0)$ | Right lobe | 2.08431 |
+| $(-0.55,0.36,0)$ | Left lobe | 2.08431 |
+| $(-10.65,-10.05,0)$ | Both lobes | 1.94374 |
+
+Each attractor has its own **basin**, the set of starts that approach it. All three are **hidden**. Their basins avoid a neighborhood of every equilibrium. [Proof and initial voltage ranges](chua-explicit-hidden.md)
+
+### Can I rule out oscillations without simulating?
+
+For example, at $\alpha=9$ and $\gamma=0$, every bounded trajectory approaches the equilibrium set if $\beta>25$, for every locally Lipschitz memoryless diode law. Below that threshold the answer can depend on the diode. [General criterion including coil loss](chua-global-relaxation.md)
+
+## Periodic orbits and layers
+
+### How do I measure the period?
+
+Find the shortest time $T>0$ after which the entire nonconstant state repeats. Look for repeated crossings of a plane in the same direction with the same two remaining coordinates. Check several repetitions. Nearly matching values suggest a period. The [orbit solver](../results/chua-layer-forecast/README.md#start-with-one-orbit) checks closure using the equations between diode switches.
+
+### Why can one period contain several peaks and returns?
+
+The cards count local maxima of $x$ and upward crossings of $x=0$ separately. [P85](chua-layer-cards.md#p85) has **85 peaks and 17 upward crossings** in one full period. A solver may instead use outward crossings of $x=1$ or $x=-1$ to locate a particular orbit.
+
+### Why do some orbits have a mirror partner?
+
+The equations are unchanged under inversion of the entire motion. On a symmetric orbit the inverted state occurs half a period later, so the mean voltage is zero. Otherwise inversion gives a distinct orbit. [What happens at symmetry breaking](chua-symmetry-dc.md)
+
+### What does the stability number ρ tell me?
+
+The two transverse Floquet multipliers describe how nearby displacements change over one full period. The larger of their absolute values is $\rho$. If $\rho<1$ the cycle attracts locally. If $\rho>1$ it is unstable. Equality needs further analysis. The cards use a [specific choice of reference orbit](chua-layer-cards.md#reading-a-card) in each window.
+
+### What is the difference between a window, a layer and a sheet?
+
+A **window** is an interval of periodic attraction along a line in parameter space. A **layer** shows samples of a family’s stability region as other parameters vary. A **sheet** joins selected samples. To measure a window’s width, [follow the same orbit in both directions in β](../research/chua_layer_atlas/WINDOWS.md) to its stability boundaries. The thickness of the drawing has no numerical meaning.
+
+## Knots and links
+
+### Do 25 peaks identify a particular knot?
+
+Compare [A01](chua-layer-cards.md#a01) and [A04](chua-layer-cards.md#a04). Both have 25 peaks and five upward returns. A01 is an unknot, deformable into a circle without self-intersection. A04 is a $(2,5)$ torus knot. The knot belongs to the closed curve in state space.
+
+### How can I identify a knot from my orbit?
+
+First verify a full cycle. The [polygon calculation](../research/chua_layer_atlas/ISOTOPY.md) checks that the exact curve can be deformed into a polygon without crossings in space. Its planar diagram records which strand passes over the other. The diagram specifies the knot even when software cannot supply a short name.
+
+### Can one voltage channel be enough?
+
+Yes, given a periodic signal with the correct period and circuit parameters. [Reconstruct the other two coordinates](chua-voltage-reconstruction.md) or use [voltage extrema and crossing speeds](../research/chua_layer_atlas/VOLTAGE.md) under the stated separation tests. Closely spaced strands make measurement error important.
+
+### Can two attracting orbits be linked?
+
+Yes. At one shared circuit setting the [S02 and S08 cycles](chua-link-certificate.md) cannot be separated by a sphere, even though their linking number is zero.
+
+## Predictions and evidence
+
+### What must I supply to predict a layer?
+
+Choose a circuit and an orbit branch. A small region around a crossing into $x>1$ or $x<-1$ can distinguish the desired solution. Even **identical parameters, peak counts and switching sequences** can give [two different periods](chua-layer-forecast.md#choosing-a-branch). The [prediction rule](chua-layer-forecast.md#the-rule) follows a selected branch locally as the circuit changes.
+
+### Why can a forecast stop while the orbit still attracts?
+
+One way to choose a point in a window is to keep a return multiplier fixed and solve for $\beta$. In [one verified example](../research/chua_layer_atlas/BRANCH.md) that curve turns at **43.725085%** of the requested change. The orbit still attracts, but following that same choice continuously would require reversing the change.
+
+### How accurate is a prediction?
+
+Check the error bound for that individual test. The [high-precision comparison](../results/chua-layer-forecast/README.md#high-precision-forecasts) records the prediction before checking the destination with interval arithmetic. Its bounds apply to the full saved numbers at the tested endpoints. Intermediate slider positions, browser simulations and physical devices have different error sources.
+
+### Does the atlas cover every orbit?
+
+The [34 cards](chua-layer-cards.md) illustrate a general method. The classical parameter line has [infinitely many attracting windows](chua-infinity-certificate.md). For a [specified parameter box](chua-orbit-bounds.md), a refining search eventually covers each attracting cycle satisfying the [regularity conditions](chua-layer-forecast.md#coverage-theorem-and-its-limits). There is no known last search level. How all layers connect globally remains open.
+
+[Atlas overview](../README.md) · [Research reports](README.md) · [Definitions](terminology.md) · [Code](../research/README.md) · [Data](../results/README.md)

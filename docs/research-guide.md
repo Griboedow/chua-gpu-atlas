@@ -6,9 +6,9 @@
 2. [Compare the 34 illustrated cards](chua-layer-cards.md) with the [reconstructed orbits](../results/chua-layer-forecast/cards.json). The [numerical atlas](chua-refined-atlas.md) shows the original sampling of these families.
 3. [Reproduce the forecasts](../results/chua-layer-forecast/README.md#reproduce-the-comparison) at new parameter settings. For the limits of the method, see [coverage and its hypotheses](chua-layer-forecast.md#coverage-theorem-and-its-limits).
 
-The [analytical reports](README.md#analytical-predictions) derive a diode-independent convergence criterion, branch-specific mean voltages, Fourier harmonics and a finite-rate fold correction.
+The [analytical reports](README.md#stability-and-coexistence) derive a diode-independent convergence criterion, branch-specific mean voltages, Fourier harmonics and a finite-rate fold correction.
 
-The [positive-loss circuit studies](README.md#hidden-attractors-and-circuit-experiments) use published component and model settings to test startup voltages, saddle residence and simultaneous hidden cycles.
+The [positive-loss circuit studies](README.md#circuit-experiments) use published component and model settings to test startup voltages, saddle residence and simultaneous hidden cycles.
 
 The [claim-by-claim review guide](chua-review-guide.md) covers the earlier thin-window forecasts, excitation and hidden coexistence. It explains how to repeat the checks without modifying the published evidence.
 
@@ -16,16 +16,19 @@ The [terminology guide](terminology.md) distinguishes periodic orbits, their sta
 
 ## Studies and principal results
 
+The [simulator](chua-simulator.md) tests one initial state at a time. To check a claim about a periodic orbit, start from the interval calculations below. The [report index](README.md) organizes the studies by question.
+
 | Stage | Question and result | Report | Evidence |
 |---|---|---|---|
 | Predict a layer | All 34 reference cards are recovered. On a displaced parameter slice all 38 tested forecasts give attracting cycles at the printed β values. | [Prediction rule](chua-layer-forecast.md) | [Predictions and independent checks](../results/chua-layer-forecast/README.md) |
+| Follow the marker | In 49 further examples, 48 pass at the requested destination. The remaining marker reaches a strict maximum of the displacement while the orbit still attracts. | [Continuous branch](../research/chua_layer_atlas/BRANCH.md) | [Two interval covers](../research/chua_layer_atlas/CONTINUATION.md) |
 | Test whether an itinerary selects a branch | Two attracting cycles at identical parameters share the signed itinerary, entry ranks and peak count but have different periods. | [Branch selection](chua-layer-forecast.md) | [Interval separation](../results/chua-layer-forecast/split.json) |
 | Test joint topology at one parameter point | Four coexisting attracting cycles have unlinked pairs, triples and full configuration at all tested numerical resolutions | [Joint-link experiment](chua-linked-attractors.md) | [105 diagrams, Borromean controls and independent checks](../results/chua-linked-attractors/README.md) |
-| Find linked attracting pairs in other coexistence regions | Three pairs have non-split numerical diagrams. For S02/S08 an interval calculation also connects the exact pair to its diagram. | [Linked-pair search](chua-link-search.md) · [S02/S08 proof](chua-link-certificate.md) | [Diagrams and orbit certificates](../results/chua-link-search/README.md) · [Isotopy checks](../results/chua-link-certificate/certificate.json) |
+| Find linked attracting pairs in other coexistence regions | Three pairs have non-split numerical diagrams. The S02/S08 isotopy and the [two daughter links](../research/chua_layer_atlas/LINKS.md) have since been established at the recorded points. | [Linked-pair search](chua-link-search.md) · [S02/S08 proof](chua-link-certificate.md) | [Diagrams and orbit certificates](../results/chua-link-search/README.md) · [Isotopy checks](../results/chua-link-certificate/certificate.json) |
 | Test an additional level of return organization | Two 35-peak families organize six new 105/175/245-peak cycles; widths and periods pass, four locations miss | [Nested returns](chua-nested-returns.md) | [Forecasts, branch connections, negative controls and audits](../results/chua-nested-returns/README.md) |
 | Compare organizing returns | Two further sequences share period adding, concentrated contraction and a local quadratic return; six new peak counts agree, while the early width forecasts fail | [Three-sequence comparison](chua-return-families.md) | [Frozen forecasts, roots and independent controls](../results/chua-return-families/README.md) |
 | Relate width and transient response | One ten-member sequence links saddle residence, window width, transient amplification and companion separation; six prospective predictions agree within 0.5% | [Return geometry](chua-return-geometry.md) | [Forecasts, roots, returns and controls](../results/chua-return-geometry/README.md) |
-| Classify spatial knot types | Five numerical knot types among 34 references; all eight tested thin-sequence cycles are unknots; a coarse sampling failure is retained | [Knot atlas](chua-knot-atlas.md) | [Diagrams, refinements and controls](../results/chua-knot-atlas/README.md) |
+| Classify spatial knot types | Five numerical knot types among 34 references with a later [polygon certificate](../research/chua_layer_atlas/ISOTOPY.md) for each reconstructed motion, all eight tested thin-sequence cycles are unknots; a coarse sampling failure is retained | [Knot atlas](chua-knot-atlas.md) | [Diagrams, refinements and controls](../results/chua-knot-atlas/README.md) |
 | Extend excitation, robustness and prediction | Energy-based basin section; nonmonotone pulse excitation; four cycles throughout a parameter box; 24 new prospective window tests | [Extension report](chua-excitation-robustness-prediction.md) | [Data and checks](../results/chua-followup/extended-studies.md) |
 | Predict slope layers, quantify excitation and prove hidden coexistence | 48 held-out windows; seven certified impulse crossings; a second tangency and uniform hiddenness imply infinite hidden coexistence | [Combined study](chua-prediction-and-hidden-coexistence.md), [hidden-infinity proof](chua-hidden-infinity-certificate.md) | [Forecasts, certificates and controls](../results/chua-followup/README.md) |
 | Identify the layers | 32 sampled family sheets; periodic-orbit branch relationships, symmetry and behaviour | [Refined atlas](chua-refined-atlas.md) | [Atlas data](../results/chua-layer-atlas/) |
@@ -92,7 +95,7 @@ The large-α problem is separate from the infinitely many windows proved near β
 - `research/` contains continuation, analysis, interval and plotting programs.
 - `formal/` contains the pinned Lean project and its explicit verification scope.
 - `results/` contains settings, small datasets, certificates and checks. Each recent study has a reproduction guide.
-- The root scanner and OpenCL kernels support the original broad surveys.
+- The root scanner, OpenCL kernels and [survey tools](../survey/README.md) support the original broad surveys.
 - [Release v1.1.0](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0) supplies large historical arrays and offline HTML reports. It predates the recent layer studies.
 
 The [manifest](../results/chua-layer-atlas/manifest.json) hashes the finite atlas, subsequent studies and relevant programs. The frozen forecasts retain their original contents and commit. The [transfer record](research-transfer.md) documents the move of non-Chua work to a separate repository.

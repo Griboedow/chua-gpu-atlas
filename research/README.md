@@ -1,125 +1,90 @@
-# Research programs
+# Chua’s circuit · Programs
 
-## Predict a periodic orbit
+[Atlas home](../README.md) · [Research reports](../docs/README.md) · [Data and verification](../results/README.md) · [Reproduce a forecast](../results/chua-layer-forecast/README.md)
 
-The [layer forecast](../docs/chua-layer-forecast.md) starts with a circuit and a choice of orbit branch. Try one four-peak cycle on the outward section x = 1. Run from the repository root on Linux with Python 3.12 and assertions enabled.
+**Start with [one forecast from scratch](chua_layer_atlas/README.md#one-forecast-from-scratch).** Give the solver an approximate crossing. It finds a four-peak orbit, identifies its knot, predicts the new β after a change to the circuit and checks the prediction. This example runs on the CPU.
+
+[Orbit prediction](#orbit-prediction) · [Knots and links](#knots-and-links) · [Numerical atlas](#numerical-atlas) · [Stability and coexistence](#stability-and-coexistence) · [Circuit experiments](#circuit-experiments) · [GPU surveys and scaling](#gpu-surveys-and-scaling)
+
+## Orbit prediction
+
+The [solver guide](chua_layer_atlas/README.md) follows the [prediction rule](../docs/chua-layer-forecast.md) from a section crossing to a verified endpoint. To inspect just the orbit at a given β, run the following from the repository root on Linux with Python 3.12 and assertions enabled.
 
 ```sh
 python -m pip install -r research/chua_word_prediction/requirements.txt
 python research/chua_layer_atlas/section.py 4 14.227785 0.044048 -0.153682 --level 26 >/tmp/hit.json
-python research/chua_layer_atlas/card.py /tmp/hit.json --samples 96 --pd >/tmp/orbit.json
+python research/chua_layer_atlas/card.py /tmp/hit.json --pd
 ```
 
-[section.py](chua_layer_atlas/section.py) takes the peak count, β and a trial pair (y, z). [card.py](chua_layer_atlas/card.py) checks the orbit and returns the period, transverse spectral radius, waveform and knot diagram. In this example look for a period of about 9.56544, four peaks, one upward crossing of x = 0 and an unknot.
+[section.py](chua_layer_atlas/section.py) takes the peak count, β and trial coordinates $(y,z)$ on the outward section $x=1$. [card.py](chua_layer_atlas/card.py) reports a period near 9.56544, one upward crossing of $x=0$ per period and two inversion-related unknots. To use your own lossless circuit, pass the absolute settings to `section.py` as `--circuit=9,-8/7,-5/7`, replacing these values with α, m₀ and m₁. The [simulator](../docs/chua-simulator.md) supplies a trial crossing when it detects a repeat. Add `--samples 96` to `card.py` for 96 numerical samples per flight.
 
-To move the circuit, [atlas.py](chua_layer_atlas/atlas.py) predicts the new orbit on the chosen branch. The [reproduction guide](../results/chua-layer-forecast/README.md) shows how to reconstruct the [34 gallery examples](../docs/chua-layer-cards.md) from integer inputs, predict the effect of a parameter change and check the forecasts independently.
-
-## Other research programs
-
-Run programs from the repository root. The [research guide](../docs/research-guide.md) connects their scientific questions to reports and datasets.
-
-| Reproduce | Program |
+| Task | Programs and instructions |
 |---|---|
-| [Global convergence for every diode law](../docs/chua-global-relaxation.md) | [Classify parameters or replay the boundary and basin tests](chua_global_relaxation.py) |
-| [DC voltage at symmetry breaking](../docs/chua-symmetry-dc.md) | [Predict from the parent](predict_chua_symmetry_dc.py) · [Measure the daughters](check_chua_symmetry_dc.py) |
-| [Voltage spectrum from diode crossings](../docs/chua-diode-spectrum.md) | [Predict harmonics](predict_chua_diode_spectrum.py) · [Integrate the waveform](check_chua_diode_spectrum.py) |
-| [Finite-rate delay at the one-well fold](../docs/chua-dynamic-fold.md) | [Compute the section correction](predict_chua_section_delay.py) · [Check five new settings](check_chua_section_delay.py) |
-| [Long transients outside three periodic windows](../docs/chua-fold-passage.md) | [Measure fold passages](chua_fold_passage.py) |
-| [Exact link of two attracting cycles](../docs/chua-link-certificate.md) | [Certify the S02/S08 link](certify_chua_knot.py) |
-| [Well switching at large α](../docs/chua-fiber-switching.md) | [Compare frozen and observed thresholds](chua_fiber_switching.py) |
-| [One-voltage reconstruction](../docs/chua-voltage-reconstruction.md) | [Recover the state or replay the 34-family benchmark](chua_voltage_reconstruction.py) |
+| Find a cycle by peak count | [Search for candidates](chua_peak_search/search.py) · [Verify the examples](../results/chua-peak-search/README.md) |
+| Predict a new setting | [Generate starting points from integer inputs](chua_layer_atlas/seeds.py) · [Forecast and verify β and period](chua_layer_atlas/accuracy.py) · [Reproduce P85](../results/chua-layer-forecast/README.md#high-precision-forecasts) |
+| Locate a window | [Continue the chosen branch](chua_layer_atlas/atlas.py) · [Check the interpretation of the width](chua_layer_atlas/WINDOWS.md) · [Investigate a turning point](chua_layer_atlas/BRANCH.md) |
+| Compare [return maps](../docs/chua-return-geometry.md) | [Reconstruct the transverse response](study_chua_return_geometry.py) · [Check the gain and companion cycles](../results/chua-return-geometry/README.md) · [Compare three sequences](../docs/chua-return-families.md) and [replay their tests](../results/chua-return-families/README.md) |
+| Predict longer cycles | [Compute block returns](chua_block_return.py) · [Test nested returns](../docs/chua-nested-returns.md) · [Inspect the frozen predictions and misses](../results/chua-nested-returns/README.md) |
 
-## Experiments with inductor loss
+## Knots and links
 
-| Program | Calculation |
+A knot describes one orbit in state space. A link describes several orbits at the same circuit settings. The [exact diagram checks](chua_layer_atlas/ISOTOPY.md) connect the continuous trajectory to a polygon. The earlier projections use sampled trajectories.
+
+| Task | Programs and instructions |
 |---|---|
-| [observed_saddle_validate.py](observed_saddle_validate.py) | Replay the fixed voltage forecasts and check full-field integration. Pass `--figure` for the residence plot. |
-| [chua_saddle_period_bound.py](chua_saddle_period_bound.py) | Enclose the physical saddle period across the [measured component ranges](../docs/chua-saddle-period.md). |
-| [chua_precharge.py](chua_precharge.py) | Sweep precharge voltage and component settings in the diode model. |
-| [explicit_hidden_cycles.py](explicit_hidden_cycles.py) | Enclose the coexisting cycles and exclude neighborhoods of all three equilibria. |
-| [explicit_hidden_starts.py](explicit_hidden_starts.py) | Validate capture of capacitor-only initial states at the nominal setting. |
-| [chua_residence_noise.py](chua_residence_noise.py) | Compare first-exit counts for two sources of random displacement. |
+| Recover a knot | [Predict from a word](../results/chua-word-prediction/README.md) · [Use voltage ranks](chua_layer_atlas/VOLTAGE.md) · [Check the polygon](chua_layer_atlas/check_isotopy.py) |
+| Repeat the [numerical knot study](../docs/chua-knot-atlas.md) | [Reconstruct orbits](reconstruct_chua_knot_orbits.py) · [Extract diagrams](chua_knot_diagrams.py) · [Check sampling and invariants](../results/chua-knot-atlas/README.md) |
+| Search for [linked pairs](../docs/chua-link-search.md) | [Screen pairs](search_chua_links.py) · [Follow asymmetric daughters](probe_chua_knotted_daughters.py) · [Check the witnesses and diagrams](../results/chua-link-search/README.md) |
+| Certify a link | [Verify S02/S08](certify_chua_knot.py) · [Read the proof](../docs/chua-link-certificate.md) · [Construct joint diagrams directly from the flow](chua_layer_atlas/LINKS.md) |
+| Classify sublinks of [four coexisting cycles](../docs/chua-linked-attractors.md) | [Generate configurations](study_chua_linked_attractors.py) · [Compute Jones polynomials and Gauss integrals](chua_link_diagrams.py) · [Replay reductions and render the viewer](../results/chua-linked-attractors/README.md) |
 
-## Joint topology of coexisting cycles
+## Numerical atlas
 
-`study_chua_linked_attractors.py` reconstructs four cycles at fixed exact parameters, generates analytic link controls and classifies every nonempty sublink. `chua_link_diagrams.py` extracts multi-component diagrams, tracks components, calculates exact Jones polynomials and independent Gauss integrals. `review_chua_linked_attractors.py` checks certified-root correspondence, independent ODE integration and all saved reductions. `plot_chua_linked_attractors.py` supplies static figures and an interactive component viewer. [Report](../docs/chua-linked-attractors.md) · [Reproduction and review](../results/chua-linked-attractors/README.md).
+The [refined atlas](../docs/chua-refined-atlas.md) samples stability regions of 32 families. Two later reference orbits bring the [illustrated gallery](../docs/chua-layer-cards.md) to 34 entries.
 
-`search_chua_links.py` screens inversion pairs and common-parameter overlaps; `probe_chua_knotted_daughters.py` follows asymmetric daughters of knotted cycles. `chua_link_invariants.py`, `chua_link_bracket.py` and `compare_chua_joint_jones.py` test joint topology with exact diagram invariants. `certify_chua_link_witnesses.py` certifies the attracting cycles, while `review_chua_link_search.py` and `audit_chua_link_algorithms.py` replay the evidence. `plot_chua_link_search.py` generates the figures and offline viewer using `chua_link_search_viewer.html`. [Three linked pairs](../docs/chua-link-search.md) · [Data and reproduction](../results/chua-link-search/README.md).
-
-The [extension programs](../results/chua-followup/extended-studies.md) add a plane and finite-pulse excitation scan, interval multiple shooting for four-cycle parameter boxes, correlated component images, and prospective slope predictions at new nodes. Their independent checks and retained failures are described with the data.
-
-## Return geometry and transient amplification
-
-`chua_block_return.py` implements high-precision event returns and block multiple shooting. `test_chua_nested_returns.py` freezes quadratic-map forecasts before searching near two 35-peak parents; `audit_chua_nested_returns.py` repeats roots and independently reconstructs the orbits. `analyze_chua_nested_returns.py` tests branch connections, block shadowing and negative controls; `sample_chua_nested_returns.py` records both the fixed-coordinate model errors and a separate moving-coordinate diagnostic. `review_chua_nested_returns.py` recomputes record checks, and `plot_chua_nested_returns.py` generates the four figures. [Report](../docs/chua-nested-returns.md) · [Reproduction and review](../results/chua-nested-returns/README.md).
-
-`test_chua_return_families.py` calibrates and freezes forecasts for two further sequences before searching. `audit_chua_return_families.py` supplies independent orbit, gain and nonlinear-return controls; `analyze_chua_return_families.py`, `review_chua_return_families.py` and `plot_chua_return_families.py` score all outcomes and produce the figures. [Comparison report](../docs/chua-return-families.md) · [Commands and review targets](../results/chua-return-families/README.md).
-
-`study_chua_return_geometry.py` reconstructs transverse propagators for the reference cycles; `refine_chua_transient_maxima.py` locally refines the sampled gain maxima. `study_chua_companion_saddles.py`, `analyze_chua_return_geometry.py` and `sample_chua_return_normal_form.py` test the same-parameter companion and the actual nonlinear return. `extend_chua_return_tests.py` retains frozen forecasts and solves the new 95/105-peak cycles. The independent checks, metric comparison, audit and plotting commands are listed in the [reproduction guide](../results/chua-return-geometry/README.md). [Report](../docs/chua-return-geometry.md).
-
-## Knot types of the reference cycles
-
-`reconstruct_chua_knot_orbits.py` refines the reference roots and samples aligned affine flights. `chua_knot_diagrams.py` extracts planar diagrams, computes Alexander polynomials by two methods and identifies selected standard summands. `analyze_chua_knots.py`, `check_chua_knot_sampling.py` and `review_chua_knots.py` record and replay the numerical controls; `plot_chua_knots.py` produces the figures and offline viewer. [Report](../docs/chua-knot-atlas.md) · [Commands and data](../results/chua-knot-atlas/README.md).
-
-`render_chua_layer_cards.py` joins the published mesh, reference motion and knot data into 34 static cards and the [gallery animation](../docs/chua-layer-cards.md). It checks the reference counts and data associations before rendering. [Fields and cards](../docs/chua-layer-cards.md) · [Reproduction](../results/chua-layer-cards/README.md).
-
-`encode_chua_layer_media.py` encodes the existing cards as lossless animated WebP and, with `--video`, an H.264 MP4 for pause and seeking. It verifies every WebP frame against its source PNG and decodes the complete video stream; the numerical records are unchanged.
-
-## Cross-parameter prediction, impulses and hidden coexistence
-
-`predict_chua_slope_sheets.py` separates calibration, frozen forecasts and endpoint searches. `study_chua_trigger.py` and `certify_chua_trigger.py` compute impulse crossings and verify their relation to the exact basin separator. `chua_interval_lobe.py` provides the second return geometry; `certify_chua_hidden_tangency.py` and `certify_chua_hidden_neighborhoods.py` verify the hypotheses for infinite hidden coexistence. `check_chua_followup.py` and `check_chua_hidden_tangency.py` use separate numerical implementations. The shared composition supports rational moving frames to reduce interval wrapping. [Reports and exact reproduction commands](../results/chua-followup/README.md).
-
-## Local basin and coexistence results
-
-`certify_chua_basin_separator.py` covers both saddle exit strips, with fixed-time flow enclosures at diode contacts. `check_chua_basin_proof.py` checks event derivatives, a rejected root and independent flow integrations. `audit_chua_local_results.py` checks coverage and the finite premises of both theorem arguments; `plot_chua_local_results.py` draws the figures. [Report](../docs/chua-basin-and-coexistence.md) · [Reproduction](../results/chua-basin-proof/README.md).
-
-## Periodic-attractor accessibility
-
-The follow-up [global-stability and basin study](../docs/chua-hidden-boundary.md) uses `derive_chua_global_sector.py`, `study_chua_hidden_boundary.py`, `certify_chua_basin_saddle.py`, `check_chua_hidden_boundary.py`, `check_chua_storage_formal.py` and `plot_chua_hidden_boundary.py`. These derive the storage identities, follow both cycles, certify saddle/sink roots, audit numerical evidence, check three Lean implications and draw the figures. [Commands and records](../results/chua-hidden-boundary/README.md).
-
-- `certify_chua_coexisting_cycles.py` validates four first-return sinks and distinguishes their orbits.
-- `certify_chua_hidden_cycle.py` encloses a periodic attractor and proves exclusion neighborhoods at all three equilibria.
-- `study_chua_stability.py` validates another hidden cycle, a common Lyapunov sector and local-stability predictions.
-- `check_chua_accessibility.py` independently checks all six cycles and repeated-precision enclosures.
-- `prepare_chua_accessibility.py`, `probe_chua_accessibility.py` and `check_chua_stability_prediction.py` reproduce the exploratory and finite-time numerical experiments.
-- `study_chua_circuit_constraints.py` constructs positive component values and tests nominal and perturbed lossy models.
-- `plot_chua_accessibility.py` produces the three figures from these records.
-
-[Report](../docs/chua-accessibility.md) · [Evidence and commands](../results/chua-accessibility/README.md)
-
-## Interval proof
-
-| Program | Purpose |
+| Task | Programs and instructions |
 |---|---|
-| `certify_chua_homoclinic_tangency.py` | Main interval certificate and shifted-box controls |
-| `chua_interval_map.py` | Affine event maps, implicit first/second derivatives, all-time path checks |
-| `chua_interval_connection.py` | Enclosed composition in coordinates following the saddle |
-| `certify_chua_saddle.py` | Local saddle, parameter derivatives and coordinate bounds |
-| `locate_chua_homoclinic_tangency.py` | Reconstruct the numerical center used by the certificate |
-| `check_chua_interval_derivatives.py` | Independent local derivative checks |
-| `check_chua_global_connection.py` | Independent 27-fold composition checks |
-| `plot_chua_infinity.py` | Figures from the recorded intervals and measured windows |
+| Rebuild the mesh | [Build the family registry](build_chua_family_registry.py) · [Refine sheets](refine_chua_sheets.py) · [Audit and regenerate the atlas](../results/chua-layer-atlas/README.md) |
+| Recover thin windows | [Freeze estimates](predict_chua_layers.py) · [Verify predictions](verify_chua_layer_predictions.py) · [Review the 75- and 85-peak searches](../results/chua-layer-prediction/README.md) |
+| Vary the diode slopes | [Scan sections](scan_chua_slope_plane.py) and [volumes](../docs/chua-slope-volumes.md) · [Continue families](continue_chua_slope_families.py) · [Check refinements and contacts](../results/chua-slope-refinement/README.md) |
+| Separate overlapping families | [Resolve symmetry partners](resolve_chua_overlap_geometry.py) · [Reproduce coexistence checks](../results/chua-overlap-geometry/README.md) |
+| Render the cards | [Join mesh, orbit and knot records](render_chua_layer_cards.py) · [Encode WebP or MP4](encode_chua_layer_media.py) · [Verify the frames](../results/chua-layer-cards/README.md) |
 
-[Proof and derivation](../docs/chua-infinity-certificate.md) · [Commands and evidence](../results/chua-layer-infinity/README.md)
+## Stability and coexistence
 
-## Coexistence audit and formal proof
+Use the [study guide](../docs/research-guide.md) to distinguish numerical controls, interval proofs and the implications checked in Lean. The interval calculations can run separately from the original GPU surveys.
 
-- `audit_chua_coexistence.py` recomputes the local tangency hypotheses at two precisions and rejects two shifted boxes.
-- `check_chua_formal.py` builds the [Lean project](../formal/README.md), checks the five declarations' axiom dependencies and runs rejection controls.
-- `check_chua_formal_local.ps1` runs that check on the Windows research workstation using tools, caches and temporary files on D:.
-- `plot_chua_proof_audit.py` draws the checked implications and remaining obligations from those records.
+| Task | Programs and instructions |
+|---|---|
+| Test [global convergence](../docs/chua-global-relaxation.md) | [Classify parameters and replay the boundary and basin tests](chua_global_relaxation.py) |
+| Check [accessibility](../docs/chua-accessibility.md) | [Enclose four cycles](certify_chua_coexisting_cycles.py) · [Exclude equilibrium neighborhoods](certify_chua_hidden_cycle.py) · [Check all six examples and component constraints](../results/chua-accessibility/README.md) |
+| Study the [global sector and basins](../docs/chua-hidden-boundary.md) | [Derive the storage identities](derive_chua_global_sector.py) · [Enclose the saddle](certify_chua_basin_saddle.py) · [Check identities and numerical results](../results/chua-hidden-boundary/README.md) |
+| Verify [window accumulation](../docs/chua-infinity-certificate.md) | [Enclose event maps](chua_interval_map.py) and [their composition](chua_interval_connection.py) · [Certify the tangency](certify_chua_homoclinic_tangency.py) · [Replay derivative and shifted-box controls](../results/chua-layer-infinity/README.md) |
+| Verify [local basin separation and coexistence](../docs/chua-basin-and-coexistence.md) | [Cover saddle exit strips](certify_chua_basin_separator.py) · [Audit the local hypotheses](audit_chua_local_results.py) · [Repeat the interval checks](../results/chua-basin-proof/README.md) |
+| Review the [coexistence argument](../docs/chua-coexistence-audit.md) | [Check the Lean project](../formal/README.md) with [check_chua_formal.py](check_chua_formal.py) · [Inspect axiom dependencies and rejection tests](../results/chua-proof-audit/README.md) |
+| Test hidden coexistence and excitation | [Certify a second tangency](certify_chua_hidden_tangency.py) and [uniform exclusion](certify_chua_hidden_neighborhoods.py) · [Reproduce impulse and slope predictions](../results/chua-followup/README.md) · [Check finite pulses and parameter boxes](../results/chua-followup/extended-studies.md) |
 
-[Audit report](../docs/chua-coexistence-audit.md) · [Evidence and reproduction](../results/chua-proof-audit/README.md)
+## Circuit experiments
 
-## Numerical studies
+| Task | Programs and instructions |
+|---|---|
+| Predict [saddle residence](../docs/chua-saddle-residence.md) | [Replay the voltage forecasts and full-field integration](observed_saddle_validate.py). Add `--figure` for the plot. |
+| Bound the [physical saddle period](../docs/chua-saddle-period.md) | [Vary the components over the measured ranges](chua_saddle_period_bound.py) |
+| Vary the [capacitor precharge](../docs/chua-precharge.md) | [Sweep launch voltages and component values](chua_precharge.py) · [Compare startup jitter and continuing noise](chua_residence_noise.py) |
+| Verify [three hidden cycles](../docs/chua-explicit-hidden.md) | [Enclose the cycles](explicit_hidden_cycles.py) · [Check capacitor-only starts](explicit_hidden_starts.py) |
+| Reconstruct the state from [one voltage trace](../docs/chua-voltage-reconstruction.md) | [Recover the other coordinates or replay the 34 examples](chua_voltage_reconstruction.py) |
+| Estimate the [mean voltage at symmetry breaking](../docs/chua-symmetry-dc.md) | [Predict from the parent](predict_chua_symmetry_dc.py) · [Measure the daughters](check_chua_symmetry_dc.py) |
+| Predict the [voltage spectrum](../docs/chua-diode-spectrum.md) | [Use diode crossings](predict_chua_diode_spectrum.py) · [Integrate the waveform](check_chua_diode_spectrum.py) |
 
-- `refine_chua_slope_atlases.py`, `check_chua_slope_refinement.py`, `study_chua_slope_grazing.py`, `check_chua_slope_branches.py` and `plot_chua_slope_refinement.py` reproduce the [refined slope volumes and contact study](../results/chua-slope-refinement/README.md).
+## GPU surveys and scaling
 
-- `predict_chua_layers.py`, `verify_chua_layer_predictions.py` and the associated precision, audit and plotting programs implement the [forecast protocol](../results/chua-layer-prediction/README.md).
-- The `refine_chua_*`, registry, gallery and atlas programs implement the [family refinement](../docs/chua-refined-atlas.md).
-- The `scan_chua_slope_*`, `continue_chua_slope_*` and associated checks resolve [slope sections and volumes](../docs/chua-slope-volumes.md).
-- `resolve_chua_overlap_geometry.py` and its checks implement the [symmetry and coexistence study](../results/chua-overlap-geometry/README.md).
-- `manifest_refined_chua_atlas.py --check` verifies the published file hashes.
+| Task | Programs and instructions |
+|---|---|
+| Repeat the parameter surveys | [Survey tools](../survey/README.md) · [OpenCL installation and runs](../docs/methods.md) · [Interpret the scans](../docs/experiment-notes.md) |
+| Follow the [quadratic scaling limit](../docs/chua-scaling-structure.md) | [Run the GPU survey](chua_scaling_gpu.py) · [Check the clock and CPU integrations](../docs/chua-scaling-research.md#reproduction-and-evidence) |
+| Test [well switching at large α](../docs/chua-fiber-switching.md) | [Compare frozen and observed thresholds](chua_fiber_switching.py) |
+| Study [passage near a fold](../docs/chua-fold-passage.md) | [Follow transients outside three windows](chua_fold_passage.py) · [Compute a section correction](predict_chua_section_delay.py) · [Check five settings](check_chua_section_delay.py) against the [finite-rate prediction](../docs/chua-dynamic-fold.md) |
 
-Older programs remain alongside their data so the earlier numerical stages can be reproduced. Exact per-study commands are given in the reports and results guides; the interval proof does not require rerunning the GPU surveys.
+### Check the published files
 
-The field-name consistency check, `python research/check_chua_schema.py`, compares the current records with their preceding Git publication. It verifies exact numerical values, array contents, mathematical blocks and local links, and writes its report under `.publication/`.
+Run `python research/manifest_refined_chua_atlas.py --check` from the repository root to verify the files listed in the [manifest](../results/chua-layer-atlas/manifest.json). For the historical field renaming, [check_chua_schema.py](check_chua_schema.py) compares records, arrays and mathematical blocks with earlier Git revisions. That audit needs the referenced history.

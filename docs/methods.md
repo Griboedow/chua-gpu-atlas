@@ -1,12 +1,14 @@
 # Methods and reproduction guide
 
-Run commands from the repository root. See the [main README](../README.md) for the study summary, figures and links to the reports and datasets.
+[Atlas](../README.md) · [GPU survey programs](../survey/README.md) · [Recorded results](../results/README.md#gpu-surveys-and-scaling)
 
-Python code, actual GPU results, and an offline interactive report for two standard Chua double-scroll parameter sets. The parameter survey runs through **PyOpenCL on a GPU**. There is no silent CPU fallback. OpenCL is supported by the installed NVIDIA driver; a separate CUDA toolkit is not required.
+Run the commands below from the repository root. The extended surveys use Python modules in the `survey` directory. They read and write the same `outputs/` tree as the original survey.
+
+The original survey studies two standard Chua double-scroll parameter sets. Its solver runs through **PyOpenCL on a GPU**. The NVIDIA driver used for the published runs supplied OpenCL without a separate CUDA toolkit.
 
 ## Open the results
 
-Open `outputs/index.html` in a modern browser. Keep `outputs/plotly.min.js` next to it. Everything is local; no CDN or server is needed. Rotate the phase portrait and parameter surface, switch between the three-seed intersection and union, inspect Lyapunov-colored points, and view categorical slices.
+To explore the saved survey without running the solver, extract the results archive from [release v1.1.0](https://github.com/Griboedow/chua-gpu-atlas/releases/tag/v1.1.0) into the repository root. Open `outputs/index.html` in a modern browser. Keep `outputs/plotly.min.js` next to it. All files load locally. Rotate the phase portrait and parameter surface, switch between the three-seed intersection and union, inspect Lyapunov-colored points, and view categorical slices.
 
 - `outputs/overview.png` contains the static overview.
 - `outputs/*_scan.npz`: every sampled parameter, per-seed classification and Lyapunov diagnostics.
@@ -97,14 +99,14 @@ The isosurface interpolates the **binary candidate mask** at 0.5. It does not dr
 ```powershell
 .\.venv\Scripts\python.exe run.py scan --grid 81 --output outputs/detailed
 .\.venv\Scripts\python.exe detail_analysis.py
-.\.venv\Scripts\python.exe run.py scan --config window_zoom.json --grid 41 --dt 0.005 --transient 600 --duration 1600 --output outputs/detailed
-.\.venv\Scripts\python.exe validate_details.py
-.\.venv\Scripts\python.exe detail_report.py
+.\.venv\Scripts\python.exe run.py scan --config survey/window_zoom.json --grid 41 --dt 0.005 --transient 600 --duration 1600 --output outputs/detailed
+.\.venv\Scripts\python.exe -m survey.validate_details
+.\.venv\Scripts\python.exe -m survey.detail_report
 ```
 
 The local zoom finds sheet-like regular windows inside the chaotic region. At the classical slopes and alpha=9, beta=14.32 has a repeating five-peak pattern; it differs from the original beta=100/7 by only 0.24%. At the second reference's slopes and alpha=15.6, beta=29 has a repeating six-peak pattern, while beta=32 supports two numerically persistent symmetric single-scroll chaotic attractors. DOP853 independently confirms the five- and six-peak patterns. These are recurrence diagnostics, not rigorous mathematical period proofs.
 
-`validate_details.py` also checks the GPU peak ring buffer against a retained trajectory, verifies the basin slice's central symmetry, and rechecks 256 stratified zoom nodes at dt=0.0025 with doubled durations: 252 retain their original category. `analysis_summary.json` records grid connectivity and seed robustness. Those statistics do not imply a fractal boundary, exhaustive basin coverage, or a rigorous existence region.
+`survey/validate_details.py` also checks the GPU peak ring buffer against a retained trajectory, verifies the basin slice's central symmetry, and rechecks 256 stratified zoom nodes at dt=0.0025 with doubled durations. Of those nodes, 252 retain their original category. `analysis_summary.json` records grid connectivity and seed robustness. Those statistics do not imply a fractal boundary, exhaustive basin coverage, or a rigorous existence region.
 
 `*_mesh.npz` exports triangular surfaces with vertex coordinates `(alpha,beta,m0)`. Marching cubes uses every grid node, no smoothing, no convex hull, and no artificial closure at the scan boundary. The local regular-window mesh uses a near-zero-LLE criterion for all starts; peak periodicity is verified on the central transect examples, not every mesh vertex. `detail_analysis.py` adds a small OpenCL event kernel to retain local maxima without transferring complete trajectories.
 
@@ -113,16 +115,16 @@ The local zoom finds sheet-like regular windows inside the chaotic region. At th
 `outputs/extent/index.html` shows a coarse point cloud well beyond the initial boxes, with both linear and logarithmic views. This section fixes m1=-5/7 throughout; it does not merge the slightly different m1 sections of the two original examples.
 
 ```powershell
-.\.venv\Scripts\python.exe explore_extent.py
-.\.venv\Scripts\python.exe validate_extent.py
-.\.venv\Scripts\python.exe extent_report.py
+.\.venv\Scripts\python.exe -m survey.explore_extent
+.\.venv\Scripts\python.exe -m survey.validate_extent
+.\.venv\Scripts\python.exe -m survey.extent_report
 ```
 
 The 32,768 scrambled Sobol points sample log(alpha), log(beta/alpha), and log(-1-m0), with alpha in [2,256], beta/alpha in [0.25,64], and -1-m0 in [0.003,7]. Three initial conditions include parameter-dependent neighborhoods of the outer equilibrium. The time step is grouped by the local rates; candidates are independently rerun at half the time step with a longer observation. The escape cutoff is 1000 because far-field attractors can be larger. The point cloud contains 2,249 candidates surviving both runs; it is not an interpolated solid or a guarantee that all sampled regions connect.
 
 The new `GPU.scan(..., initial_states=array)` option accepts a finite `(N,S,3)` array for parameter-dependent starts; ordinary shared seeds remain the default. A DOP853 check of the point-to-seed mapping is recorded in `paired_initial_state_check.json`.
 
-The original v1.0 `event_resolved_checks.json` files used a CPU routine that extrapolated one affine branch until a detected event. During the later expansion it failed at a distant point after a missed crossing. These records are retained for provenance, but their exponent values are not definitive references. `validate_extent.py` now uses the corrected full piecewise field and writes `full_field_checks.json`; the new expanded study has its own independent checks. No convergence certificate for the old full cloud is claimed.
+The original v1.0 `event_resolved_checks.json` files used a CPU routine that extrapolated one affine branch until a detected event. A missed crossing during the later expansion invalidated that reference at a distant point. The original records are preserved for provenance. Use `survey/validate_extent.py` for the corrected full piecewise field and `full_field_checks.json` for its results. The expanded study has its own independent checks. Convergence over the full original cloud remains unverified.
 
 The outer-equilibrium stability surface for m1=-5/7 is beta=5*alpha/7+10*alpha²/49. Every repeated candidate in this sample lies below it. This is a local linear stability result, not a proof that this surface exactly bounds global chaos. Candidates occur close to alpha=256 and m0=-8; no global closure or unboundedness follows from finite sampling. Only the m0<-1 continuation was explored.
 
@@ -131,16 +133,16 @@ The outer-equilibrium stability surface for m1=-5/7 is beta=5*alpha/7+10*alpha²
 The new section preserves the old data and uses `outputs/expanded/`. Its 16,384 scrambled Sobol points are uniform in log α, log(β/βcrit), and log(−1−m₀), where βcrit=5α/7+10α²/49. Ranges are [2,1024], [0.01,1.3], and [0.003,28], with m₁=−5/7. A rate-based sorting permutation groups similarly expensive trajectories on GPU lanes; it does not change the sampled points.
 
 ```bash
-python validate_adaptive.py
-python explore_expanded.py
-python validate_expanded.py
-python expanded_report.py
-python render_animations.py --kind expanded
+python -m survey.validate_adaptive
+python -m survey.explore_expanded
+python -m survey.validate_expanded
+python -m survey.expanded_report
+python -m survey.render_animations --kind expanded
 ```
 
-`explore_expanded.py --resume` reuses completed scout/verification files after verifying that their parameter indices match the requested Sobol sample. It does not resume an interrupted individual integration.
+`python -m survey.explore_expanded --resume` reuses completed scout/verification files after verifying that their parameter indices match the requested Sobol sample. It does not resume an interrupted individual integration.
 
-`adaptive_gpu.py` and `adaptive_kernels.cl` implement Dormand–Prince 5(4), with a separate clock for each trajectory and maximum scaled local error over all six state/tangent components. The tangent vector is normalized after every accepted step. Each kernel submission attempts at most 128 steps per trajectory. No fast-math flags are used. Steps are capped at min(0.1,0.5/√β); small accepted steps can cross diode kinks, so independent controls remain necessary.
+`survey/adaptive_gpu.py` and `survey/adaptive_kernels.cl` implement Dormand–Prince 5(4), with a separate clock for each trajectory and maximum scaled local error over all six state/tangent components. The tangent vector is normalized after every accepted step. Each kernel submission attempts at most 128 steps per trajectory. No fast-math flags are used. Steps are capped at min(0.1,0.5/√β); small accepted steps can cross diode kinks, so independent controls remain necessary.
 
 The scout uses rtol=10⁻⁶, atol=10⁻⁹, transient=100 and observation=200. All 1,950 candidate parameter tuples are recomputed from the same three original starts at rtol=10⁻⁸, atol=10⁻¹¹, transient=200 and observation=600; 1,832 retain a class-4 start. The escape cutoff is 10⁶. The largest recorded coordinate among accepted verification runs is about 17,466, comfortably below that operational cutoff. No numerical-failure statuses were returned.
 
