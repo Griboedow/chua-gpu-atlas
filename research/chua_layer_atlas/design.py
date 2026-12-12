@@ -8,6 +8,8 @@ from decimal import ROUND_DOWN, localcontext
 from decimal import Decimal as D
 from pathlib import Path
 
+from window_index import attach_window, enclosure, layer_windows
+
 RESULTS = Path(__file__).resolve().parents[2] / "results"
 INDEX = RESULTS / "chua-design/index.json"
 
@@ -19,11 +21,6 @@ def read(path):
 def table(path):
     with (RESULTS / path).open() as f:
         yield from csv.DictReader(f)
-
-
-def enclosure(s):
-    m, e = s.strip("[]").split(" +/- ")
-    return D(m) - D(e), D(m) + D(e)
 
 
 def clearance(beta, cert):
@@ -48,55 +45,6 @@ def places(s):
     return d + int(D("5e-" + str(d + 1)) > D(s))
 
 
-def layer_windows():
-    """Verified classical slices. The underlying proofs use three free controls."""
-    windows = {}
-    for folder in ("chua-join", "chua-symmetric"):
-        ids = {x["id"] for x in read(folder + "/barriers.json")}
-        rows = read(folder + "/classical.json")
-        if (
-            len(rows) != len(ids)
-            or {x["id"] for x in rows} != ids
-            or ids & windows.keys()
-        ):
-            raise ValueError("inconsistent chart list in " + folder)
-        for row in rows:
-            if (row["alpha"], row["h0"], row["h1"]) != ("9", "-9/7", "18/7"):
-                raise ValueError("expected classical controls for " + row["id"])
-            windows[row["id"]] = row
-    for alias in read("chua-global/aliases.json"):
-        if alias["word"] in windows:
-            windows[alias["card"]] = windows[alias["word"]]
-    return windows
-
-
-def attach_window(record, row):
-    """Check that the marker is strictly inside and that both width proofs agree."""
-    with localcontext() as c:
-        c.prec = 400
-        l, L = enclosure(row["beta_lower"])
-        h, H = enclosure(row["beta_upper"])
-        w, W = enclosure(row["width"])
-        if not (
-            record["symmetric"]
-            and L < D(record["beta"]) < h
-            and 0 < w <= W
-            and w <= H - l
-            and W >= h - L
-        ):
-            raise ValueError("inconsistent layer window " + record["id"])
-        if record["window"]:
-            a, z = enclosure(record["window"])
-            if z < w or W < a:
-                raise ValueError("disjoint width proofs for " + record["id"])
-        record.update(
-            window=row["width"],
-            window_chart=row["id"],
-            beta_lower=row["beta_lower"],
-            beta_upper=row["beta_upper"],
-        )
-
-
 def build():
     boxes = read("chua-robust/boxes.json")
     more = read("chua-robust/more.json")
@@ -107,7 +55,11 @@ def build():
     }
     proved = read("chua-width/verified.json")
     proved["P75"] = read("chua-contrast/contrast.json")["P75"]
-    layers = layer_windows()
+    layers = layer_windows(read)
+    peak_knots = read("chua-extended-knots/peaks.json")
+    diagrams = read("chua-extended-knots/jones.json")
+    if set(peak_knots) != {key for key in diagrams if key.startswith("K")}:
+        raise ValueError("incomplete named peak witnesses")
     fox = read("chua-contrast/fox75.json")
     if (
         fox["id"] != "K75"
@@ -170,13 +122,24 @@ def build():
             ):
                 raise ValueError("inconsistent window " + key)
             d.update(window=cert["width"], binary64_inside=cert.get("binary64_inside"))
+            if key in peak_knots:
+                proof = peak_knots.pop(key)
+                if proof["sha256"] != diagrams[key]["sha256"] or not proof["signature"]:
+                    raise ValueError("inconsistent knot proof " + key)
+                d.update(knot=proof["knot"], topology="certified")
             if key == "K75":
                 d.update(knot="nontrivial (Fox 5)", topology="nontrivial")
-            margin = clearance(d["beta"], cert)
-            if D(margin) > D(d["beta_radius"]):
-                d["beta_radius"] = margin
-        if key in layers:
-            attach_window(d, layers.pop(key))
+        row = layers.pop(key)
+        attach_window(d, row)
+        margin = clearance(
+            d["beta"],
+            {
+                "lower": {"beta": row["beta_lower"]},
+                "upper": {"beta": row["beta_upper"]},
+            },
+        )
+        if D(margin) > D(d["beta_radius"]):
+            d["beta_radius"] = margin
         if D(d["beta_radius"]) <= 0 or D(d["estimate"]) <= 0:
             raise ValueError(key)
         d.update(joint_places=places(d["radius"]), beta_places=places(d["beta_radius"]))
@@ -235,6 +198,7 @@ def build():
     if (
         layers
         or words
+        or peak_knots
         or len(result) != 538
         or len({d["id"] for d in result}) != len(result)
     ):
@@ -291,10 +255,14 @@ def search(
         if beta_only is not None and D(r["beta_radius"]) < beta_only:
             continue
         out.append(r)
-    metrics = {"joint": "radius", "beta": "beta_radius", "width": "estimate"}
-    return sorted(
-        out, key=lambda r: (-D(r[metrics[order]] or 0), -D(r["beta_radius"]), r["id"])
-    )
+
+    # Sort by the certified lower bound, then by the record's own clearance.
+    def score(r):
+        if order == "width":
+            return D(r["width_floor"])
+        return D(r["radius" if order == "joint" else "beta_radius"] or 0)
+
+    return sorted(out, key=lambda r: (-score(r), -D(r["beta_radius"]), r["id"]))
 
 
 def tolerance(s):

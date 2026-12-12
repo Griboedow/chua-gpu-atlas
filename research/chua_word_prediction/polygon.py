@@ -75,8 +75,14 @@ def diagram(row, samples=96, view=0):
     return integer_diagram(vertices(row, samples), view)
 
 
-def integer_diagram(xyz, view=0):
-    """Read an integer polygon with implicit closure, preserving handedness."""
+def integer_pd(xyz, view=0):
+    """Oriented PD tuples for a closed integer polygon, in traversal order.
+
+    Labels increase along the polygon, starting at zero on the edge after
+    the first crossing visit. Each tuple lists incident edges counterclockwise
+    beginning with the incoming underpass. The tuple order itself follows
+    the projection sweep. The empty list encodes one crossing-free circle.
+    """
     p = projection(xyz, view)
     n = len(p)
     seg = []
@@ -132,6 +138,12 @@ def integer_diagram(xyz, view=0):
     for x, y, flip in pairs:
         u, v = labels[x], labels[y]
         code.append(((u - 1) % m, (v - 1 + flip) % m, u, (v - flip) % m))
+    return code
+
+
+def integer_diagram(xyz, view=0):
+    """Read an integer polygon with implicit closure, preserving handedness."""
+    code = integer_pd(xyz, view)
     knot = Link(code)
     if code and len(knot.link_components) != 1:
         raise ValueError("PD encoding")

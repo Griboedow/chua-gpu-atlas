@@ -1,8 +1,8 @@
-# Width when one Chua family gives several windows
+# Chua stability windows by period, layer or β
 
 **Which width should I use?** For a specific attracting cycle, follow that cycle along the scan and take its stability interval. To measure how much of the scan admits *at least one* cycle of the family, take the union of the intervals. To count the available choices at each setting, add their lengths. These three quantities can differ even within one connected component of primitive sinks.
 
-For a [prediction by signed period or peak count](../chua-finite-width/README.md) the first calculator uses a certified family near a homoclinic tangency. It also shows exact decimal settings for selected periods. The window lookup gives the [two neutral boundaries](../chua-join/WIDTHS.md) for each of 129 complete layers on the classical scan. The final plot treats a different family, E09.
+For a [prediction by signed period or peak count](../chua-finite-width/README.md) the first calculator uses a certified family near a homoclinic tangency. It also shows exact decimal settings for selected periods. The [scan lookup](../chua-global/SCAN.md) gives both boundaries for 517 windows and tests exact decimal settings. Try [four coexisting cycles](../chua-quartet/README.md) or [change three controls](../chua-classical/README.md). The final plot shows how E09 develops multiple windows.
 
 For example, set $\gamma=0$, $\alpha=9+0.015a$, $m_0=-8/7+0.0015a$, $m_1=-5/7$ and vary $\beta$. At $a=0.724$ our continuation of **E09** gives both intervals below. The endpoints shown here are rounded. Full interval enclosures are in [arcs.json](arcs.json).
 

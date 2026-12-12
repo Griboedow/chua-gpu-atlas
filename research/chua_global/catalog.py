@@ -71,6 +71,26 @@ def index():
     }
 
 
+def supplementary_words():
+    result = {}
+    for key, r in data("chua-doubled/partners.json").items():
+        w = r["word"]
+        assert key == r["id"] and not r["symmetric"]
+        result[key] = {
+            "id": key,
+            "word": w,
+            "outward": w,
+            "J": len(w),
+            "left": w.count("L"),
+            "right": w.count("R"),
+            "symmetric": False,
+            "mixed": r["signs"],
+            "coefficients": None,
+        }
+    assert len(result) == 3
+    return result
+
+
 def rotate(w):
     return min((w[i:] + w[:i] for i in range(len(w))), default="")
 
@@ -221,7 +241,9 @@ def partition(rows, quotient):
 
 
 def summary(rows):
-    assert len(rows) == 538 and all(invert(invert(v)) == v for v in rows.values())
+    assert len(rows) in (538, 541) and all(
+        invert(invert(v)) == v for v in rows.values()
+    )
     out = {"beta_slice": window_table()}
     direct, u = partition(rows, False)
     quotient, v = partition(rows, True)
@@ -265,11 +287,14 @@ if __name__ == "__main__":
     p.add_argument(
         "--write", action="store_true", help="refresh comparison.json and the web index"
     )
+    p.add_argument("--extended", action="store_true", help="include three CR pairs")
     args = p.parse_args()
     if args.ids and args.write:
         p.error("use --write without IDs")
     payload = index()
     words = payload["words"]
+    if args.extended or args.ids:
+        words.update(supplementary_words())
     if args.ids:
         if len(args.ids) != 2 or not all(i in words for i in args.ids):
             p.error("supply two valid IDs or none")
@@ -283,7 +308,14 @@ if __name__ == "__main__":
         }
     else:
         output = summary(words)
-    if args.write:
+    if args.extended and not args.ids:
+        del output["beta_slice"]  # Historical comparison of the 116 initial windows.
+        output["words"] = supplementary_words()
+    if args.write and args.extended:
+        (ROOT / "chua-global/extended.json").write_text(
+            json.dumps(output, indent=2) + "\n"
+        )
+    elif args.write:
         folder = ROOT / "chua-global"
         (folder / "comparison.json").write_text(json.dumps(output, indent=2) + "\n")
         (folder / "index.json").write_text(

@@ -3,7 +3,7 @@
 
 def decay(chart, solution, mark):
     """Use a certified neutral point in a regular signed duration chart."""
-    assert chart.s == -1 and mark in (-1, 1)
+    assert chart.s in (-1, 1) and mark in (-1, 1)
     n = chart.n
     t = solution[chart.k]
     _, j, _ = chart.modal(solution, t)
@@ -14,7 +14,8 @@ def decay(chart, solution, mark):
     # The last residual is -mark times the corresponding Schur margin.
     margin = -mark * (a * v)[n, 0]
     assert abs(margin) > 0
-    coefficient = 2 * abs(margin) / (1 + unsigned_det)
+    factor = 2 if chart.s == -1 else 1
+    coefficient = factor * abs(margin) / (1 - chart.s * unsigned_det)
     if mark == -1:
         derivative = v[n, 0]
         assert abs(derivative) > 0

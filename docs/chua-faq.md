@@ -112,6 +112,14 @@ A **window** is an interval of periodic attraction along a line in parameter spa
 
 Count outward crossings of the levels $x=\pm(1-h_0/h_1)$ in the [atlas box](../results/chua-global/README.md). Different counts or different cyclic order rule out a connection through strictly attracting cycles. The [linking word can be read directly from one voltage trace](../results/chua-infinite-components/WORD.md) over a full least period. Matching counts and order leave more to check. The [partner crossing test](../results/chua-partner/README.md) and [isolating charts](../results/chua-symmetric/README.md) settle every remaining pair in the published sample, together with the identity and path certificates. [Compare two orbit IDs](../results/chua-global/README.md) or inspect a [certified connecting path](../results/chua-global-width/README.md).
 
+### Can I enter β and find all the cycles in the sample?
+
+Use the [exact β lookup](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html#scan) with $\alpha=9$, $m_0=-8/7$, $m_1=-5/7$, $\gamma=0$. It distinguishes confirmed matches from uncertain comparisons near endpoints. Try `14.31101908580433116096602669590494`. At least [four stable cycles](../results/chua-quartet/README.md) coexist. The [517 windows](../results/chua-global/SCAN.md) are a finite sample. An empty answer leaves other cycles possible.
+
+### How precise must my control be?
+
+For a chosen window, `short_beta` uses the fewest fractional decimal places that work. For maximum tolerance to β drift, use `center_beta` with its verified `center_radius`. The state listed in the design record is a solver seed at the original marker. For changes to several settings use a joint tolerance or [recompute the window](../results/chua-classical/README.md). Rounding all parameters independently can move an entire window past the new β.
+
 ### Is the width determined by peak count?
 
 No. Choose a parameter scan and a branch. Measure its interval of attraction, or take the union of the intervals if any cycle of the family will do. In the [E09 example](../results/chua-global-width/README.md) these differ even with the scan fixed. For one sequence near a homoclinic tangency [the width scales quadratically](../results/chua-infinite-components/SCALING.md) with distance to the tangency. [Choose a peak count](../results/chua-finite-width/README.md#select-a-peak-count-and-compare-widths) to predict one or two such windows.
@@ -121,6 +129,10 @@ No. Choose a parameter scan and a branch. Measure its interval of attraction, or
 ### Do 25 peaks identify a particular knot?
 
 Compare [A01](chua-layer-cards.md#a01) and [A04](chua-layer-cards.md#a04). Both have 25 peaks and five upward returns. A01 is an unknot, deformable into a circle without self-intersection. A04 is a $(2,5)$ torus knot. The knot belongs to the closed curve in state space.
+
+### Can I predict the next knot from the parent orbit?
+
+At a period doubling, use the [turn of the transverse direction](../results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent). For instance S08_CR gives a doubled unknot. The following doubling gives a trefoil. In a symmetry-breaking transition with a primitive parent of the same limiting period the two children retain the parent's knot.
 
 ### How can I identify a knot from my orbit?
 

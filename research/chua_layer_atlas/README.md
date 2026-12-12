@@ -2,6 +2,8 @@
 
 [Atlas home](../../README.md) · [Research reports](../../docs/README.md) · [Programs](../README.md) · [Data and verification](../../results/README.md)
 
+For a known record use [predict_layer.py](predict_layer.py) to get its counts, width, certified settings and knot evidence. To start from an exact β use [scan.py](scan.py). [Examples and scope](../../results/chua-global/SCAN.md) include changing the controls.
+
 A trial crossing selects a neighborhood of an orbit. Join the flights between diode switches, then impose a return multiplier to pick a point in the stability window. This point is the **marker**. As the circuit changes, the solver predicts where to set β to recover that multiplier.
 
 [Derivation](../../docs/chua-layer-forecast.md#the-rule) · [All reproduction commands](../../results/chua-layer-forecast/README.md) · [Interactive E06 example](https://griboedow.github.io/research/chua-gpu-atlas/?orbit=E06&shift=100#explore)

@@ -1,6 +1,6 @@
 # Global layers of attracting periodic orbits in Chua’s circuit
 
-Can you change one cycle into another while it keeps attracting? The [comparison tool](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) decides all 144,453 pairs among the 538 published records. Try K25 and K29. Both wind 14 times around each outer equilibrium in the voltage plane. The order of the turns proves they belong to different layers.
+Can you change one cycle into another while it keeps attracting? The [comparison tool](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global/README.html#global) decides all 146,070 pairs among 541 records. The original 538 designs and three intermediate branches represent 517 layers up to inversion. Try K25 and K29. Both wind 14 times around each outer equilibrium in the voltage plane. The order of the turns proves they belong to different layers.
 
 [How to classify a layer](CLASSIFICATION.md) · [Width along a branch](../chua-global-width/README.md) · [Width directly from the flow](COUNTING.md) · [Find circuit settings](../chua-design/README.md) · [Test a voltage word](ITINERARY.md) · [Read the equations](../../docs/chua-faq.md#circuit-parameters)
 
@@ -65,6 +65,8 @@ The stronger [finite result](../chua-finite-width/README.md) gives $57.16<W_p/(\
 
 The [337 asymmetric entries](../chua-partner/README.md) represent 328 layers up to inversion. Every one is separated from its own opposite, so counting both partners gives 656. The [201 symmetric entries](../chua-symmetric/README.md) give 186 layers. Symmetry is constant along a strict continuation. This yields $328+186=514$ and $656+186=842$. The 19 aliases and five paths are disjoint pairs, three of which need inversion. All 115 peak-search witnesses are distinct, even up to inversion.
 
+The [CR extension](../chua-doubled/README.md) adds three asymmetric pairs with different outward words. With these additional records the [extended comparison](extended.json) gives **517 layers up to inversion, 520 for the selected members and 848 including every partner**. The table above keeps the original sample fixed for comparison.
+
 ### How to check the answer
 
 Use [the comparison index](index.json) with [the code](../../research/chua_global/catalog.py). It combines the [original voltage words](../chua-separation/words.json), [432 verified Jones polynomials](../chua-extended-knots/README.md), partner crossings, lifted diagrams, [identities](ALIASES.md), paths and isolating charts. Comparing two inverse pairs requires using a consistent orientation for every test. Connections require a positive certificate. A regression test removes **all** Jones polynomials and lifted determinants and independently recovers the complete partition by the other methods.
@@ -73,9 +75,11 @@ For a new orbit the word, partner and lift tests remain general obstructions. If
 
 ## How many windows on one scan?
 
-For each of [129 identified layers](../chua-join/WIDTHS.md), **exactly one** for every choice of the other three controls in the box. One signed half-return multiplier reaches −1 at the lower end and +1 at the upper end. The [E09 example](../chua-global-width/README.md) shows why the one-window conclusion needs a proof for each family.
+Every one of the 541 records has a [certified classical window](SCAN.md). The 517 distinct intervals have **three strict containments**. At the [K38 setting](../chua-quartet/README.md) two pairs of cycles coexist. At another 24 settings two windows meet at a common neutral orbit. Neither open interval includes the shared endpoint.
 
-Take the [115 verified windows](../chua-width/README.md) and [P75](../chua-contrast/README.md) on the classical β scan. Each strict branch is an interval with certified neutral endpoints. Comparing the endpoint enclosures as rationals shows that of the 6,670 unordered pairs exactly one overlaps, by strict containment of K61 in K5. Since these two are globally separated, the sample represents 116 different scan branches up to inversion. Counting distinct inverse partners gives 193 scan branches.
+For [129 symmetric layers](../chua-join/WIDTHS.md) and [251 further layers](../chua-classical/README.md), **exactly one** interval exists for every choice of the other three controls in the box. Throughout each of these 380 layers the peak and upward return counts are fixed. The [E09 example](../chua-global-width/README.md) shows why the one-window conclusion needs a proof for each family.
+
+The historical `beta_slice` field in [comparison.json](comparison.json) retains the first 116 intervals as a regression test. The complete comparison of the represented windows is in [scan.json](scan.json).
 
 ## Reproduce the comparisons
 
@@ -83,6 +87,8 @@ Use Python 3.12 from the repository root. Start with one pair or recompute every
 
 ~~~sh
 python research/chua_global/catalog.py K25 K29
+python research/chua_global/catalog.py S08_CR K38
+python research/chua_global/catalog.py --extended
 python research/chua_global/catalog.py A01 A04 --phase-only
 python research/chua_global/catalog.py E09 E12
 python research/chua_global/catalog.py E06 K4

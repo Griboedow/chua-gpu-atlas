@@ -42,6 +42,7 @@ def modal(p, X, k, T, flip=1):
     n = len(X) - 1
     fs = np.empty(n + 1)
     J = np.zeros((n + 1, n + 1))
+    seam = (-1) ** (n // 12)
     for out in (False, True):
         H = k1 if out else h
         A = np.array([[-H, a, 0.0], [1.0, -1.0, 1.0], [0.0, -B, 0.0]])
@@ -63,16 +64,16 @@ def modal(p, X, k, T, flip=1):
             dq = -H * db / (r0 * r0)
             e = 1 if r0.real < 0 else -1
             u, v = (l, j) if e == 1 else (j, l)
-            su = np.where((u == 0) & (j == 0), -1, 1)
-            sv = np.where((v == 0) & (j == 0), -1, 1)
+            su = np.where((u == 0) & (j == 0), seam, 1)
+            sv = np.where((v == 0) & (j == 0), seam, 1)
             xx = su * ((-1) ** (u // 12) + L * X[u] + q * X[u + 1]) + c * (q - 1)
             yy = sv * ((-1) ** (v // 12) + L * X[v] + q * X[v + 1]) + c * (q - 1)
             E = np.exp(e * r0 * t)
             z = E * xx - yy
             dx = su * (db * X[u] + dq * X[u + 1]) + c * dq
             dy = sv * (db * X[v] + dq * X[v + 1]) + c * dq
-            su = su * np.where(su < 0, flip, 1)
-            sv = sv * np.where(sv < 0, flip, 1)
+            su = su * np.where((u == 0) & (j == 0), flip, 1)
+            sv = sv * np.where((v == 0) & (j == 0), flip, 1)
             row = [
                 (u, su * E * L),
                 (u + 1, su * E * q),
@@ -125,9 +126,9 @@ def turn(p, x, k, T, flip):
     return x, d
 
 
-def centerwindow(base, word):
+def centerwindow(base, word, marker=None):
     """Choose the time coordinate most sensitive to beta at the marker."""
-    x = init(base, word)
+    x = init(base, word) if marker is None else marker
     E = modal(C0, x, 2, x[2])[1]
     t = np.linalg.solve(E[:-1, :-1], E[:-1, -1])
     # max absolute flight duration
@@ -148,8 +149,9 @@ def follow(z, k, p, span):
             previous = span
             for i in range(1, nsteps + 1):
                 q = C0 + (p - C0) * i / nsteps
-                a = turn(q, a, k, a[k], -1)[0]
-                b = turn(q, b, k, b[k], 1)[0]
+                with np.errstate(over="raise", invalid="raise", divide="raise"):
+                    a = turn(q, a, k, a[k], -1)[0]
+                    b = turn(q, b, k, b[k], 1)[0]
                 current = b[k] - a[k]
                 if not 0.25 < current / previous < 4:
                     raise ArithmeticError("possible jump to a different root")
@@ -165,12 +167,20 @@ def generate(name, folder):
     base, word = name.split("_")
     if base not in ("S08", "S11", "E05") or len(word) % 2 == 0:
         raise ValueError("use an odd critical word on S08, S11 or E05")
-    k, _, z, _, _, u, v = centerwindow(base, word)
+    return fit_chart(name, folder)
+
+
+def fit_chart(name, folder, marker=None, *, width_floor=0.0005, scale=1.6):
+    """Fit either a direct-return or a signed half-return continuation."""
+    base, _, word = name.partition("_")
+    word = word or "C"
+    k, _, z, _, _, u, v = centerwindow(base, word, marker)
     pairs = [follow(z, k, CO + SW * s, v[k] - u[k]) for s in corners]
     times = np.array([[a[k], b[k]] for a, b in pairs])
     basis = np.c_[np.ones(8), corners]
     c = basis.T @ times.mean(axis=1) / 8
-    width = max(0.0005, 1.6 * np.max(np.abs(times - (basis @ c)[:, None])))
+    residual = np.max(np.abs(times - (basis @ c)[:, None]))
+    width = max(width_floor, scale * residual)
     H = np.copysign(width, v[k] - u[k])
     coef = np.r_[c, H]
     center = np.mean(follow(z, k, CO, v[k] - u[k]), axis=0)

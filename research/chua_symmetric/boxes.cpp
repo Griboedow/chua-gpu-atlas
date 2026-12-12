@@ -120,7 +120,7 @@ struct Poly {
     u.r = pad(loss + a.r * (nb + b.r) + na * b.r + eps * na * nb);
     return u;
   }
-  // Accumulate at most 145 exact-scalar multiples. Call finish() once
+  // Accumulate at most 265 exact-scalar multiples. Call finish() once
   // before bounding the result. The initial value is always zero or one.
   void addmul(double f, const Poly &v) {
     assert(abs(f) < cap);
@@ -223,6 +223,8 @@ Mode root(const C &a, const C &H, const C &B, bool out, bool complex_mode) {
 }
 using VP = vector<Poly>;
 using Controls = array<Poly, 4>;
+// Even numbers of signed steps close directly. Odd counts use central inversion.
+int seam(int rows) { return rows / 12 % 2 ? -1 : 1; }
 struct System {
   int m, k;
   VP f, A;
@@ -233,7 +235,7 @@ struct System {
     nz[j].push_back(i);
   }
   // Contracting-direction modal shooting. Points are on alternating
-  // outward/inward diode sections. Seam signs enforce central inversion.
+  // outward/inward diode sections. Seam signs allow both closures.
   void eval(const Controls &P, const VP &X) {
     const C a = P[0], h = P[1], g = P[2], B = X.back();
     const int n = m - 1;
@@ -250,7 +252,7 @@ struct System {
         for (int ix = 0; ix < 2; ix++) {
           auto [r, L, q, db, dq, d] = modes[ix];
           int u = d > 0 ? l : j, v = d > 0 ? j : l;
-          double su = (u == 0 && j == 0) ? -1 : 1, sv = (v == 0 && j == 0) ? -1 : 1;
+          double su = (u == 0 && j == 0) ? seam(n) : 1, sv = (v == 0 && j == 0) ? seam(n) : 1;
           C xx = su * (side(u) + L * C(X[u]) + q * C(X[u + 1])) + c * (q - 1.);
           C yy = sv * (side(v) + L * C(X[v]) + q * C(X[v + 1])) + c * (q - 1.);
           C E = exp_model(d * r * t);
@@ -399,7 +401,7 @@ struct Tube {
   Tube(ifstream &f) {
     if (!(f >> m >> k))
       throw runtime_error("invalid input");
-    assert(m >= 13 && m <= 145 && (m - 1) % 24 == 12 && k >= 0 && k < m - 1 && k % 3 == 2);
+    assert(m >= 13 && m <= 265 && (m - 1) % 12 == 0 && k >= 0 && k < m - 1 && k % 3 == 2);
     for (double &a : c)
       f >> a;
     g.resize(m);
@@ -426,9 +428,15 @@ struct Tube {
     }
     if (face)
       Q[3] = face;
+#ifdef CHUA_CLASSICAL_LINE
+    assert(c[1] == 0 && c[2] == 0 && c[3] == 0);
+    Controls P = {Poly(9.), Poly(-9. / 7, eps), Poly(18. / 7, eps), c[0]};
+#else
+    assert(c[1] != 0 || c[2] != 0 || c[3] != 0);
     Controls P = {Poly(9.0075, eps) + Q[0] * Poly(.0075, eps),
                   Poly(-1.285, eps) + Q[1] * Poly(.015, eps),
                   Poly(2.575, eps) + Q[2] * Poly(.005, eps), c[0]};
+#endif
     for (int i = 0; i < 4; i++)
       P[3] = P[3] + Q[i] * c[i + 1];
     VP X(m);

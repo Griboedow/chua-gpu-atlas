@@ -1,4 +1,4 @@
-"""Recompute polynomial tubes. Every accepted mesh covers the full parameter box."""
+"""Recompute polynomial tubes over a parameter box or fixed classical settings."""
 
 import argparse
 import json
@@ -21,13 +21,28 @@ MESHES = (
 )
 
 
+def meshes(name, line):
+    if line:
+        return [(1, 1, 1, 1)]
+    if name in ("E05_CRLRRRLRLRLR", "S11_CRLRRRLRLRLR", "E05_CRLRRRLRLRLRLRLR"):
+        return [(4, 12, 3, 3), (4, 12, 3, 4), (5, 14, 3, 4), (5, 16, 4, 5)]
+    if name == "S08":
+        return [(1, 2, 1, 2)]
+    if name in ("E05", "S11") or len(name.partition("_")[2]) not in (5, 7, 9):
+        return [*MESHES[:6], (3, 8, 2, 2), *MESHES[6:]]
+    return MESHES
+
+
 def verify(name, *, program, seeds, output):
     source = seeds / (name + ".seed")
     path = output / (name + ".bin")
     temp = output / f"{name}.{os.getpid()}.part"
     path.unlink(missing_ok=True)
     try:
-        for mesh in MESHES:
+        with source.open() as stream:
+            next(stream)
+            coeff = list(map(float, next(stream).split()))
+        for mesh in meshes(name, not any(coeff[1:4])):
             command = [program, source, temp, *map(str, mesh)]
             run = subprocess.run(command, check=False, capture_output=True, text=True)
             if run.returncode == 0:

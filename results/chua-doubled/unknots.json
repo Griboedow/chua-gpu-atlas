@@ -1,0 +1,149 @@
+{
+  "E05": {
+    "sha256": "385bb0aedef60bf045e83080f3e373525df70e85dc9d4279d0ad9cf4e9330ef0",
+    "projection": 3,
+    "crossings": 6,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRL": {
+    "sha256": "93f9bcfa02658e1110521db9c7aa930135414314fd73f40db10fcc195037bf1d",
+    "projection": 3,
+    "crossings": 94,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRLL": {
+    "sha256": "4805f37b96ea851fb327bfeba7587c3bab58a21fe63e8b43dbd53cdab9c493a6",
+    "projection": 1,
+    "crossings": 33,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRLLL": {
+    "sha256": "ca140cea0874ad2bca6dbec5dd1743ba73d8a39c6228aee9af43cd92984a3a8a",
+    "projection": 3,
+    "crossings": 218,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRLLR": {
+    "sha256": "8a39ec166afce44189f6f8f48801af5c93b193c790a45c4d99b9a9c9e651476a",
+    "projection": 3,
+    "crossings": 262,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRLR": {
+    "sha256": "21a8e35c1c9f2fe8511bddf941e161a9c514ba367b6c2e50467a3dce9930645d",
+    "projection": 3,
+    "crossings": 69,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "E05_CRLRR": {
+    "sha256": "dc90044214e25efa3f7a20a628fd541880fdb04fdfb24c8c88c525d1067f8287",
+    "projection": 3,
+    "crossings": 454,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08": {
+    "sha256": "ab29c59a1866606532e0d04c8e75accbf89064968805ccd40e735612f59afcb3",
+    "projection": 3,
+    "crossings": 8,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRL": {
+    "sha256": "4d39628249320097b42053055a3b6b942d3313ae454e408951a9b9c0258f583c",
+    "projection": 3,
+    "crossings": 80,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRLL": {
+    "sha256": "1cd494d0b2fdfc5cc222a0bd59a12bcb407a6fd44556a142ababe9cc9b42c395",
+    "projection": 3,
+    "crossings": 31,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRLLL": {
+    "sha256": "39c83c230788271c38e050a47dd79b7b5c96070bcb3a0f28a7fcf9d481191452",
+    "projection": 3,
+    "crossings": 208,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRLLR": {
+    "sha256": "c7c9615d93ca40d460d02757299e1ef84ea004b822973222f07144ea7cd691c6",
+    "projection": 3,
+    "crossings": 232,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRLR": {
+    "sha256": "e1fe022caae50dc0259e0ca779d4f2f7290e1317ec4e55465521cc17a6e4c6d6",
+    "projection": 3,
+    "crossings": 35,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S08_CRLRR": {
+    "sha256": "6dbe9ad7d0fd07d1e7b796d9825d0963eb7b9f5e0bba58d5183e5bd54f0df90a",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11": {
+    "sha256": "f3a28cad21eed4ea45204af6e58cca969c1889ad573e018d7b5e7a2de73c7483",
+    "projection": 3,
+    "crossings": 4,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRL": {
+    "sha256": "0e52f5688c7673f385968c2cf1fba4b8694d5c26c46a748449891ad5a4757028",
+    "projection": 3,
+    "crossings": 60,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRLL": {
+    "sha256": "cfaa1a6bbe60106e19dbce47852cf75225998afcc0ef8547424d0b2eb130603b",
+    "projection": 3,
+    "crossings": 23,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRLLL": {
+    "sha256": "82c9ada58f7aa406e146a15a1168a06ae832f8b1376bd1b300adb30905c20d5f",
+    "projection": 3,
+    "crossings": 168,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRLLR": {
+    "sha256": "100107bfa5736bbf4d7e8dd8a738295edb818ecc046b3ab366ea5a09f2ab2add",
+    "projection": 3,
+    "crossings": 188,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRLR": {
+    "sha256": "467ede9ea8bc35e98b9637270829bf7d8dadd01e4e466037910aefdbea06c775",
+    "projection": 3,
+    "crossings": 75,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  },
+  "S11_CRLRR": {
+    "sha256": "0106e071fd8c0da354747746b3492507f574f0385252edec656299a2da07117b",
+    "projection": 3,
+    "crossings": 272,
+    "reduced_crossings": 0,
+    "knot": "unknot"
+  }
+}

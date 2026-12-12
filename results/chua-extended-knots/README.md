@@ -1,6 +1,6 @@
 # Jones polynomials for every shared word and symmetry class
 
-[432 polynomials](jones.json) · [Verification code](../../research/chua_extended_knots/punctures.py) · [Earlier word and knot comparison](../chua-separation/README.md) · [Replay](#replay)
+[432 polynomials](jones.json) · [Nine peak knot types](#nine-peak-knot-types) · [Verification code](../../research/chua_extended_knots/punctures.py) · [Earlier word and knot comparison](../chua-separation/README.md) · [Replay](#replay)
 
 The 538 [design records](../chua-design/index.json) and their centrally inverted partners represent **at least 304 connected components** of primitive strict sinks up to phase, or **204 up to phase and inversion**. These bounds use just the cyclic linking word, inversion symmetry and Jones polynomial in the [lossless four-parameter atlas box](../chua-separation/README.md#what-is-being-compared). Equal invariant values leave connectivity undecided. The result counts components represented by these witnesses, with no upper bound on the number of components in the full box.
 
@@ -39,6 +39,18 @@ As an independent sign check, compute every crossing of $x=3\sigma/2$ on the sel
 
 The [integer projection](../../research/chua_word_prediction/polygon.py) uses the view number in `projection`. For `sign` equal to $-1$ the computation mirrors the diagram. Regina checks a single classical component, simplifies the diagram and computes the Jones polynomial. Each nonzero term is an exponent and integer coefficient pair in ascending exponent order. Agreement of polynomials alone does not establish isotopy.
 
+## Nine peak knot types
+
+The [diagram certificates](peaks.json) identify all nine peak-search knots in this comparison. K13 and K15 have different peak counts but the same knot. K30 illustrates how little the number of crossings in one projection says about the final type. All 449 crossings disappear during simplification.
+
+| Peak records | Knot | Crossings after simplification |
+|---|---|---:|
+| K4, K5, K6, K7, K10, K30 | Unknot | 0 |
+| K11 | $T(2,-5)\mathbin{\#}T(2,5)$ | 10 |
+| K13, K15 | $T(2,-7)\mathbin{\#}T(2,7)$ | 14 |
+
+The symbol $\#$ denotes connected sum. The [verifier](../../research/chua_extended_knots/peak_knots.py) repeats the fixed-decimal shooting and polygon isotopy checks and reads projection 3 by integer arithmetic. Regina simplifies each single-component diagram by Reidemeister moves. For the six unknots it reaches a crossing-free circle. For each of the other three it checks equality of the complete diagram signature against a connected sum built from a standard two-strand torus knot and its mirror. The comparison disables both reflection and orientation reversal. No identification is inferred from the Jones polynomial.
+
 ## Replay
 
 From the repository root with Python 3.12 and assertions enabled, first check the counts from the published data.
@@ -48,6 +60,7 @@ python -m pip install -r research/chua_word_prediction/requirements.txt
 export OPENBLAS_NUM_THREADS=1
 python research/chua_extended_knots/test_punctures.py
 python research/chua_extended_knots/punctures.py --summary
+python research/chua_extended_knots/peak_knots.py | diff -u results/chua-extended-knots/peaks.json -
 ```
 
 For the interval and polynomial checks, generate the card seeds and run the verifier.

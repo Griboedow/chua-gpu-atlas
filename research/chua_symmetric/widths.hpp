@@ -50,8 +50,8 @@ VP change(const Controls &P, const VP &X, const VP &V, const VP &W, int mark) {
       for (int ix = 0; ix < 2; ix++) {
         auto [r, L, q, db, dq, d] = modes[ix];
         int u = d > 0 ? l : j, v = d > 0 ? j : l;
-        double su = (u == 0 && j == 0) ? -1 : 1, sv = (v == 0 && j == 0) ? -1 : 1;
-        double mu = su < 0 ? -mark : 1, mv = sv < 0 ? -mark : 1;
+        double su = (u == 0 && j == 0) ? seam(n) : 1, sv = (v == 0 && j == 0) ? seam(n) : 1;
+        double mu = u == 0 && j == 0 ? su * mark : 1, mv = v == 0 && j == 0 ? sv * mark : 1;
         C R = d * r, dR = d * db * C(V.back());
         C E = exp_model(R * t), delta = R * C(V[l + 2]) + dR * t;
         C X0 = su * (side(u) + L * C(X[u]) + q * C(X[u + 1])) + c * (q - 1.);
@@ -74,7 +74,7 @@ int sign_of(const Poly &v) {
   double t = v.tail();
   return v.c[0] > t ? 1 : v.c[0] < -t ? -1 : 0;
 }
-// Every duration fiber has a signed return with negative determinant.
+// The signed return determinant has modulus below one on the chart.
 // Test simple crossings only in cells that cannot exclude a neutral point.
 struct Width {
   int signs[2] = {0, 0};

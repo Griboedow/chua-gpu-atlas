@@ -1,4 +1,4 @@
-"""Glue certified cubic cells for repeated symmetric itineraries and test first exits."""
+"""Glue certified cubic cells for repeated itineraries and test first exits."""
 
 import argparse
 import json
@@ -59,20 +59,24 @@ def controls(s):
     ]
 
 
-def flight_chart(s, word, k, coef):
+def flight_chart(s, word, k, coef, seam=-1):
     a, h, g = controls(s)
     chart = FlightChart(
-        b(1), word=word, k=k, direction=(a - 9, h / a + b(1) / 7, g / a - b(2) / 7)
+        b(1),
+        word=word,
+        s=seam,
+        k=k,
+        direction=(a - 9, h / a + b(1) / 7, g / a - b(2) / 7),
     )
     return chart, coef[0] + sum(c * v for c, v in zip(coef[1:], s))
 
 
-def actual(s, word, k, coef, guess):
-    chart, T = flight_chart(s, word, k, coef)
+def actual(s, word, k, coef, guess, seam=-1):
+    chart, T = flight_chart(s, word, k, coef, seam)
     return chart, chart.enclose(list(map(b, guess)), T=T)
 
 
-def physical(cell, s, r, word):
+def physical(cell, s, r, word, seam=-1):
     n = 2 * len(word)
 
     def work(mid, rad, flights, depth):
@@ -87,7 +91,7 @@ def physical(cell, s, r, word):
 
         def hit(i):
             if i == n:
-                return tuple(-v for v in hit(0))
+                return tuple(seam * v for v in hit(0))
             return word[i // 2], val(3 * i), val(3 * i + 1)
 
         beta = val(-1)
@@ -125,20 +129,25 @@ def physical(cell, s, r, word):
 
 
 class Sheet:
-    def __init__(self, path, name):
+    def __init__(self, path, name, seam=-1):
         raw = np.fromfile(path, dtype="<f8")
         assert np.all(np.isfinite(raw))
         self.mesh = tuple(int(x) for x in raw[:4])
         self.k = int(raw[4])
         assert tuple(raw[:5]) == (*self.mesh, self.k)
         self.coef = list(map(b, raw[5:10]))
+        if all(v.is_zero() for v in self.coef[1:4]):
+            raise ValueError(
+                "Classical line cells cannot certify a four-parameter sheet"
+            )
         self.name = name
-        _, code = name.split("_")
+        code = name.partition("_")[2] or "C"
         self.n = 12 * len(code)
         assert (
             self.k % 3 == 2 and 0 <= self.k < self.n and not self.coef[-1].contains(0)
         )
-        assert len(code) % 2 == 1 and min(self.mesh) > 0
+        assert seam == (-1) ** len(code) and min(self.mesh) > 0
+        self.seam = seam
         self.word = [(-1) ** (j // 2) for j in range(2 * len(code))]
         count = prod(self.mesh)
         faces = prod(self.mesh[:3])
@@ -154,14 +163,15 @@ class Sheet:
     def center(self, index):
         return [(2 * i + 1) * v - 1 for i, v in zip(index, self.rad)]
 
-    def proof(self):
+    def proof(self, *, boundary_anchor=True):
+        """Check mesh and flights. A certified classical subarc can also supply both face signs."""
         joins = 0
         refined = 0
         cnt = 0
         for index in product(*(range(v) for v in self.mesh)):
             s = self.center(index)
             cell = self.main[index]
-            cnt += physical(cell, s, self.rad, self.word)
+            cnt += physical(cell, s, self.rad, self.word, self.seam)
             for j, i in enumerate(index):
                 if i == 0:
                     continue
@@ -174,7 +184,7 @@ class Sheet:
                     u = [b(-int(i == j)) for i in range(4)]
                     p = basis(u)
                     guess = [evaluate(row, p) for row in cell]
-                    _, x = actual(pos, self.word, self.k, self.coef, guess)
+                    _, x = actual(pos, self.word, self.k, self.coef, guess, self.seam)
                     assert inside(cell, u, x) and inside(other, [-v for v in u], x)
                     refined += 1
                 joins += 1
@@ -182,10 +192,15 @@ class Sheet:
                 if index[-1] != (0 if e < 0 else self.mesh[-1] - 1):
                     continue
                 face = self.faces[(int(e > 0), *index[:3])]
-                anchor = not any(index[:3])
+                anchor = boundary_anchor and not any(index[:3])
                 if anchor or not glue(cell, face, 3, e, True):
                     chart, x = actual(
-                        s[:3] + [b(e)], self.word, self.k, self.coef, face[:, 0]
+                        s[:3] + [b(e)],
+                        self.word,
+                        self.k,
+                        self.coef,
+                        face[:, 0],
+                        self.seam,
                     )
                     assert inside(cell, [b(0)] * 3 + [b(e)], x) and inside(
                         face, [b(0)] * 4, x

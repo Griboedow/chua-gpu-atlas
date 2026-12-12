@@ -1,0 +1,204 @@
+{
+  "selected_members": {
+    "pairs": 146070,
+    "separated": 146049,
+    "same": 17,
+    "inverse": 0,
+    "connected": 4,
+    "connected_inverse": 0,
+    "undecided": 0,
+    "min_components": 520,
+    "max_components": 520
+  },
+  "up_to_inversion": {
+    "pairs": 146070,
+    "separated": 146046,
+    "same": 17,
+    "inverse": 2,
+    "connected": 4,
+    "connected_inverse": 1,
+    "undecided": 0,
+    "min_components": 517,
+    "max_components": 517
+  },
+  "asymmetric": {
+    "entries": 340,
+    "up_to_inversion": 331,
+    "both_partners": 662
+  },
+  "with_all_partners": {
+    "min_components": 848,
+    "max_components": 848
+  },
+  "unresolved_blocks": [],
+  "words": {
+    "E05_CR": {
+      "id": "E05_CR",
+      "word": "LLLLRRRR",
+      "outward": "LLLLRRRR",
+      "J": 8,
+      "left": 4,
+      "right": 4,
+      "symmetric": false,
+      "mixed": [
+        [
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            6,
+            0,
+            -1
+          ],
+          [
+            7,
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            0,
+            7,
+            2
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            6,
+            0,
+            -1
+          ],
+          [
+            7,
+            0,
+            -2
+          ]
+        ]
+      ],
+      "coefficients": null
+    },
+    "S08_CR": {
+      "id": "S08_CR",
+      "word": "LLRR",
+      "outward": "LLRR",
+      "J": 4,
+      "left": 2,
+      "right": 2,
+      "symmetric": false,
+      "mixed": [
+        [
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            3,
+            0,
+            -2
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            0,
+            -1
+          ]
+        ]
+      ],
+      "coefficients": null
+    },
+    "S11_CR": {
+      "id": "S11_CR",
+      "word": "LLLRRR",
+      "outward": "LLLRRR",
+      "J": 6,
+      "left": 3,
+      "right": 3,
+      "symmetric": false,
+      "mixed": [
+        [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            5,
+            2
+          ],
+          [
+            4,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -2
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            4,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ]
+        ]
+      ],
+      "coefficients": null
+    }
+  }
+}

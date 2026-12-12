@@ -2,10 +2,14 @@ import json
 import math
 import unittest
 from decimal import Decimal as D
+from decimal import localcontext
 
-from design import INDEX, RESULTS, attach_window, build, invert, read, search, tolerance
+from design import INDEX, RESULTS, build, invert, read, search, tolerance
+from predict_layer import CLASSICAL, predict, records
+from scan import census, lookup, supplement
 from width import prediction, score
 from width_summary import inside64
+from window_index import attach_window, enclosure
 
 
 class TestWidth(unittest.TestCase):
@@ -49,6 +53,13 @@ class TestWidth(unittest.TestCase):
         self.assertEqual(rows, json.loads(INDEX.read_text()))
         boxed = [r for r in rows if r["radius"]]
         self.assertEqual(len(boxed), 423)
+        peaks = {
+            r["id"]: r["knot"]
+            for r in rows
+            if r["source"] == "peak" and r["topology"] == "certified"
+        }
+        for k, r in read("chua-extended-knots/peaks.json").items():
+            self.assertEqual(peaks[k], r["knot"])
         self.assertEqual(len({r["beta"] for r in boxed}), 404)
         self.assertEqual(
             sum(r["binary64_inside"] is False for r in rows if r["source"] == "peak"),
@@ -76,10 +87,10 @@ class TestWidth(unittest.TestCase):
 
     def test_layer_windows(self):
         rows = {r["id"]: r for r in build()}
-        self.assertEqual(sum(r["window"] is not None for r in rows.values()), 250)
+        self.assertEqual(sum(r["window"] is not None for r in rows.values()), 538)
         selected = [r for r in rows.values() if "window_chart" in r]
-        self.assertEqual(len(selected), 135)
-        self.assertEqual(len({r["window_chart"] for r in selected}), 129)
+        self.assertEqual(len(selected), 538)
+        self.assertEqual(len({r["window_chart"] for r in selected}), 514)
         for r in selected:
             anchor = rows[r["window_chart"]]
             for key in ("beta_lower", "beta_upper", "window"):
@@ -91,6 +102,69 @@ class TestWidth(unittest.TestCase):
         self.assertRaises(ValueError, attach_window, bad, class_slice)
         bad = dict(rows[class_slice["id"]], window="[0.1 +/- 1e-30]")
         self.assertRaises(ValueError, attach_window, bad, class_slice)
+
+    def test_predictions(self):
+        rows = records()
+        self.assertEqual(len(rows), 541)
+        for key, row in rows.items():
+            r = predict(row)
+            self.assertEqual(r["id"], key)
+            self.assertEqual(r["width"], row["window"])
+            self.assertEqual(r["short_beta"], row["short_beta"])
+            self.assertEqual(r["center_radius"], row["center_radius"])
+            self.assertEqual(r["J"], len(row["word"]))
+            self.assertEqual(r["outward_word"], row["word"])
+        changed = (CLASSICAL[0], CLASSICAL[1], CLASSICAL[2] + CLASSICAL[0] / 3000)
+        self.assertRaisesRegex(
+            ValueError, "classical scan", predict, rows["E09"], changed
+        )
+        self.assertRaisesRegex(ValueError, "cache", predict, rows["E12"], changed)
+
+    def test_precision_and_coverage(self):
+        rows = build()
+        extra = supplement()
+        report = read("chua-global/scan.json")
+        self.assertEqual(extra, report.pop("supplement"))
+        extended = report.pop("combined")
+        links = read("chua-doubled/adjacency.json")
+        self.assertEqual(census(rows, links), report)
+        self.assertEqual(
+            census(rows, links + read("chua-doubled/intermediate-links.json"), extra),
+            extended,
+        )
+        self.assertRaises(ValueError, census, rows, links[1:])
+        self.assertEqual(extended["all_control_windows"], 380)
+        self.assertEqual(extended["positive_gap"], 133359)
+        self.assertEqual(extended["no_binary64"], 94)
+        self.assertEqual(len(extended["shared_endpoint"]), 24)
+        self.assertEqual(len(extended["strict_containment"]), 3)
+        rows.extend(extra)
+        by_id = {r["id"]: r for r in rows}
+        for tag, n in (("K38", 4), ("K21", 3), ("K61", 2), ("S08_CR", 2)):
+            q = lookup(rows, D(by_id[tag]["short_beta"]))
+            self.assertEqual(q["certified_cycles"], n)
+            self.assertEqual(q["near_endpoint"], [])
+        self.assertRaises(ValueError, lookup, rows, D("NaN"))
+        self.assertEqual(lookup(rows, D(14))["certified_cycles"], 0)
+        self.assertEqual(by_id["K137"]["min_places"], 99)
+        center = D(by_id["K137"]["beta_lower"][1:].split()[0])
+        self.assertIn("K137", lookup(rows, center)["near_endpoint"])
+        with localcontext() as c:
+            c.prec = 400
+            for r in rows:
+                l, L = enclosure(r["beta_lower"])
+                h, H = enclosure(r["beta_upper"])
+                d = r["min_places"]
+                self.assertLess(L, D(r["short_beta"]))
+                self.assertLess(D(r["short_beta"]), h)
+                self.assertEqual(-D(r["short_beta"]).as_tuple().exponent, d)
+                self.assertGreaterEqual(
+                    D(math.floor(l.scaleb(d - 1)) + 1).scaleb(1 - d), H
+                )
+                m, gap = D(r["center_beta"]), D(r["center_radius"])
+                self.assertTrue(L < m - gap < m + gap < h)
+                self.assertGreater(2 * gap, D(".999999") * (H - l))
+                self.assertTrue(L < D(r["rounded_beta"]) < h)
 
 
 if __name__ == "__main__":

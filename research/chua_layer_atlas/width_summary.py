@@ -2,19 +2,12 @@
 
 import argparse
 import json
-import math
 from decimal import Decimal as D
 from decimal import localcontext
 from pathlib import Path
 
-from design import RESULTS, clearance, enclosure, read
-
-
-def inside64(low, high):
-    a = float(low)
-    if D(a) <= low:
-        a = math.nextafter(a, math.inf)
-    return D(a) < high
+from design import RESULTS, clearance, read
+from window_index import enclosure, inside64
 
 
 def collect(cache, proofs):

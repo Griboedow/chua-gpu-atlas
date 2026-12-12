@@ -1,0 +1,44 @@
+[
+  {
+    "child": "E05_CRLR",
+    "parent": "E05_CR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLR",
+    "parent": "S08_CR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLR",
+    "parent": "S11_CR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CR",
+    "parent": "E05",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CR",
+    "parent": "S08",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CR",
+    "parent": "S11",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  }
+]

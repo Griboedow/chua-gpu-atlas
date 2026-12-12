@@ -1,5 +1,7 @@
 # One β window for every setting of the other controls
 
+Together with [251 further charts](../chua-classical/README.md) the results below cover 380 layers.
+
 **129 global layers admit a complete width calculation on the entire four-parameter box.** The nine charts below and [120 repeated itineraries](#repeated-itineraries) satisfy the same single-window theorem. Choose any
 
 $$9\le\alpha\le9.015,\qquad -1.30\le h_0\le-1.27,\qquad 2.57\le h_1\le2.58.$$

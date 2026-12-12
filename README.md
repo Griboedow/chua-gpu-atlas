@@ -12,7 +12,22 @@ Choose a peak count, a knot and a tolerance. Find settings for Chua’s circuit 
 
 [All 144,453 pairs](results/chua-global/README.md#what-did-the-comparison-prove) in the published sample are decided. Its 538 entries represent **514 global layers up to inversion**. See why a single [crossing with an opposite orbit](results/chua-partner/README.md) distinguishes two asymmetric cycles, or why two [symmetric cycles](results/chua-symmetric/README.md) cannot be joined even when their knots agree.
 
-For [129 layers](results/chua-join/WIDTHS.md) the two stability boundaries determine a single β window for every setting of the other three controls. [Follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence you can [predict width in β](results/chua-finite-width/README.md) with relative error below **0.03%** from signed period 54 onward. At 275 peaks the two predicted widths differ by a factor of about $7\times10^{23}$.
+[Three intermediate branches](results/chua-doubled/README.md) extend the comparison to **541 records and 517 layers**. Every record has both classical stability boundaries, a shortest decimal setting and a certified tolerance. [Test a β with four coexisting cycles](https://griboedow.github.io/research/chua-gpu-atlas/results/chua-global-width/README.html?beta=14.31101908580433116096602669590494#scan) or [check the interval proof](results/chua-quartet/README.md).
+
+For [380 layers](results/chua-global/SCAN.md) there is exactly one stability window in β for every admissible setting of the other three controls. The number of peaks and upward returns stays fixed throughout each layer. [Follow E09](results/chua-global-width/README.md) around a closed loop of circuit settings. You can return to the same settings on a **different attracting cycle**. For one infinite sequence you can [predict width in β](results/chua-finite-width/README.md) with relative error below **0.03%** from signed period 54 onward. At 275 peaks the two predicted widths differ by a factor of about $7\times10^{23}$.
+
+### What knot will the next layer have?
+
+At a [period doubling](results/chua-doubled/README.md#predicting-the-child-knot-from-the-parent), the child winds twice around its parent. The way the transverse direction turns along the parent predicts the knot of the child. In nine verified transitions this gives three unknots and six trefoils for the selected members. In 15 symmetry-breaking transitions the physical period remains the same at the boundary and the knot is preserved.
+
+### Predict a layer locally
+
+~~~sh
+python research/chua_layer_atlas/predict_layer.py S08_CR K38
+python research/chua_layer_atlas/scan.py --beta 14.31101908580433116096602669590494
+~~~
+
+Both queries use exact decimal data from this repository. [Recompute after changing the controls](results/chua-global/SCAN.md#predict-one-layer) or [compare the predicted widths with the certificates](results/chua-global/SCAN.md#how-good-was-the-prediction).
 
 ## Which 75-peak cycle could you build?
 
@@ -36,7 +51,7 @@ Both cycles below attract on the classical parameter line. The first is an [unkn
 | A planned change to the circuit | [Predict the new β and period](docs/chua-layer-forecast.md) for a chosen branch. [Check the error](results/chua-layer-forecast/README.md#high-precision-forecasts). |
 | A question about a picture or a proof | [Read a card](docs/chua-layer-cards.md#reading-a-card) · [Look up a term](docs/terminology.md) · [Check the evidence](docs/research-guide.md) |
 
-The [search index](results/chua-design/README.md) combines 538 records from three studies. All 34 illustrated orbits and 389 word predictions have four-parameter tolerance proofs. The 115 peak-search examples have [verified widths](results/chua-width/README.md). Overlapping records are retained so each study can be reproduced.
+The [search index](results/chua-design/README.md) combines 538 records from three studies. All 34 illustrated orbits and 389 word predictions have four-parameter tolerance proofs. [Every record has a verified width](results/chua-global/SCAN.md) on the classical scan, including the 115 peak-search examples. Overlapping records are retained so each study can be reproduced.
 
 ## From one orbit to a layer
 

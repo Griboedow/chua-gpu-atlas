@@ -1,0 +1,128 @@
+[
+  {
+    "child": "E05_CRLLLLRLLL",
+    "parent": "E05_CRLLL",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CRLLLRLL",
+    "parent": "E05_CRLL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CRLLRL",
+    "parent": "E05_CRL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CRLLRRRLLR",
+    "parent": "E05_CRLLR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CRLRRLRLRR",
+    "parent": "E05_CRLRR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "E05_CRLRRRLR",
+    "parent": "E05_CRLR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLLLLRLLL",
+    "parent": "S08_CRLLL",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLLLRLL",
+    "parent": "S08_CRLL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLLRL",
+    "parent": "S08_CRL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLLRRRLLR",
+    "parent": "S08_CRLLR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLRRLRLRR",
+    "parent": "S08_CRLRR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S08_CRLRRRLR",
+    "parent": "S08_CRLR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLLLLRLLL",
+    "parent": "S11_CRLLL",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLLLRLL",
+    "parent": "S11_CRLL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLLRL",
+    "parent": "S11_CRL",
+    "proof": "classical chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLLRRRLLR",
+    "parent": "S11_CRLLR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLRRLRLRR",
+    "parent": "S11_CRLRR",
+    "proof": "symmetric chart",
+    "shift": 0,
+    "sign": 1
+  },
+  {
+    "child": "S11_CRLRRRLR",
+    "parent": "S11_CRLR",
+    "proof": "common root",
+    "shift": 0,
+    "sign": 1
+  }
+]

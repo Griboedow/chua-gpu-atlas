@@ -3,7 +3,7 @@ import unittest
 from collections import Counter
 from itertools import combinations, islice
 
-from catalog import compare, data, index, invert, mismatch, summary
+from catalog import compare, data, index, invert, mismatch, summary, supplementary_words
 from flint import arb as b
 from flint import arb_mat, ctx
 from flow import Q, adaptive, exact_euler
@@ -82,6 +82,18 @@ class GraphChecks(unittest.TestCase):
             self.assertIsNone(mismatch(x, y if entry["sign"] == 1 else invert(y)))
         self.assertEqual(summary(rows), data("chua-global/comparison.json"))
 
+    def test_extended_pairs(self):
+        rows = index()["words"]
+        extra = supplementary_words()
+        rows.update(extra)
+        result = summary(rows)
+        del result["beta_slice"]
+        result["words"] = extra
+        self.assertEqual(result, data("chua-global/extended.json"))
+        self.assertEqual(result["up_to_inversion"]["undecided"], 0)
+        self.assertEqual(result["up_to_inversion"]["min_components"], 517)
+        self.assertEqual(result["with_all_partners"]["min_components"], 848)
+
     def test_connections_and_no_knot_assumption(self):
         rows = index()["words"]
         for a, second, reason in [
@@ -93,7 +105,7 @@ class GraphChecks(unittest.TestCase):
             self.assertEqual(mismatch(rows[a], rows[second]), reason)
             self.assertEqual(compare(rows, second, a), "separate")
         for r in data("chua-join/paths.json"):
-            a, second = r["a"], r["second"]
+            a, second = r["a"], r["b"]
             positive = r["sign"] == 1
             self.assertEqual(
                 compare(rows, a, second),

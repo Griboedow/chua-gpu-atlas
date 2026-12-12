@@ -1,6 +1,6 @@
 # How wide is a Chua stability window?
 
-A single interior orbit gives a first estimate of the β width. Three interior derivatives improve it substantially. For **115 selected windows** the three-point prediction differs from the interval result by less than **3 parts per billion** in relative width. This is a measured error on the specified examples. The formula below explains both its success and a large error in the simpler approximation.
+A single interior orbit gives a first estimate of the β width. Three interior derivatives improve it substantially. For **115 selected windows** the three-point prediction differs from the interval result by less than **3 parts per billion** in relative width. Over [all 538 original predictions](../chua-global/SCAN.md) the maximum relative error is below 5.026 parts per million. These are measured errors on the specified examples. The formula below explains both its success and a large error in the simpler approximation.
 
 [Find settings](../chua-design/README.md) · [Verified windows](verified.json) · [Proof for 75 peaks](../chua-contrast/README.md) · [Parameter tolerances](../chua-robust/README.md)
 

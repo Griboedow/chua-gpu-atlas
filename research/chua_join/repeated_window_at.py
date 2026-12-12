@@ -27,11 +27,18 @@ from window_at import arb_fraction, controls, rational
 def calc(name, folder, values, with_decay=False):
     """Enclose both neutral roots and locate them on the verified graph."""
     ctx.dps = 90
-    point = controls(values)
+    controls(values)
     sheet = Sheet(folder / (name + ".bin"), name)
     family, code = name.split("_")
     anchor = solve(code, family)
     sheet.classify(anchor, member(anchor), True)
+    return endpoints(sheet, values, with_decay)
+
+
+def endpoints(sheet, values, with_decay=False):
+    """Use a chart already identified by its marker or by a classical subarc."""
+    point = controls(values)
+    name = sheet.name
     p = list(map(arb_fraction, point))
     mesh = sheet.mesh
     index = [min(n - 1, int((1 + x) * n / 2)) for n, x in zip(mesh[:3], point)]
@@ -41,7 +48,7 @@ def calc(name, folder, values, with_decay=False):
     local = u + [b(mesh[-1] - 2 * j - 1)]
     monos = basis(local)
     guess = [evaluate(row, monos) for row in cell]
-    chart, T0 = flight_chart([*p, b(0)], sheet.word, sheet.k, sheet.coef)
+    chart, T0 = flight_chart([*p, b(0)], sheet.word, sheet.k, sheet.coef, sheet.seam)
     z = chart.refine(guess, T0)[0]
     out = []
     rates = {}
